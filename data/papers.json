@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27 10:33 UTC",
+  "updated": "2026-11-29 09:53 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -178,6 +178,32 @@
       "doi": "10.1007/s40122-026-00889-w",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42842184/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43103146",
+      "title": "Breast cancer in the precision oncology era: therapeutic advances, challenges, and future directions",
+      "topic": "Cancer research",
+      "abstract": [
+        "Breast cancer continues to be the most commonly diagnosed cancer in the world. In high-income countries, the rates of death are decreasing thanks to advanced detection and treatment options. At the same time, differences still exist between countries. This literature review will collect and summarize all available knowledge that exists in the field of breast cancer treatment process by utilizing molecular subtypes, new targeted therapies, innovative diagnostic technologies, and issues related to access problems in one composition. It covers the entire journey from common treatment to precision treatment based on the efficiency of novel antibody-drug conjugates (ADCs) in cases of HER2-low status and metastatic cancer. Apart from that, the review covers the practical usage of novel techniques like machine learning, radiomics, and ctDNA technologies. But compared to other publications on the topic, this paper incorporates the global equity gap issue in its analysis, pointing out how increasing financial toxicity and infrastructural problems prevent the democratization of precision medicine. We conclude that realizing the full potential of precision oncology requires not only molecular innovations but also targeted global health policies and decentralized infrastructure to ensure equitable, worldwide access to these life-saving technologies."
+      ],
+      "journal": "Cancer treatment and research communications",
+      "date": "Nov 25, 2026",
+      "authors": [
+        "Saravanan KS",
+        "S BP",
+        "Shaheer A",
+        "P SS",
+        "H NH"
+      ],
+      "gmu_authors": [
+        "Abid Shaheer"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.ctarc.2026.101556",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103146/",
+      "first_seen": "2026-11-29"
     },
     {
       "pmid": "43080771",
@@ -2030,34 +2056,6 @@
       "first_seen": "2026-11-13"
     },
     {
-      "pmid": "43005134",
-      "title": "Surviving the glocal ecosystem: Academic dissonance, cultural adaptation, and coping among international medical students in the Caribbean",
-      "topic": "Medical education",
-      "abstract": [
-        "Introduction: The globalization of medical education has increased international student mobility, with many students choosing to study abroad to gain exposure to different healthcare systems and cultural environments. Despite this global trend, limited research exists on the experiences of international students attending newly established medical schools in developing regions. This study aims to explore the decision-making process, motivations, challenges, and adaptation strategies of international medical students at a brand-new medical school founded in 2023 in the Caribbean.",
-        "Methods: A qualitative, descriptive phenomenological approach was employed to explore students' lived experiences. Semi-structured interviews were conducted with 12 international students of various backgrounds and demographics. The interview questions focused on decision-making, perceived benefits, academic and cultural challenges, and coping strategies. Thematic analysis was used to identify key patterns and themes.",
-        "Results: Students were primarily motivated by the ability to begin their medical education without delays, citing flexible admissions, immediate program availability, and small class sizes. Challenges included academic rigor, adjusting to the flipped classroom model, cultural differences, homesickness, limited island resources, and concerns about the school's newness. Adaptation strategies included personalized study methods, mindfulness, physical activity, social support networks, and environmental resourcefulness.",
-        "Discussion: International students chose Caribbean medical schools for accessible admissions, personalized education, and career alignment despite financial, social, and reputational challenges. They faced academic, cultural, and emotional pressures but used resilience and adaptive coping, achieving partial integration and academic progress, consistent with theoretical frameworks. These findings highlight the need for a comprehensive student support programme addressing academic, cultural, emotional, logistical, and reputational needs to promote well-being, retention, and successful adaptation."
-      ],
-      "journal": "Frontiers in medicine",
-      "date": "2026",
-      "authors": [
-        "Al-Eraky MM",
-        "Belogubova S",
-        "Kondratiuk M",
-        "Taylor D"
-      ],
-      "gmu_authors": [
-        "David Taylor"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3389/fmed.2026.1937943",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43005134/",
-      "first_seen": "2026-11-11"
-    },
-    {
       "pmid": "43030400",
       "title": "Macrognathia Secondary to Renal Osteodystrophy in a Hemodialysis Patient: A Case Report and Literature Review",
       "topic": "Dentistry and oral health",
@@ -2109,6 +2107,34 @@
       "doi": "10.7759/cureus.117775",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43011934/",
       "first_seen": "2026-11-12"
+    },
+    {
+      "pmid": "43005134",
+      "title": "Surviving the glocal ecosystem: Academic dissonance, cultural adaptation, and coping among international medical students in the Caribbean",
+      "topic": "Medical education",
+      "abstract": [
+        "Introduction: The globalization of medical education has increased international student mobility, with many students choosing to study abroad to gain exposure to different healthcare systems and cultural environments. Despite this global trend, limited research exists on the experiences of international students attending newly established medical schools in developing regions. This study aims to explore the decision-making process, motivations, challenges, and adaptation strategies of international medical students at a brand-new medical school founded in 2023 in the Caribbean.",
+        "Methods: A qualitative, descriptive phenomenological approach was employed to explore students' lived experiences. Semi-structured interviews were conducted with 12 international students of various backgrounds and demographics. The interview questions focused on decision-making, perceived benefits, academic and cultural challenges, and coping strategies. Thematic analysis was used to identify key patterns and themes.",
+        "Results: Students were primarily motivated by the ability to begin their medical education without delays, citing flexible admissions, immediate program availability, and small class sizes. Challenges included academic rigor, adjusting to the flipped classroom model, cultural differences, homesickness, limited island resources, and concerns about the school's newness. Adaptation strategies included personalized study methods, mindfulness, physical activity, social support networks, and environmental resourcefulness.",
+        "Discussion: International students chose Caribbean medical schools for accessible admissions, personalized education, and career alignment despite financial, social, and reputational challenges. They faced academic, cultural, and emotional pressures but used resilience and adaptive coping, achieving partial integration and academic progress, consistent with theoretical frameworks. These findings highlight the need for a comprehensive student support programme addressing academic, cultural, emotional, logistical, and reputational needs to promote well-being, retention, and successful adaptation."
+      ],
+      "journal": "Frontiers in medicine",
+      "date": "2026",
+      "authors": [
+        "Al-Eraky MM",
+        "Belogubova S",
+        "Kondratiuk M",
+        "Taylor D"
+      ],
+      "gmu_authors": [
+        "David Taylor"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3389/fmed.2026.1937943",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43005134/",
+      "first_seen": "2026-11-11"
     },
     {
       "pmid": "42985000",
