@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 18:43 UTC",
+  "updated": "2026-12-04 02:53 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -92,6 +92,73 @@
       "doi": "10.1080/13685538.2026.2696061",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42391314/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43129919",
+      "title": "Effectiveness and Safety of Tirzepatide in Adults With Type 2 Diabetes Initiated Before Ramadan Fasting: A Phase 4 Study",
+      "topic": "Diabetes and metabolism",
+      "abstract": [
+        "Aims: Managing Type 2 diabetes (T2D) during Ramadan fasting is challenging. The study aimed to generate prospective evidence on tirzepatide initiated before Ramadan and used per label throughout fasting.",
+        "Materials and methods: This Phase 4, multicentre, single-arm study conducted in the United Arab Emirates and Saudi Arabia enrolled adult patients with uncontrolled T2D across two Ramadans (2025, 2026) and analysed together. Tirzepatide treatment started 20-8 weeks before Ramadan and lasted 4-8 weeks after its start (end of study [EoS]). The primary endpoint was glycated haemoglobin (HbA1c) change from baseline to EoS. Secondary endpoints included percentage weight change and weekly 7-point self-monitoring blood glucose (SMBG). Safety data were analysed.",
+        "Results: Of 166 screened participants, 138 were dosed. Participants were predominantly male (63.8%); the mean (standard deviation [SD]) age was 46.8 (11.4) years. Baseline HbA1c and weight were 8.8% (1.8) and 91.9 (19.6) kg, respectively. Treatment duration was 16.9 (7.3) weeks. Tirzepatide was successfully escalated during Ramadan, with 60 (43.5%) escalations and 8 (5.8%) de-escalations. The number of days fasted per month was 24.8 (6.6). Change from baseline HbA1c and weight were -2.7% (95% confidence interval: -2.9, -2.5) and -9.3% (-10.5, -8.1), respectively. SMBG was stable during Ramadan. Hypoglycaemic incidence remained low; 6 participants reported Level 1 events during Ramadan. Gastrointestinal events were primarily mild to moderate and less frequent during than before Ramadan.",
+        "Conclusions: In patients with T2D who fasted during Ramadan, tirzepatide initiated before and escalated through Ramadan was associated with meaningful HbA1c and body weight reduction, with low hypoglycaemia rates and a generally favourable safety profile.",
+        "Trial registration: ClinicalTrials.gov: NCT06635057."
+      ],
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "Dec 03, 2026",
+      "authors": [
+        "Hassanein M",
+        "Dhanwal DK",
+        "Isailovic T",
+        "Bokhari S",
+        "Jallo MK",
+        "Aldossari K",
+        "Alotaibi M",
+        "Kenz S",
+        "Jabbar A",
+        "Lessan N",
+        "Ranta K",
+        "Orozco Del Pino P",
+        "Sarkar A",
+        "Al-Sofiani ME",
+        "Almehthel M"
+      ],
+      "gmu_authors": [
+        "Mahir K Jallo"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1111/dom.71629",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129919/",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "pmid": "43123318",
+      "title": "Postbiotics and microbiota-derived metabolites as future anti-inflammatory drugs: from plant molecules to microbial effectors",
+      "topic": "Pharmacy and drug research",
+      "abstract": [
+        "Chronic inflammation accounts for a large share of the global disease burden, yet corticosteroids, conventional immunosuppressants and biologics all carry infection risk, immunogenicity or loss of response. Live probiotics are contraindicated in the immunocompromised, critically ill and preterm patients in whom probiotic-attributable bacteraemia has been documented. Postbiotics - preparations of inanimate microorganisms and/or their components - may retain much of the molecular machinery involved in host signalling while removing the viable organism, although the degree of retained activity depends on the preparation and the inactivation method. This review makes the pharmacological case for developing postbiotics as anti-inflammatory drugs rather than nutraceuticals. It adopts an explicit and pragmatic extension of scope: purified microbiota-derived metabolites, which do not strictly meet the 2021 ISAPP consensus definition when administered without microbial biomass or cell components, are treated throughout as a separate, clearly labelled category of postbiotic-like effectors rather than as postbiotics. Three arguments are advanced. First, no advantage of viability has been demonstrated: a meta-analysis of 43 experimental inflammatory bowel disease studies detected no difference between heat-killed and live probiotics, but it tested for difference rather than equivalence, pre-specified no non-inferiority margin, and leaves confidence intervals compatible with modest differences; equivalence therefore remains unproven. Second, the class engages defined molecular targets - Toll-like receptor 2, NF-κB, the NLRP3 inflammasome, the aryl hydrocarbon receptor, Nrf2, free fatty acid receptor 2 and histone deacetylases - several of which already support small-molecule programmes. Third, many of the most tractable effectors are microbial biotransformation products of plant secondary metabolites, including urolithins, equol, indoles and deconjugated ginsenosides. Sixty-three tabulated entries drawn from 52 primary studies are graded for direction of effect and for level of mechanistic confirmation, and the randomised evidence is appraised including its null trials. Safety data are short-term and do not cover immunocompromised populations or multi-year dosing. Two gaps are decisive: exposure data reconciling in vitro mechanisms with achievable human concentrations, and the pharmacological discipline of defined dose units, characterised preparations and fit-for-purpose trial designs."
+      ],
+      "journal": "Archives of microbiology",
+      "date": "Dec 02, 2026",
+      "authors": [
+        "Chaitanya MVNL",
+        "Dhiman K",
+        "Patel M",
+        "Rani P",
+        "Kirbag S",
+        "Sengupta P"
+      ],
+      "gmu_authors": [
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1007/s00203-026-05358-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123318/",
+      "first_seen": "2026-12-04"
     },
     {
       "pmid": "42999643",
@@ -2024,6 +2091,32 @@
       "first_seen": "2026-11-27"
     },
     {
+      "pmid": "43030400",
+      "title": "Macrognathia Secondary to Renal Osteodystrophy in a Hemodialysis Patient: A Case Report and Literature Review",
+      "topic": "Dentistry and oral health",
+      "abstract": [
+        "Background: Renal osteodystrophy (ROD) is a complex metabolic bone disorder encompassing the full spectrum of skeletal abnormalities arising from chronic kidney disease-mineral and bone disorder (CKD-MBD). Although ROD is a well-recognized systemic complication of end-stage renal disease (ESRD), its manifestation as progressive maxillofacial enlargement macrognathia is rare and may precede recognition of the underlying nephropathy in clinical dental settings. The paper aims to report a case of ROD-associated macrognathia in a patient on long-term hemodialysis and a contemporary literature review. Case Presentation: We describe a 45-year-old female patient on long-term maintenance hemodialysis for ESRD secondary to Grade I bilateral nephropathy who presented to our dental clinic with a 6-month history of progressive, painless diffuse swelling of the mandibular anterior region that subsequently involved the hard palate. Oral examination revealed bilateral jaw enlargement, severe generalised periodontitis, xerostomia, uremic fetor, and hyposalivation. Panoramic radiography demonstrated ground-glass trabecular changes, cortical thinning, and loss of the inferior cortex. Histopathology of an incisional biopsy revealed features of fibrous replacement of medullary bone, irregular osteoid mineralization, increased osteoblastic activity, and osteoclastic resorption lacunae suggestive of osteitis fibrosa cystica. Conclusions: This case illustrates the importance of the dental clinician's role in recognizing the oral and maxillofacial manifestations of systemic metabolic disease. Macrognathia should be included in the differential diagnosis of jaw enlargement in any patient with a history of CKD or ESRD. Multidisciplinary collaboration between dentists, oral pathologists, and nephrologists is essential for timely diagnosis and optimal management."
+      ],
+      "journal": "Journal of clinical medicine",
+      "date": "Oct 23, 2026",
+      "authors": [
+        "Jaber M",
+        "Ingagou MS",
+        "Elameen AM",
+        "Prasad P",
+        "Ahmed M"
+      ],
+      "gmu_authors": [
+        "Mehzabin Ahmed"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3390/jcm15218256",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43030400/",
+      "first_seen": "2026-11-15"
+    },
+    {
       "pmid": "43016510",
       "title": "Severity, duration, and pattern of intraoperative hypotension and early postoperative cognitive decline in adults undergoing non-cardiac surgery: a prospective observational cohort study",
       "topic": "Surgery and anaesthesia",
@@ -2054,32 +2147,6 @@
       "doi": "10.3389/fmed.2026.1972338",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43016510/",
       "first_seen": "2026-11-13"
-    },
-    {
-      "pmid": "43030400",
-      "title": "Macrognathia Secondary to Renal Osteodystrophy in a Hemodialysis Patient: A Case Report and Literature Review",
-      "topic": "Dentistry and oral health",
-      "abstract": [
-        "Background: Renal osteodystrophy (ROD) is a complex metabolic bone disorder encompassing the full spectrum of skeletal abnormalities arising from chronic kidney disease-mineral and bone disorder (CKD-MBD). Although ROD is a well-recognized systemic complication of end-stage renal disease (ESRD), its manifestation as progressive maxillofacial enlargement macrognathia is rare and may precede recognition of the underlying nephropathy in clinical dental settings. The paper aims to report a case of ROD-associated macrognathia in a patient on long-term hemodialysis and a contemporary literature review. Case Presentation: We describe a 45-year-old female patient on long-term maintenance hemodialysis for ESRD secondary to Grade I bilateral nephropathy who presented to our dental clinic with a 6-month history of progressive, painless diffuse swelling of the mandibular anterior region that subsequently involved the hard palate. Oral examination revealed bilateral jaw enlargement, severe generalised periodontitis, xerostomia, uremic fetor, and hyposalivation. Panoramic radiography demonstrated ground-glass trabecular changes, cortical thinning, and loss of the inferior cortex. Histopathology of an incisional biopsy revealed features of fibrous replacement of medullary bone, irregular osteoid mineralization, increased osteoblastic activity, and osteoclastic resorption lacunae suggestive of osteitis fibrosa cystica. Conclusions: This case illustrates the importance of the dental clinician's role in recognizing the oral and maxillofacial manifestations of systemic metabolic disease. Macrognathia should be included in the differential diagnosis of jaw enlargement in any patient with a history of CKD or ESRD. Multidisciplinary collaboration between dentists, oral pathologists, and nephrologists is essential for timely diagnosis and optimal management."
-      ],
-      "journal": "Journal of clinical medicine",
-      "date": "Oct 23, 2026",
-      "authors": [
-        "Jaber M",
-        "Ingagou MS",
-        "Elameen AM",
-        "Prasad P",
-        "Ahmed M"
-      ],
-      "gmu_authors": [
-        "Mehzabin Ahmed"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3390/jcm15218256",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43030400/",
-      "first_seen": "2026-11-15"
     },
     {
       "pmid": "43011934",
