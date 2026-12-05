@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 02:53 UTC",
+  "updated": "2026-12-05 10:15 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -2065,6 +2065,43 @@
       "doi": "10.3390/dj14110705",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43082350/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "pmid": "43132842",
+      "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
+      "topic": "Cancer research",
+      "abstract": [
+        "Estrogen receptor (ER) status is a key clinical classifier in breast cancer, but its relationship with tumor metabolism remains incompletely understood. We integrated transcriptomic data from 1992 tumors with metabolomic, single-cell, and functional analyses to define ER-associated metabolic programs. ER-positive (ER+ve) tumors exhibited transcriptomic signatures of oxidative metabolism, including fatty acid and branched-chain amino acid catabolism, whereas ER-negative (ER-ve) tumors showed glycolytic and lipogenic reprogramming. Network analysis identified GATA3 and YBX1 as major context-specific regulators associated with ER+ve and ER-ve metabolic states, respectively. Single-cell analyses supported these findings, demonstrating enrichment of GATA3 in ER+ve tumor cells and YBX1 activity in triple-negative breast cancer cells. Functional perturbation and 13C-tracer experiments showed that altering GATA3 or YBX1 expression changed glucose and lipid substrate utilization. Loss of GATA3 increased ER+ve cell sensitivity to glycolytic and lipogenic inhibitors, doxorubicin, and combination treatments. In contrast, YBX1 depletion reduced sensitivity to metabolic inhibitors but enhanced doxorubicin sensitivity in ER-ve cells. Clinically, GATA3 regulon activity was independently associated with prognosis in ER+ve disease, whereas YBX1 regulon activity lacked independent prognostic significance after adjustment for clinical variables. These findings identify GATA3 and YBX1 as ER-specific metabolic regulators linking transcriptional programs, metabolic states, and therapeutic response in breast cancer."
+      ],
+      "journal": "Communications biology",
+      "date": "Aug 22, 2026",
+      "authors": [
+        "Hajnajafi K",
+        "Siddiqui FA",
+        "Karimbayli J",
+        "Zayyad SA",
+        "Khan ZA",
+        "Kumar B",
+        "Abubacker F",
+        "Chouaib S",
+        "Iqbal MA"
+      ],
+      "gmu_authors": [
+        "Kosar Hajnajafi",
+        "Javad Karimbayli",
+        "Sofiyat Ajoke Zayyad",
+        "Zahra Arshad Khan",
+        "Farhana Abubacker",
+        "Salem Chouaib",
+        "Mohammad Askandar Iqbal"
+      ],
+      "colleges": [
+        "Thumbay Research Institute for Precision Medicine",
+        "College of Medicine"
+      ],
+      "doi": "10.1038/s42003-026-10824-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132842/",
+      "first_seen": "2026-12-05"
     },
     {
       "pmid": "43092333",
