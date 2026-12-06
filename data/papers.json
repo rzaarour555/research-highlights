@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 10:15 UTC",
+  "updated": "2026-12-06 09:56 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -92,6 +92,36 @@
       "doi": "10.1080/13685538.2026.2696061",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42391314/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43143179",
+      "title": "The Taurine-TauT (SLC6A6) axis in hematologic malignancies: established mechanisms in myeloid Leukemia, evidence gaps in lymphoid disease, and therapeutic prospects",
+      "topic": "Cancer research",
+      "abstract": [
+        "Taurine, a non-proteinogenic sulfonic β-amino acid, has recently emerged as a niche-derived regulator of myeloid leukemogenesis. This review evaluates the taurine-taurine transporter (TauT; SLC6A6) axis in hematologic malignancies, distinguishing direct evidence from extrapolation. Bone marrow mesenchymal and osteolineage stromal cells express the biosynthetic enzymes CDO1 and CSAD, whereas leukemia cells rely on TauT-mediated uptake of stromal taurine. In murine acute myeloid leukemia (AML) and blast-crisis chronic myeloid leukemia, Slc6a6 loss or stromal Cdo1 knockdown impairs leukemic stem-cell function and disease progression. Taurine uptake activates mTORC1 and sustains glycolysis; rescue by pyruvate or constitutively active Rag GTPases supports a glycolytic, mTOR-dependent mechanism rather than primarily antioxidant activity. TAUT expression is elevated in venetoclax-resistant AML and pharmacological TAUT inhibition synergizes with venetoclax against primary human AML cells in vitro, although available inhibitors do not engage the target in vivo. Evidence from other cancers implicates mitochondrial taurine utilization and CD8+ T-cell exhaustion. High SLC6A6 expression predicts poor AML prognosis, while five independent 2025 cryo-EM structural studies enable rational inhibitor design. Evidence remains limited beyond myeloid disease, defining key research gaps."
+      ],
+      "journal": "Biochemical pharmacology",
+      "date": "Dec 05, 2026",
+      "authors": [
+        "Yadav A",
+        "Al-Alyan SS",
+        "Patgiri B",
+        "Uddin J",
+        "Ali Diab FM",
+        "Komala M",
+        "Kumar J",
+        "Gupta R",
+        "Das U"
+      ],
+      "gmu_authors": [
+        "Faten Mahmoud Ali Diab"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.bcp.2026.118704",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143179/",
+      "first_seen": "2026-12-06"
     },
     {
       "pmid": "43129919",
@@ -2037,36 +2067,6 @@
       "first_seen": "2026-10-18"
     },
     {
-      "pmid": "43082350",
-      "title": "Artificial Intelligence in Endodontics: A Narrative Review and Critical Synthesis of Diagnostic, Predictive, and Operational Applications",
-      "topic": "Dentistry and oral health",
-      "abstract": [
-        "Background/Objectives: Artificial intelligence (AI) research in endodontics has grown quickly, but the strength of the evidence differs between applications. This narrative review with structured evidence mapping examined diagnostic imaging, canal morphology, outcome prediction, large language models (LLMs), robotics and augmented reality, and operational uses such as case-difficulty assessment, triage and scheduling. Methods: Two anchor reviews were combined with a documented PubMed search to 30 September 2026, and studies were classified by design, sample, reference standard, validation, and evidence of clinical utility. Results: Periapical lesion detection has the largest evidence base: one meta-analysis reported pooled sensitivity of 0.925 and specificity of 0.852, although most included studies were at risk of bias and none was prospective. Fracture detection relies mainly on ex vivo data and is sensitive to image resolution. Outcome models showed modest to moderate discrimination in single-centre data. LLM studies reported 40% to 100% correct, appropriate, or concordant responses across different benchmarks and scoring rules, and outputs varied on repeated querying. Difficulty-assessment and scheduling tools have appeared since 2020 but have not been evaluated prospectively in clinical workflow. Conclusions: Technical performance has not yet been shown to translate into clinical benefit, and AI in endodontics should currently be used only as clinician-supervised decision support."
-      ],
-      "journal": "Dentistry journal",
-      "date": "Oct 30, 2026",
-      "authors": [
-        "Narayanan A",
-        "Chakravarthy D",
-        "Mishra V",
-        "Mohamed B",
-        "Titus TS"
-      ],
-      "gmu_authors": [
-        "Ashwin Narayanan",
-        "Vinaytosh Mishra",
-        "Bassem Mohamed",
-        "Tina Susan Titus"
-      ],
-      "colleges": [
-        "College of Dentistry",
-        "College of Management and AI in Healthcare"
-      ],
-      "doi": "10.3390/dj14110705",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43082350/",
-      "first_seen": "2026-11-26"
-    },
-    {
       "pmid": "43132842",
       "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
       "topic": "Cancer research",
@@ -2126,6 +2126,36 @@
       "doi": "10.3390/microorganisms14112468",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43092333/",
       "first_seen": "2026-11-27"
+    },
+    {
+      "pmid": "43082350",
+      "title": "Artificial Intelligence in Endodontics: A Narrative Review and Critical Synthesis of Diagnostic, Predictive, and Operational Applications",
+      "topic": "Dentistry and oral health",
+      "abstract": [
+        "Background/Objectives: Artificial intelligence (AI) research in endodontics has grown quickly, but the strength of the evidence differs between applications. This narrative review with structured evidence mapping examined diagnostic imaging, canal morphology, outcome prediction, large language models (LLMs), robotics and augmented reality, and operational uses such as case-difficulty assessment, triage and scheduling. Methods: Two anchor reviews were combined with a documented PubMed search to 30 September 2026, and studies were classified by design, sample, reference standard, validation, and evidence of clinical utility. Results: Periapical lesion detection has the largest evidence base: one meta-analysis reported pooled sensitivity of 0.925 and specificity of 0.852, although most included studies were at risk of bias and none was prospective. Fracture detection relies mainly on ex vivo data and is sensitive to image resolution. Outcome models showed modest to moderate discrimination in single-centre data. LLM studies reported 40% to 100% correct, appropriate, or concordant responses across different benchmarks and scoring rules, and outputs varied on repeated querying. Difficulty-assessment and scheduling tools have appeared since 2020 but have not been evaluated prospectively in clinical workflow. Conclusions: Technical performance has not yet been shown to translate into clinical benefit, and AI in endodontics should currently be used only as clinician-supervised decision support."
+      ],
+      "journal": "Dentistry journal",
+      "date": "Oct 30, 2026",
+      "authors": [
+        "Narayanan A",
+        "Chakravarthy D",
+        "Mishra V",
+        "Mohamed B",
+        "Titus TS"
+      ],
+      "gmu_authors": [
+        "Ashwin Narayanan",
+        "Vinaytosh Mishra",
+        "Bassem Mohamed",
+        "Tina Susan Titus"
+      ],
+      "colleges": [
+        "College of Dentistry",
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.3390/dj14110705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082350/",
+      "first_seen": "2026-11-26"
     },
     {
       "pmid": "43030400",
