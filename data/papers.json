@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 12:51 UTC",
+  "updated": "2026-12-10 16:25 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -122,6 +122,39 @@
       "doi": "10.1016/j.bcp.2026.118704",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143179/",
       "first_seen": "2026-12-06"
+    },
+    {
+      "pmid": "43157278",
+      "title": "Isatin-Oxadiazole-Triazole Hybrids as Dual GSK-3β/BACE-1 Inhibitors: Design, Synthesis, Biological Evaluation, and Molecular Docking Insights",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Background: Alzheimer's disease is a multifactorial disorder, which limits the effectiveness of single-target therapies and highlights the value of small molecules capable of simultaneously modulating tau- and amyloid-related pathways.",
+        "Methods: A focused series of seven isatin-1,3,4-oxadiazole-1,2,3-triazole hybrids (9a-g) was designed and synthesized as potential dual inhibitors of glycogen synthase kinase-3β (GSK-3β) and β-site amyloid precursor protein-cleaving enzyme 1 (BACE-1). The structures of the synthesized compounds were confirmed by elemental analysis and complementary spectroscopic techniques, including 1H and 13C NMR, COSY, and HMQC analysis. The compounds were evaluated for their in vitro inhibitory activities against both enzymes, and molecular docking studies were performed to investigate potential binding interactions.",
+        "Results: All derivatives exhibited dual inhibitory activity, with IC50 values of 10.53-334.80 nM against GSK-3β and 35.17-328.10 nM against BACE-1. Structure-activity relationship analysis revealed a pronounced positional dependence of substitution on the isatin scaffold. Although C-5 halogenation was generally unfavorable, particularly in the 5-bromo derivative 9c, relocating the bromine to C-6 afforded 9e, the most potent dual inhibitor in the series tested. Compound 9e inhibited GSK-3β and BACE-1 with IC50 values of 10.53 and 35.17 nM, respectively, displaying approximately 2.8-fold greater GSK-3β inhibitory potency than TWS119 and biochemical inhibitory activities comparable to the reference inhibitors staurosporine and verubecestat against their respective targets. Conversely, introducing a para-methoxy substituent on the triazole-linked phenyl ring was generally detrimental to activity. Molecular docking studies suggested plausible binding modes and potential interactions of 9e within the binding sites of both enzymes, consistent with its observed biochemical inhibitory activity.",
+        "Conclusion: These findings identify compound 9e as a promising starting point for further investigation and optimization as a dual GSK-3β/BACE-1 inhibitor. Additional studies are needed to determine whether its biochemical inhibitory activity translates into cellular effects on tau phosphorylation and APP processing, and to evaluate its cytotoxicity, blood-brain barrier permeability, pharmacokinetic properties, and potential therapeutic relevance to Alzheimer's disease."
+      ],
+      "journal": "Drug design, development and therapy",
+      "date": "2026",
+      "authors": [
+        "Eldehna WM",
+        "Tawfik DA",
+        "Elsayed ZM",
+        "Elnagar MR",
+        "Khaleel EF",
+        "Abosalim HM",
+        "Negmeldin AT",
+        "El Hassab MA",
+        "Tawfik HO"
+      ],
+      "gmu_authors": [
+        "Ahmed T Negmeldin"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.2147/DDDT.S652321",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157278/",
+      "first_seen": "2026-12-10"
     },
     {
       "pmid": "43129919",
@@ -596,6 +629,36 @@
       "first_seen": "2026-11-13"
     },
     {
+      "pmid": "43157537",
+      "title": "Beyond Body Mass Index (BMI): A Systematic Review of Central Adiposity and the Obesity Survival Paradox Across Heart Failure Phenotypes",
+      "topic": "Diabetes and metabolism",
+      "abstract": [
+        "Obesity contributes to the development of heart failure (HF), yet a higher body mass index (BMI) has frequently been associated with improved survival after HF is established, giving rise to the obesity paradox. This systematic review examined whether this paradox persists when adiposity is assessed using central anthropometric measures and whether associations differ across HF phenotypes and clinical outcomes. MEDLINE through PubMed, Embase, Scopus, Web of Science Core Collection, and the Cochrane Central Register of Controlled Trials were searched from inception through September 5, 2026. Longitudinal studies of adults with established HF that evaluated waist circumference (WC), waist-to-height ratio (WHtR), waist-to-hip ratio (WHR), or related indices alongside BMI were eligible. Owing to clinical and methodological heterogeneity, the findings were synthesized narratively. Seven studies comprising 25,408 participants were included, although the availability of central anthropometric measurements varied. Higher BMI was frequently associated with neutral or improved survival in unadjusted analyses, but this apparent benefit was attenuated or eliminated after comprehensive adjustment in several large cohorts. Central adiposity generally identified greater clinical risk, with the most consistent associations observed for HF hospitalization. In heart failure with preserved ejection fraction (HFpEF), abdominal obesity was associated with increased mortality, while WHtR identified widespread central adiposity and greater HF event risk. In heart failure with reduced ejection fraction (HFrEF), increasing WHtR was associated with hospitalization, although its adjusted relationship with mortality varied across populations and follow-up periods. A high-risk phenotype characterized by low BMI and elevated WHtR was identified in Asian patients, while higher WHR predicted mortality among women but not men in a mixed-ejection fraction (EF) cohort. Five studies had moderate and two had high overall risk of bias. The obesity paradox therefore appears to depend on adiposity measurement, outcome selection, and HF population rather than representing a uniform protective effect of excess fat. Combining BMI with central anthropometric measures may provide a more clinically informative characterization of obesity-related risk in HF."
+      ],
+      "journal": "Cureus",
+      "date": "Nov 2026",
+      "authors": [
+        "Asiwe R",
+        "Seif M",
+        "Kanwal S",
+        "Tariq M",
+        "Shahid R",
+        "Chatha KA",
+        "Shehata A",
+        "Atta Ullah M",
+        "Rafiq S"
+      ],
+      "gmu_authors": [
+        "Abdelrahman Shehata"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.7759/cureus.119313",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157537/",
+      "first_seen": "2026-12-10"
+    },
+    {
       "pmid": "42999971",
       "title": "Cognitive disengagement syndrome and alexisomia: examining the moderating role of anxiety-depression symptoms, stress, and insomnia symptoms among a sample of Lebanese adults",
       "topic": "Mental health",
@@ -625,6 +688,33 @@
       "doi": "10.1080/13548506.2026.2759978",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42999971/",
       "first_seen": "2026-11-09"
+    },
+    {
+      "pmid": "43156949",
+      "title": "Acute Ocular Keratopathy Secondary to Calotropis Latex Exposure: A Case Report in the United Arab Emirates",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Ocular exposure to Calotropis procera latex is an uncommon but clinically significant cause of toxic keratopathy, particularly in regions where the plant is endemic. The latex contains bioactive compounds capable of inducing corneal endothelial dysfunction and stromal edema, often with minimal epithelial involvement. We report a case of a 27-year-old male who presented with acute-onset redness, pain, and blurred vision in the right eye following accidental exposure to Calotropis procera latex. Initial examination revealed reduced visual acuity (6/24), conjunctival congestion, superficial punctate keratitis, and a quiet anterior chamber. Imaging with anterior segment optical coherence tomography and specular microscopy supported corneal involvement. After medical management, rapid clinical improvement was observed, with visual acuity improving to 6/9 within 24 hours and complete recovery to 6/6 within one week. Resolution of corneal edema, Descemet's folds, and conjunctival congestion was noted, with complete recovery at three weeks follow-up and no residual sequelae. Calotropis procera latex exposure can result in reversible toxic keratopathy, which should be treated with prompt irrigation and early initiation of topical corticosteroid therapy. Increased awareness is essential in regions where the plant is prevalent, including the Middle East."
+      ],
+      "journal": "Cureus",
+      "date": "Nov 2026",
+      "authors": [
+        "Sheik T",
+        "Tasneem M",
+        "Sharma G",
+        "Khadka S"
+      ],
+      "gmu_authors": [
+        "Thuslim Sheik",
+        "Marriam Tasneem",
+        "Gargi Sharma"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.7759/cureus.119294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156949/",
+      "first_seen": "2026-12-10"
     },
     {
       "pmid": "43017561",
@@ -816,100 +906,6 @@
       "first_seen": "2026-11-27"
     },
     {
-      "pmid": "43075975",
-      "title": "Comparative Binding Profiles of Co-Crystallized Ligands at Human Phosphodiesterase 1B Using Molecular Dynamics Simulations and Binding Free Energy Analysis",
-      "topic": "Brain and nervous system",
-      "abstract": [
-        "Phosphodiesterases (PDEs) biochemically break down cyclic adenosine monophosphate (cAMP) and cyclic guanosine monophosphate (cGMP), which functionally regulate cyclic nucleotide signaling pathways. cAMP/cGMP signaling has been associated with neurodegenerative disorders like Alzheimer's disease (AD). The present in silico study focuses on the three co-crystallized ligands 0NY, 8HM, and 8HP bound to phosphodiesterase 1B (PDE1B), assessing structural stability via root mean square deviation (RMSD), conformational dynamics via root mean square fluctuation (RMSF), and hydrogen bonding and binding energetics by molecular mechanics-generalized Born surface area (MM-GBSA) calculations. All molecular complexes stayed stable across the 300 ns molecular dynamics (MD) simulation, with RMSF calculations indicating local flexibility in recognition loops while maintaining overall structural stability. Further, the complexes had stable radius of gyration (Rg) profiles. Nonetheless, the 8HM-PDE1B complex was the most stable and showed the lowest backbone and atomic fluctuation. Principal component analysis (PCA) illustrated that the 8HM-PDE1B complex was stable, while the 8HP-PDE1B and 0NY-PDE1B complexes elicited comparatively broader conformational states. The high binding affinity of 8HM for PDE1B (-49.93 kcal/mol) was driven by van der Waals and electrostatic forces, with the binding energy decomposition assessment identifying residues I371, L388, Q421, and F424 with vital roles in ligand interactions. Conclusively, amongst the three compounds investigated, 8HM emerged as the strongest and most stable PDE1B ligand."
-      ],
-      "journal": "Chemical biology & drug design",
-      "date": "Nov 2026",
-      "authors": [
-        "Maurya S",
-        "Mathkor DM",
-        "Haque S",
-        "Singh SK",
-        "Upadhyay HC",
-        "Ahmad F",
-        "Ashraf GM"
-      ],
-      "gmu_authors": [
-        "Ghulam M Ashraf"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1111/cbdd.70439",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43075975/",
-      "first_seen": "2026-11-25"
-    },
-    {
-      "pmid": "43017782",
-      "title": "Toward Precision Andrology: Advancing Semen Testing to Resolve the Enigma of 'Idiopathic' Male Infertility",
-      "topic": "Mental health",
-      "abstract": [
-        "Despite decades of advancements, conventional semen analysis continues to leave nearly 40% of infertile men labeled as 'idiopathic', denoting abnormal semen parameters in the absence of remarkable abnormalities in genital examination. The emerging discipline of precision andrology attempts to bridge this diagnostic gap by integrating advanced semen examinations that cross-examine molecular, oxidative, and structural extents of sperm function. This review critically synthesizes evidence from recent experimental and clinical studies outlining how oxidative stress assays, sperm DNA fragmentation testing, chromatin packaging evaluation, epigenetic alteration assessment, and, proteomic and metabolomic profiling, collectively redefine male infertility diagnostics. These approaches expose mechanistic defects, redox imbalance, genomic and epigenomic instability, and subtle inflammatory or immune perturbations that remain invisible to traditional microscopy. We discuss their clinical translation, standardization challenges, and interpretive drawbacks while proposing a tiered framework that couples basic and advanced assessments for stepwise phenotyping. By reclassifying 'idiopathic' infertility into detectable categories such as redox-deficient, genomic-unstable, or immune-inflammatory subtypes, such precision diagnostics promise individualized interventions, optimized assisted reproduction strategies, and improved prognostic accuracy. The review underscores the urgent need for consistent reference ranges, validated cut-offs, and phenotype-based clinical trials to translate these research-grade tools into routine andrology practice, ultimately transforming the notion of 'idiopathic' male infertility from a diagnosis of exclusion to one of measurable functional insight."
-      ],
-      "journal": "American journal of men's health",
-      "date": "2026",
-      "authors": [
-        "Sengupta P",
-        "Dutta S",
-        "Elsuity MAE",
-        "Saleh R"
-      ],
-      "gmu_authors": [
-        "Pallav Sengupta"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1177/15579883261506476",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43017782/",
-      "first_seen": "2026-11-13"
-    },
-    {
-      "pmid": "43012368",
-      "title": "Redox and Inflammatory Mechanisms in PMOS and Endometriosis: A Critical Review of Microbial and Plant-Derived Interventions",
-      "topic": "Mental health",
-      "abstract": [
-        "Background: Polycystic ovary syndrome (PCOS) or polyendocrine metabolic ovarian syndrome (PMOS) and endometriosis arise from different endocrine and tissue disturbances, yet oxidative stress (OS) and inflammation connect their initiating processes to reproductive dysfunction.",
-        "Objective: In PMOS, redox-inflammatory signaling intersects with insulin resistance, androgen excess, and follicular dysfunction; in endometriosis, it supports estrogen-dependent lesion persistence, angiogenesis, and fibrosis. This narrative review examines these interactions and evaluates microbial and plant-derived interventions according to their mechanistic targets and clinical evidence.",
-        "Key findings: Selected probiotic, synbiotic, and phytochemical trials in PMOS report improvements in metabolic, endocrine, and oxidative-inflammatory measures. In endometriosis, human intervention findings are concentrated in pain outcomes, while evidence for modulation of lesion biology remains predominantly experimental. Across both disorders, formulation, biological compartment, baseline phenotype, and concomitant treatment influence interpretation of therapeutic effects. Microbial metabolism offers a potential link between the two intervention classes by modifying phytochemical exposure and generating bioactive metabolites.",
-        "Conclusions: The evidence-informed comparative framework identifies where mechanistic findings have reached clinical evaluation and where further translation is needed. Future trials should connect standardized interventions and disease-specific clinical outcomes with measurements of microbial function and redox signaling to establish which patients benefit and through which pathways."
-      ],
-      "journal": "Immunity, inflammation and disease",
-      "date": "Nov 2026",
-      "authors": [
-        "Hussain AA",
-        "Ali SM",
-        "Naser RSA",
-        "Abdullah SS",
-        "Barakat MI",
-        "Dutta S",
-        "Sengupta P",
-        "Chaitanya MVNL",
-        "Hegde P",
-        "Chakrabarti S",
-        "Rosas IM",
-        "Roychoudhury S"
-      ],
-      "gmu_authors": [
-        "Afnan Athar Hussain",
-        "Shafna Mohamed Ali",
-        "Ruaa Safwan Al Naser",
-        "Sahar Safari Abdullah",
-        "Mohamad Imadeddin Barakat",
-        "Pallav Sengupta"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1002/iid3.70581",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43012368/",
-      "first_seen": "2026-11-12"
-    },
-    {
       "pmid": "43132842",
       "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
       "topic": "Cancer research",
@@ -1001,6 +997,34 @@
       "first_seen": "2026-11-26"
     },
     {
+      "pmid": "43075975",
+      "title": "Comparative Binding Profiles of Co-Crystallized Ligands at Human Phosphodiesterase 1B Using Molecular Dynamics Simulations and Binding Free Energy Analysis",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Phosphodiesterases (PDEs) biochemically break down cyclic adenosine monophosphate (cAMP) and cyclic guanosine monophosphate (cGMP), which functionally regulate cyclic nucleotide signaling pathways. cAMP/cGMP signaling has been associated with neurodegenerative disorders like Alzheimer's disease (AD). The present in silico study focuses on the three co-crystallized ligands 0NY, 8HM, and 8HP bound to phosphodiesterase 1B (PDE1B), assessing structural stability via root mean square deviation (RMSD), conformational dynamics via root mean square fluctuation (RMSF), and hydrogen bonding and binding energetics by molecular mechanics-generalized Born surface area (MM-GBSA) calculations. All molecular complexes stayed stable across the 300 ns molecular dynamics (MD) simulation, with RMSF calculations indicating local flexibility in recognition loops while maintaining overall structural stability. Further, the complexes had stable radius of gyration (Rg) profiles. Nonetheless, the 8HM-PDE1B complex was the most stable and showed the lowest backbone and atomic fluctuation. Principal component analysis (PCA) illustrated that the 8HM-PDE1B complex was stable, while the 8HP-PDE1B and 0NY-PDE1B complexes elicited comparatively broader conformational states. The high binding affinity of 8HM for PDE1B (-49.93 kcal/mol) was driven by van der Waals and electrostatic forces, with the binding energy decomposition assessment identifying residues I371, L388, Q421, and F424 with vital roles in ligand interactions. Conclusively, amongst the three compounds investigated, 8HM emerged as the strongest and most stable PDE1B ligand."
+      ],
+      "journal": "Chemical biology & drug design",
+      "date": "Nov 2026",
+      "authors": [
+        "Maurya S",
+        "Mathkor DM",
+        "Haque S",
+        "Singh SK",
+        "Upadhyay HC",
+        "Ahmad F",
+        "Ashraf GM"
+      ],
+      "gmu_authors": [
+        "Ghulam M Ashraf"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1111/cbdd.70439",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43075975/",
+      "first_seen": "2026-11-25"
+    },
+    {
       "pmid": "43030400",
       "title": "Macrognathia Secondary to Renal Osteodystrophy in a Hemodialysis Patient: A Case Report and Literature Review",
       "topic": "Dentistry and oral health",
@@ -1025,6 +1049,31 @@
       "doi": "10.3390/jcm15218256",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43030400/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "pmid": "43017782",
+      "title": "Toward Precision Andrology: Advancing Semen Testing to Resolve the Enigma of 'Idiopathic' Male Infertility",
+      "topic": "Mental health",
+      "abstract": [
+        "Despite decades of advancements, conventional semen analysis continues to leave nearly 40% of infertile men labeled as 'idiopathic', denoting abnormal semen parameters in the absence of remarkable abnormalities in genital examination. The emerging discipline of precision andrology attempts to bridge this diagnostic gap by integrating advanced semen examinations that cross-examine molecular, oxidative, and structural extents of sperm function. This review critically synthesizes evidence from recent experimental and clinical studies outlining how oxidative stress assays, sperm DNA fragmentation testing, chromatin packaging evaluation, epigenetic alteration assessment, and, proteomic and metabolomic profiling, collectively redefine male infertility diagnostics. These approaches expose mechanistic defects, redox imbalance, genomic and epigenomic instability, and subtle inflammatory or immune perturbations that remain invisible to traditional microscopy. We discuss their clinical translation, standardization challenges, and interpretive drawbacks while proposing a tiered framework that couples basic and advanced assessments for stepwise phenotyping. By reclassifying 'idiopathic' infertility into detectable categories such as redox-deficient, genomic-unstable, or immune-inflammatory subtypes, such precision diagnostics promise individualized interventions, optimized assisted reproduction strategies, and improved prognostic accuracy. The review underscores the urgent need for consistent reference ranges, validated cut-offs, and phenotype-based clinical trials to translate these research-grade tools into routine andrology practice, ultimately transforming the notion of 'idiopathic' male infertility from a diagnosis of exclusion to one of measurable functional insight."
+      ],
+      "journal": "American journal of men's health",
+      "date": "2026",
+      "authors": [
+        "Sengupta P",
+        "Dutta S",
+        "Elsuity MAE",
+        "Saleh R"
+      ],
+      "gmu_authors": [
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1177/15579883261506476",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43017782/",
+      "first_seen": "2026-11-13"
     },
     {
       "pmid": "43016510",
@@ -1057,6 +1106,47 @@
       "doi": "10.3389/fmed.2026.1972338",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43016510/",
       "first_seen": "2026-11-13"
+    },
+    {
+      "pmid": "43012368",
+      "title": "Redox and Inflammatory Mechanisms in PMOS and Endometriosis: A Critical Review of Microbial and Plant-Derived Interventions",
+      "topic": "Mental health",
+      "abstract": [
+        "Background: Polycystic ovary syndrome (PCOS) or polyendocrine metabolic ovarian syndrome (PMOS) and endometriosis arise from different endocrine and tissue disturbances, yet oxidative stress (OS) and inflammation connect their initiating processes to reproductive dysfunction.",
+        "Objective: In PMOS, redox-inflammatory signaling intersects with insulin resistance, androgen excess, and follicular dysfunction; in endometriosis, it supports estrogen-dependent lesion persistence, angiogenesis, and fibrosis. This narrative review examines these interactions and evaluates microbial and plant-derived interventions according to their mechanistic targets and clinical evidence.",
+        "Key findings: Selected probiotic, synbiotic, and phytochemical trials in PMOS report improvements in metabolic, endocrine, and oxidative-inflammatory measures. In endometriosis, human intervention findings are concentrated in pain outcomes, while evidence for modulation of lesion biology remains predominantly experimental. Across both disorders, formulation, biological compartment, baseline phenotype, and concomitant treatment influence interpretation of therapeutic effects. Microbial metabolism offers a potential link between the two intervention classes by modifying phytochemical exposure and generating bioactive metabolites.",
+        "Conclusions: The evidence-informed comparative framework identifies where mechanistic findings have reached clinical evaluation and where further translation is needed. Future trials should connect standardized interventions and disease-specific clinical outcomes with measurements of microbial function and redox signaling to establish which patients benefit and through which pathways."
+      ],
+      "journal": "Immunity, inflammation and disease",
+      "date": "Nov 2026",
+      "authors": [
+        "Hussain AA",
+        "Ali SM",
+        "Naser RSA",
+        "Abdullah SS",
+        "Barakat MI",
+        "Dutta S",
+        "Sengupta P",
+        "Chaitanya MVNL",
+        "Hegde P",
+        "Chakrabarti S",
+        "Rosas IM",
+        "Roychoudhury S"
+      ],
+      "gmu_authors": [
+        "Afnan Athar Hussain",
+        "Shafna Mohamed Ali",
+        "Ruaa Safwan Al Naser",
+        "Sahar Safari Abdullah",
+        "Mohamad Imadeddin Barakat",
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1002/iid3.70581",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43012368/",
+      "first_seen": "2026-11-12"
     },
     {
       "pmid": "43011934",
