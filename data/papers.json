@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 16:25 UTC",
+  "updated": "2026-12-11 17:41 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -27,6 +27,43 @@
       "doi": "10.1016/j.gene.2026.150431",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42822610/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43020291",
+      "title": "Irosustat and STX140 improve cognitive function and modulate amyloid, oxidative stress, and inflammatory pathways in experimental Alzheimer's disease",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Alzheimer's disease (AD) is currently the most prevalent neurodegenerative disorder affecting the geriatric population. The pathology of AD has been described as neuronal loss caused by the accumulation of beta-amyloid plaques and the formation of neurofibrillary tangles resulting from tau protein phosphorylation. This study aimed to investigate the therapeutic potential of steroid sulfatase inhibition using two drugs, the clinical steroid sulfatase inhibitor Irosustat and the multi-targeting preclinical candidate STX140, in scopolamine-induced AD in male Wistar rats compared to Donepezil as a standard drug. Behavioral tests such as the Open Field Test, Elevated Plus Maze Test, and Morris Water Maze Test were conducted to confirm the disease state and assess any improvement. At the end of the study, the animals were dissected to collect blood and brain samples for morphological, histological, immunohistochemical, biochemical, quantitative polymerase chain reaction and western blotting analyses. Treatment with Irosustat or STX140 improved learning, memory, and cognitive function compared with the disease group. The treated groups showed lowered brain tissue Aβ-40 & 42 levels, acetylcholinesterase activity, oxidative stress, and inflammatory markers. Morphological assessments showed that the drugs protected against brain atrophy and neuronal loss. Irosustat and STX140 are therefore promising therapeutic candidates for the management of Alzheimer's Disease."
+      ],
+      "journal": "Biochemical pharmacology",
+      "date": "Jan 2027",
+      "authors": [
+        "Anbar HS",
+        "Lozon Y",
+        "Khodr V",
+        "Jabr R",
+        "Elnazier M",
+        "Zarzour T",
+        "Nasir R",
+        "Ahmed S",
+        "Malahifci R",
+        "El-Gamal MI",
+        "Abdullatif M",
+        "Ahmed M",
+        "Dohle W",
+        "Potter BVL",
+        "Hassan HM"
+      ],
+      "gmu_authors": [
+        "Mohamed Abdullatif",
+        "Marium Ahmed"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.1016/j.bcp.2026.118618",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020291/",
+      "first_seen": "2026-11-13"
     },
     {
       "pmid": "42895785",
@@ -315,6 +352,30 @@
       "first_seen": "2026-11-09"
     },
     {
+      "pmid": "42994758",
+      "title": "Lactate in cardiovascular-kidney-metabolic syndrome: an evidence synthesis and a hypothesis-generating framework for dynamic assessment",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Cardiovascular-kidney-metabolic (CKM) syndrome is staged with measures that capture organ-specific abnormality rather than integrated metabolic reserve under stress. Lactate is a circulating fuel and signal exchanged among every organ the syndrome names. We synthesise the human evidence on lactate handling across adipose tissue, skeletal muscle, kidney, liver and myocardium, and on what resting and dynamic lactate measurement has shown. That evidence contains two negative findings: in ARIC, the association of resting lactate with incident diabetes was lost after adjustment for fasting glucose and insulin, and the only direct comparison with cardiorespiratory fitness in metabolic syndrome found no independent lactate signal. Against this evidence we propose lactate resilience - blood-lactate excursion and recovery relative to standardised external work - as a hypothesis-generating framework only; it is not a biomarker, score, diagnosis or treatment target and does not alter CKM management. The contribution of this framework is not a demonstration of clinical value but a falsifiable specification: prespecified abandonment criteria (redundancy with peak oxygen uptake, ventilatory threshold and measured physical activity) and negative controls (tracking of renal function alone; attenuation after adjustment for glycaemia and fitness) against which the construct can be tested and, if necessary, discarded."
+      ],
+      "journal": "Diabetes research and clinical practice",
+      "date": "Dec 2026",
+      "authors": [
+        "Mishra A",
+        "Mishra P",
+        "Mishra V"
+      ],
+      "gmu_authors": [
+        "Vinaytosh Mishra"
+      ],
+      "colleges": [
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.1016/j.diabres.2026.113641",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994758/",
+      "first_seen": "2026-11-08"
+    },
+    {
       "pmid": "42921916",
       "title": "Targeting the gut-brain axis with Bifidobacterium breve in neurodegeneration: A comprehensive narrative review of current evidence in Alzheimer's disease and cognitive aging",
       "topic": "Brain and nervous system",
@@ -394,6 +455,39 @@
       "doi": "10.1007/s40122-026-00889-w",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42842184/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43166360",
+      "title": "Comparative host-virus transcriptomic profiling of Ebola and Marburg virus infection in human iPSC-derived gut organoids reveals a Marburg-dominant interferon response",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Background: Marburg virus (MARV) and Ebola virus (EBOV) diseases are high-consequence hemorrhagic fevers that arise in episodic outbreaks, and the host response of human intestinal epithelium to the two viruses has not been systematically compared. This study analyzed public RNA-seq data from human induced pluripotent stem cell (iPSC)-derived gut organoids to compare host and viral transcription after EBOV and MARV infection.",
+        "Methods: Two publicly available infection RNA-seq datasets from the Gene Expression Omnibus (GSE300073, colonic organoids, 1 and 3 days post-infection [dpi]; GSE298600, intestinal organoids, 3 dpi; 27 samples) from one published study were analyzed using a consistent computational workflow that models gene-count data within each dataset, controls false discovery, stabilizes effect estimates, and retains signals that agree across datasets. GSE300073 was modeled with a condition-by-dpi group factor and GSE298600 with a condition model. Genes with adjusted p < 0.05 and |log2 fold change| ≥ 1 in the same direction in both series were called replicated. Host-only scores, regression against viral read burden (3-dpi samples only, or all infected samples adjusted for series and dpi), viral transcriptional program indices, and enrichment analysis were added.",
+        "Results: Comparative analysis identified 126 genes for MARV versus Mock (120 host genes), 29 for EBOV versus Mock (22 host genes), and 107 for EBOV versus MARV (93 host genes). MARV showed a prominent interferon response, with 38 host genes mapping to Hallmark interferon sets and 131 enriched terms. Leading genes included OASL, OAS2, IFIT1, CXCL10, and IFIT2. EBOV showed no enriched interferon terms. Only three host genes (ACHE, CNTNAP1, and CSF1) were shared between viruses, and only CSF1 belonged to a Hallmark interferon set. Overlap of the virus-versus-Mock gene sets with those of the all-sample analysis was limited (Jaccard indices 0.351 and 0.378). Viral read burden was not associated with the host-only response score of either virus; in EBOV-infected samples at 3 dpi (n = 6), higher viral burden was associated with lower Hallmark interferon-alpha and interferon-gamma scores, an association not seen after adjustment for dpi in all nine samples.",
+        "Conclusions: These findings describe a stronger interferon response to MARV than to EBOV in gut organoids; because these gene sets depend on analytical choices, they are hypothesis-generating and warrant validation in independent organoids and clinically relevant specimens."
+      ],
+      "journal": "Journal of infection and public health",
+      "date": "Nov 30, 2026",
+      "authors": [
+        "Hariri S",
+        "Faidah H",
+        "Babalghith AO",
+        "Johargy AK",
+        "Bantun F",
+        "Ahmad F",
+        "Mathkor DM",
+        "Haque S",
+        "Ashraf GM"
+      ],
+      "gmu_authors": [
+        "Ghulam M Ashraf"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.jiph.2026.103439",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166360/",
+      "first_seen": "2026-12-11"
     },
     {
       "pmid": "43103146",
@@ -592,43 +686,6 @@
       "first_seen": "2026-11-27"
     },
     {
-      "pmid": "43020291",
-      "title": "Irosustat and STX140 improve cognitive function and modulate amyloid, oxidative stress, and inflammatory pathways in experimental Alzheimer's disease",
-      "topic": "Brain and nervous system",
-      "abstract": [
-        "Alzheimer's disease (AD) is currently the most prevalent neurodegenerative disorder affecting the geriatric population. The pathology of AD has been described as neuronal loss caused by the accumulation of beta-amyloid plaques and the formation of neurofibrillary tangles resulting from tau protein phosphorylation. This study aimed to investigate the therapeutic potential of steroid sulfatase inhibition using two drugs, the clinical steroid sulfatase inhibitor Irosustat and the multi-targeting preclinical candidate STX140, in scopolamine-induced AD in male Wistar rats compared to Donepezil as a standard drug. Behavioral tests such as the Open Field Test, Elevated Plus Maze Test, and Morris Water Maze Test were conducted to confirm the disease state and assess any improvement. At the end of the study, the animals were dissected to collect blood and brain samples for morphological, histological, immunohistochemical, biochemical, quantitative polymerase chain reaction and western blotting analyses. Treatment with Irosustat or STX140 improved learning, memory, and cognitive function compared with the disease group. The treated groups showed lowered brain tissue Aβ-40 & 42 levels, acetylcholinesterase activity, oxidative stress, and inflammatory markers. Morphological assessments showed that the drugs protected against brain atrophy and neuronal loss. Irosustat and STX140 are therefore promising therapeutic candidates for the management of Alzheimer's Disease."
-      ],
-      "journal": "Biochemical pharmacology",
-      "date": "Nov 12, 2026",
-      "authors": [
-        "Anbar HS",
-        "Lozon Y",
-        "Khodr V",
-        "Jabr R",
-        "Elnazier M",
-        "Zarzour T",
-        "Nasir R",
-        "Ahmed S",
-        "Malahifci R",
-        "El-Gamal MI",
-        "Abdullatif M",
-        "Ahmed M",
-        "Dohle W",
-        "Potter BVL",
-        "Hassan HM"
-      ],
-      "gmu_authors": [
-        "Mohamed Abdullatif",
-        "Marium Ahmed"
-      ],
-      "colleges": [
-        "College of Pharmacy"
-      ],
-      "doi": "10.1016/j.bcp.2026.118618",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43020291/",
-      "first_seen": "2026-11-13"
-    },
-    {
       "pmid": "43157537",
       "title": "Beyond Body Mass Index (BMI): A Systematic Review of Central Adiposity and the Obesity Survival Paradox Across Heart Failure Phenotypes",
       "topic": "Diabetes and metabolism",
@@ -743,30 +800,6 @@
       "first_seen": "2026-11-13"
     },
     {
-      "pmid": "42994758",
-      "title": "Lactate in cardiovascular-kidney-metabolic syndrome: an evidence synthesis and a hypothesis-generating framework for dynamic assessment",
-      "topic": "Diabetes and metabolism",
-      "abstract": [
-        "Cardiovascular-kidney-metabolic (CKM) syndrome is staged with measures that capture organ-specific abnormality rather than integrated metabolic reserve under stress. Lactate is a circulating fuel and signal exchanged among every organ the syndrome names. We synthesise the human evidence on lactate handling across adipose tissue, skeletal muscle, kidney, liver and myocardium, and on what resting and dynamic lactate measurement has shown. That evidence contains two negative findings: in ARIC, the association of resting lactate with incident diabetes was lost after adjustment for fasting glucose and insulin, and the only direct comparison with cardiorespiratory fitness in metabolic syndrome found no independent lactate signal. Against this evidence we propose lactate resilience - blood-lactate excursion and recovery relative to standardised external work - as a hypothesis-generating framework only; it is not a biomarker, score, diagnosis or treatment target and does not alter CKM management. The contribution of this framework is not a demonstration of clinical value but a falsifiable specification: prespecified abandonment criteria (redundancy with peak oxygen uptake, ventilatory threshold and measured physical activity) and negative controls (tracking of renal function alone; attenuation after adjustment for glycaemia and fitness) against which the construct can be tested and, if necessary, discarded."
-      ],
-      "journal": "Diabetes research and clinical practice",
-      "date": "Nov 06, 2026",
-      "authors": [
-        "Mishra A",
-        "Mishra P",
-        "Mishra V"
-      ],
-      "gmu_authors": [
-        "Vinaytosh Mishra"
-      ],
-      "colleges": [
-        "College of Management and AI in Healthcare"
-      ],
-      "doi": "10.1016/j.diabres.2026.113641",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42994758/",
-      "first_seen": "2026-11-08"
-    },
-    {
       "pmid": "42991533",
       "title": "Transposition of the Mandibular Right Second Premolar Into the First Molar Space: A Case Report",
       "topic": "Dentistry and oral health",
@@ -870,42 +903,6 @@
       "first_seen": "2026-11-05"
     },
     {
-      "pmid": "43093328",
-      "title": "Deferasirox, an Oral Iron Chelator, Confers Antidepressant and Procognitive Effects in a Rat Model of Depression: Hippocampal Ferroptosis, Synaptopathy, and Neurodegeneration",
-      "topic": "Mental health",
-      "abstract": [
-        "Background: Disrupted iron homeostasis is increasingly perceived as a key driver of major depressive disorder pathogenesis; hence, targeting ferroptotic cascades may reveal novel therapeutic targets. This study evaluated the neuroprotective potential of the oral iron chelator deferasirox (DEF) against chronic unpredictable mild stress (CUMS)-induced depressive-like behaviors and cognitive deficits in Wistar rats. Methods: We specifically explored whether DEF could provide neuroprotection by targeting ferroptotic and oxidative stress pathways. Male Wistar rats were exposed to a 6-week CUMS protocol and treated with DEF (10, 20, or 40 mg/kg). Results: CUMS-exposed rats exhibited significant anhedonia, behavioral despair, and impaired spatial and recognition memory. Further analyses revealed a reduction in colonic and choroid plexus occludin, reflecting compromised structural integrity of both the intestinal and blood-CSF barriers, accompanied by enhanced hippocampal iron accumulation with increased Acyl-CoA synthetase long-chain family member 4 (ACSL4), Acyl-CoA synthetase family member 2 (ACSF2), and citrate synthase expression, alongside exaggerated oxidative stress and deficient neuroprotective mediators, specifically BDNF and synaptophysin, and increased neurofibrillary tangle (NFT) deposition, collectively exacerbating neurodegenerative pathology. DEF treatment ameliorated most of these effects, significantly reducing iron deposition, attenuating ferroptosis-related signaling, reducing oxidative stress, diminishing the ongoing neurodegeneration, and replenishing the depleted pool of BDNF and synaptophysin, which was accompanied by a reduction in depressive-like symptoms and improved cognitive functions. Conclusions: These findings support a link between ferroptosis-related signaling and depression-like phenotypes, reinforcing the concept of a metal-driven component in depression pathophysiology and offering a mechanistic rationale for further exploring targeting ferroptotic pathways and central iron regulation as potential targeted strategies in depression management."
-      ],
-      "journal": "Pharmaceuticals (Basel, Switzerland)",
-      "date": "Nov 02, 2026",
-      "authors": [
-        "Aboul-Fotouh S",
-        "Habib MZ",
-        "Elnahas EM",
-        "Aboul-Ela YM",
-        "Abdel-Latif GA",
-        "Abbas SS",
-        "Elshaffei IM",
-        "El Magdoub HM",
-        "Sadek DR",
-        "Eid DM",
-        "Elsyade RH",
-        "Mohamed SMY",
-        "Elshaer MMAR",
-        "Mahmoud Y",
-        "Khedr LH"
-      ],
-      "gmu_authors": [
-        "Yasmin M Aboul-Ela"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3390/ph19111743",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43093328/",
-      "first_seen": "2026-11-27"
-    },
-    {
       "pmid": "43132842",
       "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
       "topic": "Cancer research",
@@ -941,6 +938,42 @@
       "doi": "10.1038/s42003-026-10824-6",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132842/",
       "first_seen": "2026-12-05"
+    },
+    {
+      "pmid": "43093328",
+      "title": "Deferasirox, an Oral Iron Chelator, Confers Antidepressant and Procognitive Effects in a Rat Model of Depression: Hippocampal Ferroptosis, Synaptopathy, and Neurodegeneration",
+      "topic": "Mental health",
+      "abstract": [
+        "Background: Disrupted iron homeostasis is increasingly perceived as a key driver of major depressive disorder pathogenesis; hence, targeting ferroptotic cascades may reveal novel therapeutic targets. This study evaluated the neuroprotective potential of the oral iron chelator deferasirox (DEF) against chronic unpredictable mild stress (CUMS)-induced depressive-like behaviors and cognitive deficits in Wistar rats. Methods: We specifically explored whether DEF could provide neuroprotection by targeting ferroptotic and oxidative stress pathways. Male Wistar rats were exposed to a 6-week CUMS protocol and treated with DEF (10, 20, or 40 mg/kg). Results: CUMS-exposed rats exhibited significant anhedonia, behavioral despair, and impaired spatial and recognition memory. Further analyses revealed a reduction in colonic and choroid plexus occludin, reflecting compromised structural integrity of both the intestinal and blood-CSF barriers, accompanied by enhanced hippocampal iron accumulation with increased Acyl-CoA synthetase long-chain family member 4 (ACSL4), Acyl-CoA synthetase family member 2 (ACSF2), and citrate synthase expression, alongside exaggerated oxidative stress and deficient neuroprotective mediators, specifically BDNF and synaptophysin, and increased neurofibrillary tangle (NFT) deposition, collectively exacerbating neurodegenerative pathology. DEF treatment ameliorated most of these effects, significantly reducing iron deposition, attenuating ferroptosis-related signaling, reducing oxidative stress, diminishing the ongoing neurodegeneration, and replenishing the depleted pool of BDNF and synaptophysin, which was accompanied by a reduction in depressive-like symptoms and improved cognitive functions. Conclusions: These findings support a link between ferroptosis-related signaling and depression-like phenotypes, reinforcing the concept of a metal-driven component in depression pathophysiology and offering a mechanistic rationale for further exploring targeting ferroptotic pathways and central iron regulation as potential targeted strategies in depression management."
+      ],
+      "journal": "Pharmaceuticals (Basel, Switzerland)",
+      "date": "Nov 02, 2026",
+      "authors": [
+        "Aboul-Fotouh S",
+        "Habib MZ",
+        "Elnahas EM",
+        "Aboul-Ela YM",
+        "Abdel-Latif GA",
+        "Abbas SS",
+        "Elshaffei IM",
+        "El Magdoub HM",
+        "Sadek DR",
+        "Eid DM",
+        "Elsyade RH",
+        "Mohamed SMY",
+        "Elshaer MMAR",
+        "Mahmoud Y",
+        "Khedr LH"
+      ],
+      "gmu_authors": [
+        "Yasmin M Aboul-Ela"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3390/ph19111743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093328/",
+      "first_seen": "2026-11-27"
     },
     {
       "pmid": "43092333",
