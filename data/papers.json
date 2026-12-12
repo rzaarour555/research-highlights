@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 17:41 UTC",
+  "updated": "2026-12-12 16:33 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -192,6 +192,37 @@
       "doi": "10.2147/DDDT.S652321",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43157278/",
       "first_seen": "2026-12-10"
+    },
+    {
+      "pmid": "43173717",
+      "title": "Intolerance of Uncertainty and Developmental Support Competency Among NICU Nurses: Serial Mediation by Clinical Decision-Making Self-Confidence and Work Engagement",
+      "topic": "Reproductive health",
+      "abstract": [
+        "Background: Developmental-support competency is essential for delivering individualized, family-centered care in neonatal intensive care units (NICUs). However, the psychological and motivational factors associated with this competency remain insufficiently understood.",
+        "Aim: This study aimed to examine the association between intolerance of uncertainty and developmental-support competency among NICU nurses and investigate the sequential mediating roles of clinical decision-making self-confidence and work engagement.",
+        "Methods: A multicenter cross-sectional study used convenience sampling to recruit 319 NICU nurses from five hospitals across three Egyptian governorates. Data were collected using validated instruments assessing intolerance of uncertainty, clinical decision-making self-confidence, work engagement, and developmental-support competency. Pearson correlation, multiple regression, and sequential mediation analyses using Hayes' PROCESS Model 6 with 5000 bootstrap resamples were performed.",
+        "Results: Intolerance of uncertainty was negatively correlated with clinical decision-making self-confidence (r = -0.254, p < 0.001) and developmental-support competency (r = -0.114, p = 0.042). In the unadjusted outcome model, clinical decision-making self-confidence (B = 0.235, 95% CI [0.134, 0.336]) and work engagement (B = 0.346, 95% CI [0.246, 0.446]) were positively associated with developmental-support competency. The model explained 36.3% of its variance. In the unadjusted mediation analysis, the 95% bootstrap confidence intervals excluded zero for the negative indirect associations through self-confidence alone and through both mediators in sequence, as well as for the positive indirect association through work engagement alone. The total indirect association had a confidence interval that included zero (B = -0.052, 95% bootstrap CI [-0.132, 0.021]). After covariate adjustment, both negative indirect associations were attenuated and their confidence intervals included zero. The positive indirect association through work engagement remained similar in magnitude, and its confidence interval continued to exclude zero (B = 0.051, 95% bootstrap CI [0.019, 0.087]). However, its confidence interval included zero in a sensitivity model allowing nonlinear relationships.",
+        "Conclusion: The indirect association through work engagement remained after adjustment for measured professional and workplace characteristics but was sensitive to model specification. Evidence for the sequential indirect association was sensitive to covariate adjustment. The cross-sectional design precludes conclusions about temporal order or causation."
+      ],
+      "journal": "Healthcare (Basel, Switzerland)",
+      "date": "Dec 03, 2026",
+      "authors": [
+        "Ibrahim R",
+        "Baraka NIM",
+        "Alabbasi Y",
+        "Elhadary SMM",
+        "Mohamed AH",
+        "Hendy A"
+      ],
+      "gmu_authors": [
+        "Samar Mahmoud Mohamed Elhadary"
+      ],
+      "colleges": [
+        "College of Nursing"
+      ],
+      "doi": "10.3390/healthcare14234179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173717/",
+      "first_seen": "2026-12-12"
     },
     {
       "pmid": "43129919",
@@ -490,30 +521,90 @@
       "first_seen": "2026-12-11"
     },
     {
-      "pmid": "43103146",
-      "title": "Breast cancer in the precision oncology era: therapeutic advances, challenges, and future directions",
-      "topic": "Cancer research",
+      "pmid": "43173581",
+      "title": "A Comparative Study of Outcomes of Over-the-Counter Medication Use Among Patients with Cardiovascular Disease and Other Chronic Disorders",
+      "topic": "Heart and circulation",
       "abstract": [
-        "Breast cancer continues to be the most commonly diagnosed cancer in the world. In high-income countries, the rates of death are decreasing thanks to advanced detection and treatment options. At the same time, differences still exist between countries. This literature review will collect and summarize all available knowledge that exists in the field of breast cancer treatment process by utilizing molecular subtypes, new targeted therapies, innovative diagnostic technologies, and issues related to access problems in one composition. It covers the entire journey from common treatment to precision treatment based on the efficiency of novel antibody-drug conjugates (ADCs) in cases of HER2-low status and metastatic cancer. Apart from that, the review covers the practical usage of novel techniques like machine learning, radiomics, and ctDNA technologies. But compared to other publications on the topic, this paper incorporates the global equity gap issue in its analysis, pointing out how increasing financial toxicity and infrastructural problems prevent the democratization of precision medicine. We conclude that realizing the full potential of precision oncology requires not only molecular innovations but also targeted global health policies and decentralized infrastructure to ensure equitable, worldwide access to these life-saving technologies."
+        "Background: Over-the-counter (OTC) medications and herbal products are widely used for the self-management of acute symptoms and chronic diseases. Although these products are generally perceived as safe and accessible, concerns remain regarding adverse events (AEs), healthcare costs, and potential drug interactions, particularly among individuals with cardiovascular disease (CVD). Comparative evidence evaluating OTC use between patients with CVD and those with other chronic conditions remains limited. Aim: The aim was to compare patterns of OTC and herbal medication use, adherence to the instructions, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction among patients with CVD and with other chronic conditions in the United Arab Emirates (UAE). Methods: A comparative cross-sectional study was conducted among adults residing in the UAE. Participants were categorized into CVD and other chronic disease groups based on self-reported diagnoses. Data were collected using a structured questionnaire assessing sociodemographic characteristics, OTC and herbal product use, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction. Chi-square and Fisher's exact tests were used for categorical comparisons, with p < 0.05 considered statistically significant. Results: Among the 206 participants included, 122 had CVD, and 84 had other chronic conditions. Participants with CVD reported greater occasional use of phytopharmaceuticals and aphrodisiac formulations (91%, 31.97%). Higher adherence to OTC instructions (76.23%), more AEs (28.7%), and greater OTC-related expenditure (31.1%) were also observed in the CVD group. Perceived effectiveness was high in both groups. Conclusions: OTC medication and herbal product use is common among individuals with chronic diseases in the UAE. Compared with participants with other chronic conditions, those with CVD reported higher adherence to instructions, more frequent AEs, and greater OTC-related monthly expenditure. These findings highlight the importance of appropriate patient education and medication safety practices regarding OTC medications and herbal products among individuals with chronic diseases."
       ],
-      "journal": "Cancer treatment and research communications",
-      "date": "Nov 25, 2026",
+      "journal": "Healthcare (Basel, Switzerland)",
+      "date": "Nov 24, 2026",
       "authors": [
-        "Saravanan KS",
-        "S BP",
-        "Shaheer A",
-        "P SS",
-        "H NH"
+        "Alzuabi HF",
+        "Menon VB",
+        "Lucca JM"
       ],
       "gmu_authors": [
-        "Abid Shaheer"
+        "Hadel Fuad Alzuabi",
+        "Vineetha Bharathan Menon",
+        "Jisha Myalil Lucca"
       ],
       "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.3390/healthcare14234048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173581/",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "pmid": "43175994",
+      "title": "Nanozymes in Nanodentistry: Emerging Strategies for Oral Biofilm Control and Microbiome Modulation",
+      "topic": "Infectious disease",
+      "abstract": [
+        "The oral microbiota consists of highly specific ecological communities of bacteria, fungi, viruses and archaea in our mouths; all forms of microorganisms interact with each other in oral microenvironments to promote a healthy mouth or to cause disease. These microbial communities support oral homeostasis by maintaining a balance between colonization resistance, immune modulation, and metabolic control. However, frequent changes in personal habits or environmental conditions can disturb this balance. These changes may include high sugar intake, smoking, dry mouth, inflammation, or inappropriate antibiotic use. As a result, oral microbiome dysbiosis can occur, leading to pathogenic biofilm formation. Oral biofilms consist of matrix-embedded bacterial communities that create a structure containing extracellular polymers that protect them from host defenses and conventional antimicrobial treatments. Mechanical plaque removal and antiseptics are the primary methods for controlling oral biofilms, but they exhibit limitations in the following areas: they do not penetrate the entire biofilm structure; they disrupt commensal microbiota; and they increase the likelihood of antimicrobial resistance. In this regard, nanozymes have emerged as promising catalytic nanomaterials with potential applications in future oral therapeutics. Nanozymes have enzyme-like properties that enable them to cause the production of reactive oxygen species (ROS), cause the disruption of extracellular polymeric substances, inflict damage to the microbial membrane and modulate local oxidative stress. However, despite these promising multifunctional properties, the current evidence supporting nanozyme-based oral therapeutics remains largely limited to in vitro and preclinical studies. Although some nanozyme platforms, such as ferumoxytol-based systems, have shown progress toward clinical investigation, further human studies are required to establish their long-term safety, efficacy, and translational applicability in oral healthcare."
+      ],
+      "journal": "International journal of molecular sciences",
+      "date": "Nov 23, 2026",
+      "authors": [
+        "S R Khafaga D",
+        "A H Ibrahim R",
+        "Basem Y",
+        "Alaa AR",
+        "Ata A",
+        "Uthman A",
+        "Attia SS"
+      ],
+      "gmu_authors": [
+        "Asmaa Uthman",
+        "Shimaa S Attia"
+      ],
+      "colleges": [
+        "College of Dentistry",
         "College of Medicine"
       ],
-      "doi": "10.1016/j.ctarc.2026.101556",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43103146/",
-      "first_seen": "2026-11-29"
+      "doi": "10.3390/ijms272310554",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175994/",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "pmid": "43173564",
+      "title": "Knowledge, Attitudes, and Perceived Barriers to Participation in Health Technology Assessment Among Pharmacists in Non-Community Practice Setting in Jordan",
+      "topic": "Pharmacy and drug research",
+      "abstract": [
+        "Objectives: To determine the knowledge, attitude, and previous experience of pharmacists towards health technology assessment (HTA) in Jordan, identify barriers to HTA in healthcare decision-making, willingness to participate, and training needs. Methods: A cross-sectional web-based survey was conducted among pharmacists working in non-community pharmacy settings in Jordan between 17 August and 14 October 2026 using convenience sampling. The questionnaire contained information related to the demographic and professional background, previous exposure to HTA, knowledge, attitudes, barriers, willingness to participate, and needs for education and training. Descriptive and inferential statistics using appropriate non-parametric tests were utilized. Results: A total of 117 respondents completed the survey. The median knowledge score was 6/6 (IQR 1), with 87.2-93.2% of respondents answering correctly to individual items. Attitudes towards HTA were generally positive, particularly that HTA could help ensure use of healthcare resources (99.1%), and that 97.4% of the surveyed pharmacists agreed that pharmacists should receive education about HTA. Attitudes were less positive toward the concept that HTA was not relevant to pharmacists (49.6%). Lack of knowledge of HTA and lack of opportunities for participation were the most cited barriers (91.5% each). Between 86.3-94.9% of respondents expressed interest in further HTA training (highest for pharmaceutical evaluation). Overall, 103 (88.0%) respondents expressed a willingness to participate in HTA activities, with no predictor examined significantly associated with willingness in univariate analysis (all p > 0.05). Conclusions: Overall, pharmacists working in non-community practice in Jordan showed good knowledge of HTA, generally positive attitudes towards it, and keen interest in being involved in and receiving training in the field. However, pharmacists face professional, educational, and organizational barriers. There is a need for formal training, organization, and legislative support, provided with organizational access to data and resources, and a role for pharmacists."
+      ],
+      "journal": "Healthcare (Basel, Switzerland)",
+      "date": "Nov 23, 2026",
+      "authors": [
+        "Hammour KA",
+        "Al-Azzam S",
+        "Ebdah KA",
+        "AbuFaraj D",
+        "Almomani E",
+        "Allan A",
+        "Mukattash TL",
+        "Abu-Farha RK",
+        "Khalifeh M"
+      ],
+      "gmu_authors": [
+        "Mohammad Khalifeh"
+      ],
+      "colleges": [
+        "College of Veterinary Medicine"
+      ],
+      "doi": "10.3390/healthcare14234029",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173564/",
+      "first_seen": "2026-12-12"
     },
     {
       "pmid": "43080771",
@@ -800,109 +891,6 @@
       "first_seen": "2026-11-13"
     },
     {
-      "pmid": "42991533",
-      "title": "Transposition of the Mandibular Right Second Premolar Into the First Molar Space: A Case Report",
-      "topic": "Dentistry and oral health",
-      "abstract": [
-        "Background: Tooth transposition is an uncommon dental anomaly involving the positional interchange of two adjacent teeth within the same quadrant. Transpositions affecting posterior teeth in the mandible, particularly a premolar and a molar, are rarely reported, and their diagnosis and management can be challenging.",
-        "Case presentation: A 39-year-old man presented with difficulty in mastication related to multiple edentulous spaces in both arches. Clinical examination revealed poor oral hygiene, generalized gingival recession, Fordyce granules, a fissured tongue, and spacing of the maxillary anterior teeth. The mandibular right second premolar was found positioned within the first molar region, an incidental finding on intraoral examination. Periapical and panoramic radiographs confirmed the anomalous position of the premolar and demonstrated generalized alveolar bone loss. No reliable history could establish whether the first molar had previously been extracted, was congenitally absent, or had failed to erupt, and no family history of similar dental anomalies was reported. Management addressed the patient's primary complaint through scaling and oral hygiene instruction, restoration of carious teeth, and prosthetic rehabilitation of edentulous spaces; no intervention was directed at the positional anomaly itself, as it was asymptomatic and of no functional or esthetic concern to the patient.",
-        "Conclusion: This case illustrates a rare mandibular premolar-molar positional anomaly discovered incidentally in an adult, a presentation most consistent with tooth transposition. It highlights the value of thorough clinical and radiographic examination in identifying atypical dental findings and the importance of longitudinal or cross-sectional imaging in confidently distinguishing true transposition from other causes of anomalous tooth position, such as postextraction migration."
-      ],
-      "journal": "Case reports in dentistry",
-      "date": "2026",
-      "authors": [
-        "Albayati SAAF",
-        "Al Hilwani MI",
-        "Abdoh FM"
-      ],
-      "gmu_authors": [
-        "Sura Ali Ahmed Fuoad Albayati",
-        "Mohammed Issam Al Hilwani",
-        "Faris Mohammad Abdoh"
-      ],
-      "colleges": [
-        "College of Dentistry"
-      ],
-      "doi": "10.1155/crid/3829192",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42991533/",
-      "first_seen": "2026-11-07"
-    },
-    {
-      "pmid": "43047886",
-      "title": "The first report on the current status of geriatric oncology in the Gulf Cooperation Council and a pragmatic roadmap for implementation",
-      "topic": "Cancer research",
-      "abstract": [
-        "Background: The Gulf Cooperation Council countries face converging demographic aging and a rising cancer burden. By 2040, new cancer cases are projected to increase by approximately 143%, and deaths by 188%; among adults aged ≥70 years, projected increases reach 540% in men and 357% in women relative to 2018. Despite advanced oncology infrastructure, routine comprehensive geriatric assessment and dedicated geriatric oncology services remain absent as a system-level standard, limiting toxicity-minimizing care for vulnerable older patients.",
-        "Objectives: To map the current status of comprehensive geriatric assessment (CGA) and geriatric oncology (GO) services across the six GCC countries, synthesize demographic and cancer-burden projections, identify implementation gaps, and propose a pragmatic, culturally adapted, stepwise roadmap with measurable performance targets for integrating CGA into routine oncology care.",
-        "Methods: This narrative review followed the SANRA framework. A structured search of PubMed/MEDLINE, Embase, and Google Scholar (inception to June 2026) used predefined terms covering geriatric oncology, CGA, GCC countries, cancer burden, and implementation science. Sources were supplemented with GLOBOCAN 2022, UN World Population Prospects 2022, national registry reports (UAE-NCR 2021-2023; QNCR 2020), and international guidelines, including the 2025 ASCO Global Guideline and 2014 SIOG consensus.",
-        "Results: In 2020, the GCC reported 42,475 new cancer cases and 19,895 deaths; breast, colorectal, and thyroid cancers comprised approximately 40% of incidence. Routine G8 screening, dedicated GO clinics, geriatric domain registry capture, and actionable CGA-guided interventions were absent across all six countries. Pilot programs at King Faisal Specialist Hospital and Tawam Hospital lack EHR integration, standardized follow-up, and performance monitoring. Indian nurse-led G8 models demonstrated feasible reductions in grade 3-5 chemotherapy toxicity (15%), offering a scalable benchmark.",
-        "Conclusion: The integration of CGA into GCC oncology is strongly supported by demographic, epidemiological, and clinical evidence. This first GCC-wide synthesis proposes a pragmatic, stepwise roadmap with ten domain-specific performance targets adapted from Western and Indian models. These targets were extrapolated from non-GCC evidence, and prospective GCC pilot studies are needed for validation."
-      ],
-      "journal": "Oncology reviews",
-      "date": "2026",
-      "authors": [
-        "Sood K",
-        "Sood T",
-        "Parikh PM",
-        "Ramaswamy A",
-        "Thampy C",
-        "Agrawal C",
-        "Rasul K",
-        "Thuruthel S",
-        "Vora A",
-        "Al-Shamsi HO"
-      ],
-      "gmu_authors": [
-        "Humaid O Al-Shamsi"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3389/or.2026.1939103",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43047886/",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "pmid": "42976684",
-      "title": "Significant knowledge gaps in pediatric contrast media administration: Exploratory insights from radiographers",
-      "topic": "Public health",
-      "abstract": [
-        "Purpose: This study assessed radiographers' knowledge of iodinated contrast media (ICM) use in pediatric computed tomography (CT). Pediatric patients require customized contrast administration due to distinct anatomical and physiological traits. Optimizing ICM use is key to ensuring diagnostic accuracy, patient safety, and efficient resource use.",
-        "Approach: A cross-sectional online survey using a convenience/snowball sampling approach was administered to 103 CT radiographers at international healthcare institutions. The questionnaire gathered data on demographics, education, clinical experience, ICM training, and knowledge of pediatric-specific contrast practices. Knowledge scores were divided into five performance levels. Descriptive and comparative analyses were used to identify trends and gaps.",
-        "Results: Most participants (75.7%) scored below 60%. None achieved an \"Excellent\" score, and only 1.9% scored \"Very Good\". Major gaps included weight-based dosing, injection-rate selection, extravasation response, and power-injector safety. Despite this, 93.2% felt confident modifying protocols. Knowledge scores were significantly associated with years of professional experience (p = 0.017), modification of pediatric CT contrast protocols according to patient weight (p = 0.012), and self-reported confidence in modifying contrast media delivery (p = 0.012).",
-        "Conclusion: This study identified important gaps in radiographers' knowledge of pediatric contrast media administration despite high self-reported confidence. These findings highlight the need to strengthen pediatric-specific knowledge and support safer, more consistent contrast administration practices. practices.",
-        "Plain language summary: Contrast dye is often used during CT scans in children to improve image quality, but children need doses and injection methods that are carefully adjusted for their size and needs. This study surveyed CT radiographers about their knowledge of contrast dye use in children and the practices they use in clinical care. This study found that many radiographers lacked knowledge in important safety and dosing areas, even though most felt confident about making changes to contrast protocols. This matters because better training can help improve safety and ensure children receive the right amount of contrast dye for their scans."
-      ],
-      "journal": "Journal of medical imaging and radiation sciences",
-      "date": "Nov 03, 2026",
-      "authors": [
-        "Rawashdeh M",
-        "Bouhssine Z",
-        "Muneer S",
-        "Ali RM",
-        "Kashabash D",
-        "Ali SI",
-        "Saade C",
-        "El-Sayed MZ",
-        "Ali MA"
-      ],
-      "gmu_authors": [
-        "Mohammad Rawashdeh",
-        "Zakaria Bouhssine",
-        "Sumayya Muneer",
-        "Reem Mohamed Ali",
-        "Daniah Kashabash",
-        "Shima Ibrahim Ali",
-        "Magdi A Ali"
-      ],
-      "colleges": [
-        "College of Health Sciences"
-      ],
-      "doi": "10.1016/j.jmir.2026.102612",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976684/",
-      "first_seen": "2026-11-05"
-    },
-    {
       "pmid": "43132842",
       "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
       "topic": "Cancer research",
@@ -938,6 +926,32 @@
       "doi": "10.1038/s42003-026-10824-6",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132842/",
       "first_seen": "2026-12-05"
+    },
+    {
+      "pmid": "43103146",
+      "title": "Breast cancer in the precision oncology era: therapeutic advances, challenges, and future directions",
+      "topic": "Cancer research",
+      "abstract": [
+        "Breast cancer continues to be the most commonly diagnosed cancer in the world. In high-income countries, the rates of death are decreasing thanks to advanced detection and treatment options. At the same time, differences still exist between countries. This literature review will collect and summarize all available knowledge that exists in the field of breast cancer treatment process by utilizing molecular subtypes, new targeted therapies, innovative diagnostic technologies, and issues related to access problems in one composition. It covers the entire journey from common treatment to precision treatment based on the efficiency of novel antibody-drug conjugates (ADCs) in cases of HER2-low status and metastatic cancer. Apart from that, the review covers the practical usage of novel techniques like machine learning, radiomics, and ctDNA technologies. But compared to other publications on the topic, this paper incorporates the global equity gap issue in its analysis, pointing out how increasing financial toxicity and infrastructural problems prevent the democratization of precision medicine. We conclude that realizing the full potential of precision oncology requires not only molecular innovations but also targeted global health policies and decentralized infrastructure to ensure equitable, worldwide access to these life-saving technologies."
+      ],
+      "journal": "Cancer treatment and research communications",
+      "date": "Nov 25, 2026",
+      "authors": [
+        "Saravanan KS",
+        "S BP",
+        "Shaheer A",
+        "P SS",
+        "H NH"
+      ],
+      "gmu_authors": [
+        "Abid Shaheer"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.ctarc.2026.101556",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103146/",
+      "first_seen": "2026-11-29"
     },
     {
       "pmid": "43093328",
@@ -1056,6 +1070,41 @@
       "doi": "10.1111/cbdd.70439",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43075975/",
       "first_seen": "2026-11-25"
+    },
+    {
+      "pmid": "43047886",
+      "title": "The first report on the current status of geriatric oncology in the Gulf Cooperation Council and a pragmatic roadmap for implementation",
+      "topic": "Cancer research",
+      "abstract": [
+        "Background: The Gulf Cooperation Council countries face converging demographic aging and a rising cancer burden. By 2040, new cancer cases are projected to increase by approximately 143%, and deaths by 188%; among adults aged ≥70 years, projected increases reach 540% in men and 357% in women relative to 2018. Despite advanced oncology infrastructure, routine comprehensive geriatric assessment and dedicated geriatric oncology services remain absent as a system-level standard, limiting toxicity-minimizing care for vulnerable older patients.",
+        "Objectives: To map the current status of comprehensive geriatric assessment (CGA) and geriatric oncology (GO) services across the six GCC countries, synthesize demographic and cancer-burden projections, identify implementation gaps, and propose a pragmatic, culturally adapted, stepwise roadmap with measurable performance targets for integrating CGA into routine oncology care.",
+        "Methods: This narrative review followed the SANRA framework. A structured search of PubMed/MEDLINE, Embase, and Google Scholar (inception to June 2026) used predefined terms covering geriatric oncology, CGA, GCC countries, cancer burden, and implementation science. Sources were supplemented with GLOBOCAN 2022, UN World Population Prospects 2022, national registry reports (UAE-NCR 2021-2023; QNCR 2020), and international guidelines, including the 2025 ASCO Global Guideline and 2014 SIOG consensus.",
+        "Results: In 2020, the GCC reported 42,475 new cancer cases and 19,895 deaths; breast, colorectal, and thyroid cancers comprised approximately 40% of incidence. Routine G8 screening, dedicated GO clinics, geriatric domain registry capture, and actionable CGA-guided interventions were absent across all six countries. Pilot programs at King Faisal Specialist Hospital and Tawam Hospital lack EHR integration, standardized follow-up, and performance monitoring. Indian nurse-led G8 models demonstrated feasible reductions in grade 3-5 chemotherapy toxicity (15%), offering a scalable benchmark.",
+        "Conclusion: The integration of CGA into GCC oncology is strongly supported by demographic, epidemiological, and clinical evidence. This first GCC-wide synthesis proposes a pragmatic, stepwise roadmap with ten domain-specific performance targets adapted from Western and Indian models. These targets were extrapolated from non-GCC evidence, and prospective GCC pilot studies are needed for validation."
+      ],
+      "journal": "Oncology reviews",
+      "date": "2026",
+      "authors": [
+        "Sood K",
+        "Sood T",
+        "Parikh PM",
+        "Ramaswamy A",
+        "Thampy C",
+        "Agrawal C",
+        "Rasul K",
+        "Thuruthel S",
+        "Vora A",
+        "Al-Shamsi HO"
+      ],
+      "gmu_authors": [
+        "Humaid O Al-Shamsi"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3389/or.2026.1939103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43047886/",
+      "first_seen": "2026-11-19"
     },
     {
       "pmid": "43030400",
@@ -1262,6 +1311,34 @@
       "first_seen": "2026-11-09"
     },
     {
+      "pmid": "42991533",
+      "title": "Transposition of the Mandibular Right Second Premolar Into the First Molar Space: A Case Report",
+      "topic": "Dentistry and oral health",
+      "abstract": [
+        "Background: Tooth transposition is an uncommon dental anomaly involving the positional interchange of two adjacent teeth within the same quadrant. Transpositions affecting posterior teeth in the mandible, particularly a premolar and a molar, are rarely reported, and their diagnosis and management can be challenging.",
+        "Case presentation: A 39-year-old man presented with difficulty in mastication related to multiple edentulous spaces in both arches. Clinical examination revealed poor oral hygiene, generalized gingival recession, Fordyce granules, a fissured tongue, and spacing of the maxillary anterior teeth. The mandibular right second premolar was found positioned within the first molar region, an incidental finding on intraoral examination. Periapical and panoramic radiographs confirmed the anomalous position of the premolar and demonstrated generalized alveolar bone loss. No reliable history could establish whether the first molar had previously been extracted, was congenitally absent, or had failed to erupt, and no family history of similar dental anomalies was reported. Management addressed the patient's primary complaint through scaling and oral hygiene instruction, restoration of carious teeth, and prosthetic rehabilitation of edentulous spaces; no intervention was directed at the positional anomaly itself, as it was asymptomatic and of no functional or esthetic concern to the patient.",
+        "Conclusion: This case illustrates a rare mandibular premolar-molar positional anomaly discovered incidentally in an adult, a presentation most consistent with tooth transposition. It highlights the value of thorough clinical and radiographic examination in identifying atypical dental findings and the importance of longitudinal or cross-sectional imaging in confidently distinguishing true transposition from other causes of anomalous tooth position, such as postextraction migration."
+      ],
+      "journal": "Case reports in dentistry",
+      "date": "2026",
+      "authors": [
+        "Albayati SAAF",
+        "Al Hilwani MI",
+        "Abdoh FM"
+      ],
+      "gmu_authors": [
+        "Sura Ali Ahmed Fuoad Albayati",
+        "Mohammed Issam Al Hilwani",
+        "Faris Mohammad Abdoh"
+      ],
+      "colleges": [
+        "College of Dentistry"
+      ],
+      "doi": "10.1155/crid/3829192",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42991533/",
+      "first_seen": "2026-11-07"
+    },
+    {
       "pmid": "42985000",
       "title": "Paraplegia Following Decompression Sickness (Caisson Disease): A Journey to Near-Complete Recovery",
       "topic": "Brain and nervous system",
@@ -1325,6 +1402,46 @@
       "doi": "10.3389/fpsyg.2026.1890383",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42984639/",
       "first_seen": "2026-11-06"
+    },
+    {
+      "pmid": "42976684",
+      "title": "Significant knowledge gaps in pediatric contrast media administration: Exploratory insights from radiographers",
+      "topic": "Public health",
+      "abstract": [
+        "Purpose: This study assessed radiographers' knowledge of iodinated contrast media (ICM) use in pediatric computed tomography (CT). Pediatric patients require customized contrast administration due to distinct anatomical and physiological traits. Optimizing ICM use is key to ensuring diagnostic accuracy, patient safety, and efficient resource use.",
+        "Approach: A cross-sectional online survey using a convenience/snowball sampling approach was administered to 103 CT radiographers at international healthcare institutions. The questionnaire gathered data on demographics, education, clinical experience, ICM training, and knowledge of pediatric-specific contrast practices. Knowledge scores were divided into five performance levels. Descriptive and comparative analyses were used to identify trends and gaps.",
+        "Results: Most participants (75.7%) scored below 60%. None achieved an \"Excellent\" score, and only 1.9% scored \"Very Good\". Major gaps included weight-based dosing, injection-rate selection, extravasation response, and power-injector safety. Despite this, 93.2% felt confident modifying protocols. Knowledge scores were significantly associated with years of professional experience (p = 0.017), modification of pediatric CT contrast protocols according to patient weight (p = 0.012), and self-reported confidence in modifying contrast media delivery (p = 0.012).",
+        "Conclusion: This study identified important gaps in radiographers' knowledge of pediatric contrast media administration despite high self-reported confidence. These findings highlight the need to strengthen pediatric-specific knowledge and support safer, more consistent contrast administration practices. practices.",
+        "Plain language summary: Contrast dye is often used during CT scans in children to improve image quality, but children need doses and injection methods that are carefully adjusted for their size and needs. This study surveyed CT radiographers about their knowledge of contrast dye use in children and the practices they use in clinical care. This study found that many radiographers lacked knowledge in important safety and dosing areas, even though most felt confident about making changes to contrast protocols. This matters because better training can help improve safety and ensure children receive the right amount of contrast dye for their scans."
+      ],
+      "journal": "Journal of medical imaging and radiation sciences",
+      "date": "Nov 03, 2026",
+      "authors": [
+        "Rawashdeh M",
+        "Bouhssine Z",
+        "Muneer S",
+        "Ali RM",
+        "Kashabash D",
+        "Ali SI",
+        "Saade C",
+        "El-Sayed MZ",
+        "Ali MA"
+      ],
+      "gmu_authors": [
+        "Mohammad Rawashdeh",
+        "Zakaria Bouhssine",
+        "Sumayya Muneer",
+        "Reem Mohamed Ali",
+        "Daniah Kashabash",
+        "Shima Ibrahim Ali",
+        "Magdi A Ali"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.1016/j.jmir.2026.102612",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42976684/",
+      "first_seen": "2026-11-05"
     },
     {
       "pmid": "42958285",
