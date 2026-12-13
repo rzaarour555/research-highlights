@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 16:33 UTC",
+  "updated": "2026-12-13 15:35 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -521,6 +521,32 @@
       "first_seen": "2026-12-11"
     },
     {
+      "pmid": "43178942",
+      "title": "16S rRNA gene amplicon sequencing: reference materials, quality control, and harmonization in microbiome research",
+      "topic": "Public health",
+      "abstract": [
+        "Bacterial 16S rRNA gene amplicon sequencing is the predominant method for characterizing microbial community structure in clinical, environmental, and industrial microbiomes. Yet the field lacks universally adopted reference standards and harmonized quality control metrics, so equivalent specimens processed in different laboratories yield systematically discordant taxonomic profiles. This discordance arises from pre-analytical variables (collection, preservation, transport, storage), analytical variables (DNA extraction, primer selection, amplicon region, sequencing platform), and post-analytical variables (bioinformatic pipeline, reference database, taxonomic assignment, normalization, statistical testing). This review examines, mainly for human gut specimens, how these variables confound results from sample acquisition to interpretation and discusses the reference materials developed by ZymoBIOMICS, the American Type Culture Collection (ATCC), the National Institute for Biological Standards and Control (NIBSC), and the National Institute of Standards and Technology (NIST). It then sets out minimum recommendations that link each workflow stage to control materials, measurable quality control indicators, and a tiered scheme of routine batch controls, method validation and revalidation, and external quality assessment; separate compositional from quantitative accuracy; escalate controls for low-biomass specimens; and identify the indicators for which no acceptance threshold has been agreed. The evidence reviewed supports the case for universal adoption of characterized mock communities as process controls, coupled with harmonized reporting of quality metrics, as a likely necessary, though not sufficient, condition for comparable 16S rRNA data across studies, platforms, and laboratories; whether adoption improves cross-laboratory concordance remains to be tested prospectively. Because traceability to higher-order references has not been established for community profiling, the realistic near-term goal is harmonization rather than full standardization."
+      ],
+      "journal": "Frontiers in microbiomes",
+      "date": "2026",
+      "authors": [
+        "Saeed MI",
+        "Ali SM",
+        "Mohamed SER"
+      ],
+      "gmu_authors": [
+        "Mohammed Ibrahim Saeed",
+        "Sara Mohamed Ali",
+        "Salma Elnour Rahma Mohamed"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3389/frmbi.2026.2022224",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178942/",
+      "first_seen": "2026-12-13"
+    },
+    {
       "pmid": "43173581",
       "title": "A Comparative Study of Outcomes of Over-the-Counter Medication Use Among Patients with Cardiovascular Disease and Other Chronic Disorders",
       "topic": "Heart and circulation",
@@ -865,32 +891,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "pmid": "43017561",
-      "title": "Leading for Medical Teacher Well-Being in Health Professions Education: Ten Evidence-Informed Actions for Sustainable Educational Leadership",
-      "topic": "Mental health",
-      "abstract": [
-        "Medical teachers work across teaching, assessment, clinical care, research, administration, and mentorship. Persistent workload pressure, insufficient recognition, moral distress, and limited institutional support can compromise faculty well-being and threaten the sustainability of health professions education. The aim of this narrative review is to synthesize leadership and organizational strategies that can support medical-teacher well-being and translate them into a practical framework for educational leaders. A targeted literature search was conducted using PubMed, Scopus, and Web of Science Core Collection to identify publications on faculty well-being, educational leadership, workload, psychological safety, mentorship, moral distress, faculty development, and organizational culture in health professions education and academic medicine. Recent reviews, systematic reviews, consensus statements, and guideline-oriented publications were emphasized, while retaining selected seminal sources for foundational concepts. The ten actions were formulated through narrative synthesis of the selected literature, contextualized by the authors' experience in medical education and faculty development. We propose ten complementary actions: institutionalize well-being as a leadership responsibility; lead with compassion and psychological safety; model sustainable boundaries and cognitive renewal; distribute workload fairly and account for hidden work; recognize teaching and educational labor; build collegiality and connection; address moral distress and compassion fatigue; invest in mentorship and career development; integrate well-being literacy into faculty development; and evaluate, learn, and adapt through participatory governance. Faculty well-being cannot be sustained through individual resilience strategies alone. Leaders must alter the conditions in which medical teachers work by combining relational leadership with fair systems, meaningful recognition, protected development, and continuous evaluation. The framework is an author-derived, evidence-informed synthesis rather than a validated or causal implementation model and requires prospective evaluation across diverse institutional and cultural settings."
-      ],
-      "journal": "Advances in medical education and practice",
-      "date": "2026",
-      "authors": [
-        "El Tarhouny S",
-        "Taylor DCM",
-        "Jan M",
-        "Mansour T",
-        "Zalat M"
-      ],
-      "gmu_authors": [
-        "David C M Taylor"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.2147/AMEP.S659736",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43017561/",
-      "first_seen": "2026-11-13"
-    },
-    {
       "pmid": "43132842",
       "title": "GATA3 and YBX1 are associated with ER-specific metabolic programs and vulnerabilities in breast cancer",
       "topic": "Cancer research",
@@ -1155,6 +1155,32 @@
       ],
       "doi": "10.1177/15579883261506476",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43017782/",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "pmid": "43017561",
+      "title": "Leading for Medical Teacher Well-Being in Health Professions Education: Ten Evidence-Informed Actions for Sustainable Educational Leadership",
+      "topic": "Mental health",
+      "abstract": [
+        "Medical teachers work across teaching, assessment, clinical care, research, administration, and mentorship. Persistent workload pressure, insufficient recognition, moral distress, and limited institutional support can compromise faculty well-being and threaten the sustainability of health professions education. The aim of this narrative review is to synthesize leadership and organizational strategies that can support medical-teacher well-being and translate them into a practical framework for educational leaders. A targeted literature search was conducted using PubMed, Scopus, and Web of Science Core Collection to identify publications on faculty well-being, educational leadership, workload, psychological safety, mentorship, moral distress, faculty development, and organizational culture in health professions education and academic medicine. Recent reviews, systematic reviews, consensus statements, and guideline-oriented publications were emphasized, while retaining selected seminal sources for foundational concepts. The ten actions were formulated through narrative synthesis of the selected literature, contextualized by the authors' experience in medical education and faculty development. We propose ten complementary actions: institutionalize well-being as a leadership responsibility; lead with compassion and psychological safety; model sustainable boundaries and cognitive renewal; distribute workload fairly and account for hidden work; recognize teaching and educational labor; build collegiality and connection; address moral distress and compassion fatigue; invest in mentorship and career development; integrate well-being literacy into faculty development; and evaluate, learn, and adapt through participatory governance. Faculty well-being cannot be sustained through individual resilience strategies alone. Leaders must alter the conditions in which medical teachers work by combining relational leadership with fair systems, meaningful recognition, protected development, and continuous evaluation. The framework is an author-derived, evidence-informed synthesis rather than a validated or causal implementation model and requires prospective evaluation across diverse institutional and cultural settings."
+      ],
+      "journal": "Advances in medical education and practice",
+      "date": "2026",
+      "authors": [
+        "El Tarhouny S",
+        "Taylor DCM",
+        "Jan M",
+        "Mansour T",
+        "Zalat M"
+      ],
+      "gmu_authors": [
+        "David C M Taylor"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.2147/AMEP.S659736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43017561/",
       "first_seen": "2026-11-13"
     },
     {
