@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 15:35 UTC",
+  "updated": "2026-12-15 21:15 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -486,6 +486,39 @@
       "doi": "10.1007/s40122-026-00889-w",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42842184/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43189533",
+      "title": "Advancing age and dyslipidemia are independently associated with hypogonadism in infertile men: evidence from a cross-sectional study of lipoprotein phenotypes and serum testosterone levels",
+      "topic": "Diabetes and metabolism",
+      "abstract": [
+        "Background and aim: Infertility evaluations revealed endocrine and metabolic abnormalities; in this study, we assessed how age and lipid component patterns relate to serum testosterone and biochemical testosterone deficiency in infertile men.",
+        "Materials and methods: In this laboratory-based, cross-sectional study, 293 infertile men were enrolled from Thumbay Hospital Ajman, UAE. Sociodemographic data and clinical characteristics were obtained from Thumbay Hospital Ajman laboratory records using a structured data collection form. Venous blood samples were collected for the measurement of plasma testosterone and lipid profiles, including total cholesterol, triglycerides, and low-density lipoprotein cholesterol (LDL-C). Participants were classified as having biochemical hypogonadism (serum testosterone <1.75 ng/mL, n = 104) or non-hypogonadism (serum testosterone >1.75 ng/mL, n = 189). The participants were grouped into study-specific component-based patterns labeled Types I, IIa, IIb, III, and IV, according to their age and elevated lipid components. Total cholesterol, triglycerides, LDL-C, and testosterone were analyzed using IBM SPSS Statistics version 27. Categorical variables were summarized as frequencies and percentages; independent-samples t tests were used to compare continuous variables between two groups, and one-way analysis of variance (ANOVA) was used to compare continuous variables across multiple age groups.",
+        "Results: Of the 293 infertile men, 104 (35%) had hypogonadism and 189 (65%) were non-hypogonadal. The mean serum testosterone level progressively decreased from 6.25 ± 1.04 ng/mL among men aged 20-30 years to 1.74 ± 0.98 ng/mL among those older than 50 (p = 0.011). Age correlated inversely with testosterone (r = -0.44, R2 = 0.19; p < 0.001). Hypogonadal men demonstrated significantly higher triglyceride, total cholesterol, and LDL cholesterol concentrations across several lipoprotein phenotypes. Older age and more severe dyslipidemia were significantly associated with testosterone deficiency, with crude odds ratios of 2.53 (p = 0.019) and 2.11 (p = 0.045), respectively, in this study population.",
+        "Conclusion: Advancing age and adverse lipid patterns were associated with lower serum testosterone and a higher frequency of biochemical testosterone deficiency in infertile men. These findings support the consideration of endocrine and cardiometabolic assessment during infertility evaluation, particularly in older patients."
+      ],
+      "journal": "Frontiers in aging",
+      "date": "2026",
+      "authors": [
+        "Omar Hussein SE",
+        "Elzein HO",
+        "Elsayed Yousif TY",
+        "Alsubhi AS",
+        "Abdelrouf MB",
+        "Mohammed HM",
+        "Abdelmola A",
+        "Ali EI",
+        "Mostafa AG"
+      ],
+      "gmu_authors": [
+        "Salah Eldin Omar Hussein"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3389/fragi.2026.2000651",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189533/",
+      "first_seen": "2026-12-15"
     },
     {
       "pmid": "43166360",
