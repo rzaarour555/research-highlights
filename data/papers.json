@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 21:15 UTC",
+  "updated": "2026-12-18 07:47 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -27,6 +27,39 @@
       "doi": "10.1016/j.gene.2026.150431",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42822610/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43166360",
+      "title": "Comparative host-virus transcriptomic profiling of Ebola and Marburg virus infection in human iPSC-derived gut organoids reveals a Marburg-dominant interferon response",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Background: Marburg virus (MARV) and Ebola virus (EBOV) diseases are high-consequence hemorrhagic fevers that arise in episodic outbreaks, and the host response of human intestinal epithelium to the two viruses has not been systematically compared. This study analyzed public RNA-seq data from human induced pluripotent stem cell (iPSC)-derived gut organoids to compare host and viral transcription after EBOV and MARV infection.",
+        "Methods: Two publicly available infection RNA-seq datasets from the Gene Expression Omnibus (GSE300073, colonic organoids, 1 and 3 days post-infection [dpi]; GSE298600, intestinal organoids, 3 dpi; 27 samples) from one published study were analyzed using a consistent computational workflow that models gene-count data within each dataset, controls false discovery, stabilizes effect estimates, and retains signals that agree across datasets. GSE300073 was modeled with a condition-by-dpi group factor and GSE298600 with a condition model. Genes with adjusted p < 0.05 and |log2 fold change| ≥ 1 in the same direction in both series were called replicated. Host-only scores, regression against viral read burden (3-dpi samples only, or all infected samples adjusted for series and dpi), viral transcriptional program indices, and enrichment analysis were added.",
+        "Results: Comparative analysis identified 126 genes for MARV versus Mock (120 host genes), 29 for EBOV versus Mock (22 host genes), and 107 for EBOV versus MARV (93 host genes). MARV showed a prominent interferon response, with 38 host genes mapping to Hallmark interferon sets and 131 enriched terms. Leading genes included OASL, OAS2, IFIT1, CXCL10, and IFIT2. EBOV showed no enriched interferon terms. Only three host genes (ACHE, CNTNAP1, and CSF1) were shared between viruses, and only CSF1 belonged to a Hallmark interferon set. Overlap of the virus-versus-Mock gene sets with those of the all-sample analysis was limited (Jaccard indices 0.351 and 0.378). Viral read burden was not associated with the host-only response score of either virus; in EBOV-infected samples at 3 dpi (n = 6), higher viral burden was associated with lower Hallmark interferon-alpha and interferon-gamma scores, an association not seen after adjustment for dpi in all nine samples.",
+        "Conclusions: These findings describe a stronger interferon response to MARV than to EBOV in gut organoids; because these gene sets depend on analytical choices, they are hypothesis-generating and warrant validation in independent organoids and clinically relevant specimens."
+      ],
+      "journal": "Journal of infection and public health",
+      "date": "Jan 2027",
+      "authors": [
+        "Hariri S",
+        "Faidah H",
+        "Babalghith AO",
+        "Johargy AK",
+        "Bantun F",
+        "Ahmad F",
+        "Mathkor DM",
+        "Haque S",
+        "Ashraf GM"
+      ],
+      "gmu_authors": [
+        "Ghulam M Ashraf"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.jiph.2026.103439",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166360/",
+      "first_seen": "2026-12-11"
     },
     {
       "pmid": "43020291",
@@ -488,6 +521,40 @@
       "first_seen": "2026-10-12"
     },
     {
+      "pmid": "42449086",
+      "title": "Distal versus proximal transradial access and radial artery occlusion: a meta-analysis and trial sequential analysis",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Distal radial access (DRA) has been proposed as a physiologically superior alternative to conventional proximal transradial access (TRA) for coronary angiography and percutaneous coronary intervention, with the potential to preserve radial artery patency. This systematic review and meta-analysis evaluated the comparative safety and efficacy of DRA versus TRA. PubMed/MEDLINE, Embase, Cochrane CENTRAL, and Web of Science were searched from inception to January 2026. Randomized controlled trials comparing DRA (anatomical snuffbox or dorsal distal radial puncture) with proximal TRA in adults undergoing diagnostic or interventional cardiac catheterization were included. Two reviewers independently performed study selection, data extraction, and risk-of-bias assessment using the Cochrane RoB 2 tool. Random-effects meta-analysis using the restricted maximum likelihood (REML) estimator with Knapp-Hartung adjustment was performed to pool odds ratios (ORs) and mean differences (MDs) with 95% confidence intervals (CIs) and 95% prediction intervals. Pre-specified subgroup analyses, meta-regression, trial sequential analysis (TSA), and GRADE certainty assessment were conducted. Twenty randomized trials enrolling 8,718 patients (3,966 randomized to DRA and 4,752 to TRA) were included. DRA significantly reduced radial artery occlusion (RAO) compared with TRA (OR 0.26, 95% CI 0.18-0.36; prediction interval 0.12-0.56; I² = 21.3%; NNT = 27). DRA also significantly reduced bleeding (OR 0.53, 95% CI 0.35-0.80; prediction interval 0.12-2.26; I² = 67.9%) and hematoma formation (OR 0.42, 95% CI 0.30-0.58). Access-site crossover was significantly higher with DRA (OR 2.28, 95% CI 1.27-4.08), and procedural success was lower (OR 0.53). There were no statistically significant differences between DRA and TRA in time to hemostasis, access time, total procedural time, fluoroscopy time, radial artery spasm, or number of puncture attempts. Subgroup analyses demonstrated consistent benefit of DRA on RAO across clinical settings, imaging guidance, sheath sizes, trial sizes, and follow-up durations. Trial sequential analysis confirmed that the evidence for RAO reduction is conclusive, while the evidence for bleeding has approached the required information size. In this updated meta-analysis of 20 randomized trials, distal radial access significantly reduced radial artery occlusion and bleeding compared with conventional proximal transradial access. These benefits were achieved at the cost of greater technical demand, as evidenced by higher crossover rates and lower procedural success with DRA. Distal radial access should be preferred when preservation of the radial artery is a clinical priority."
+      ],
+      "journal": "Journal of thrombosis and thrombolysis",
+      "date": "Dec 2026",
+      "authors": [
+        "Singh S",
+        "Gahlot K",
+        "Benny O",
+        "Garg K",
+        "Cuervo SN",
+        "Sangeetha LHK",
+        "Qureshi DR",
+        "Abdelsalam S",
+        "Eisa A",
+        "Ayisa RA",
+        "Sharfudeen S",
+        "Zumba J",
+        "Khawar M"
+      ],
+      "gmu_authors": [
+        "Shaheen Sharfudeen"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1007/s11239-026-03364-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42449086/",
+      "first_seen": "2026-12-18"
+    },
+    {
       "pmid": "43189533",
       "title": "Advancing age and dyslipidemia are independently associated with hypogonadism in infertile men: evidence from a cross-sectional study of lipoprotein phenotypes and serum testosterone levels",
       "topic": "Diabetes and metabolism",
@@ -519,39 +586,6 @@
       "doi": "10.3389/fragi.2026.2000651",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43189533/",
       "first_seen": "2026-12-15"
-    },
-    {
-      "pmid": "43166360",
-      "title": "Comparative host-virus transcriptomic profiling of Ebola and Marburg virus infection in human iPSC-derived gut organoids reveals a Marburg-dominant interferon response",
-      "topic": "Infectious disease",
-      "abstract": [
-        "Background: Marburg virus (MARV) and Ebola virus (EBOV) diseases are high-consequence hemorrhagic fevers that arise in episodic outbreaks, and the host response of human intestinal epithelium to the two viruses has not been systematically compared. This study analyzed public RNA-seq data from human induced pluripotent stem cell (iPSC)-derived gut organoids to compare host and viral transcription after EBOV and MARV infection.",
-        "Methods: Two publicly available infection RNA-seq datasets from the Gene Expression Omnibus (GSE300073, colonic organoids, 1 and 3 days post-infection [dpi]; GSE298600, intestinal organoids, 3 dpi; 27 samples) from one published study were analyzed using a consistent computational workflow that models gene-count data within each dataset, controls false discovery, stabilizes effect estimates, and retains signals that agree across datasets. GSE300073 was modeled with a condition-by-dpi group factor and GSE298600 with a condition model. Genes with adjusted p < 0.05 and |log2 fold change| ≥ 1 in the same direction in both series were called replicated. Host-only scores, regression against viral read burden (3-dpi samples only, or all infected samples adjusted for series and dpi), viral transcriptional program indices, and enrichment analysis were added.",
-        "Results: Comparative analysis identified 126 genes for MARV versus Mock (120 host genes), 29 for EBOV versus Mock (22 host genes), and 107 for EBOV versus MARV (93 host genes). MARV showed a prominent interferon response, with 38 host genes mapping to Hallmark interferon sets and 131 enriched terms. Leading genes included OASL, OAS2, IFIT1, CXCL10, and IFIT2. EBOV showed no enriched interferon terms. Only three host genes (ACHE, CNTNAP1, and CSF1) were shared between viruses, and only CSF1 belonged to a Hallmark interferon set. Overlap of the virus-versus-Mock gene sets with those of the all-sample analysis was limited (Jaccard indices 0.351 and 0.378). Viral read burden was not associated with the host-only response score of either virus; in EBOV-infected samples at 3 dpi (n = 6), higher viral burden was associated with lower Hallmark interferon-alpha and interferon-gamma scores, an association not seen after adjustment for dpi in all nine samples.",
-        "Conclusions: These findings describe a stronger interferon response to MARV than to EBOV in gut organoids; because these gene sets depend on analytical choices, they are hypothesis-generating and warrant validation in independent organoids and clinically relevant specimens."
-      ],
-      "journal": "Journal of infection and public health",
-      "date": "Nov 30, 2026",
-      "authors": [
-        "Hariri S",
-        "Faidah H",
-        "Babalghith AO",
-        "Johargy AK",
-        "Bantun F",
-        "Ahmad F",
-        "Mathkor DM",
-        "Haque S",
-        "Ashraf GM"
-      ],
-      "gmu_authors": [
-        "Ghulam M Ashraf"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1016/j.jiph.2026.103439",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166360/",
-      "first_seen": "2026-12-11"
     },
     {
       "pmid": "43178942",
@@ -864,37 +898,6 @@
       "doi": "10.7759/cureus.119313",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43157537/",
       "first_seen": "2026-12-10"
-    },
-    {
-      "pmid": "42999971",
-      "title": "Cognitive disengagement syndrome and alexisomia: examining the moderating role of anxiety-depression symptoms, stress, and insomnia symptoms among a sample of Lebanese adults",
-      "topic": "Mental health",
-      "abstract": [
-        "Background: The interplay between body and mind is at the heart of processing bodily states. Alexisomia refers to the lack of somatic awareness, whereas cognitive disengagement syndrome (CDS) is a cluster of symptoms that reflect mental sluggishness, daydreaming, and hypoactivity. Given that interoceptive accuracy relies on attention to internal signals, the hypoactive characteristics of CDS may attenuate interoceptive processing; therefore, individuals with higher CDS traits might show diminished awareness of bodily states. This study investigates the association between CDS and alexisomia, as well as the moderating effect of anxiety-depression symptoms, stress, and insomnia symptoms.",
-        "Method: A cross-sectional study was conducted among 877 Lebanese adults aged 18-70 years, recruited through snowball sampling. Data were collected using a Google Forms questionnaire that included the Adult Concentration Inventory, the Shitsu Taikan Sho Scale, the Stress Numerical Rating Scale, the Patient Health Questionnaire-4, and the Insomnia Severity Index. Of the participants, 64.3% were female, and 35.7% were male.",
-        "Results: The interaction models were adjusted over the following variables: marital status, education, and living situation. The CDS × anxiety-depression (B = -0.04, p = .011) and CDS × insomnia (B = -0.03, p = .002) interactions were significantly associated with alexisomia, whereas the CDS × stress interaction (B = -0.03, p = .076) was not statistically significant after applying heteroscedasticity-consistent standard errors. At low (-1 SD), mean, and high (+1 SD) levels of anxiety - depression and insomnia, higher CDS levels were significantly associated with higher levels of alexisomia. Additionally, higher levels of anxiety-depression and insomnia symptoms attenuated the positive association between CDS traits and alexisomia.",
-        "Conclusion: Findings highlight an interplay between symptoms of cognitive disengagement and reduced somatic awareness, while emphasizing the importance of accounting for psychological distress and sleep disturbance when studying this relationship. Understanding these interactions provides a foundation for future longitudinal research to further clarify the nature and temporal relationships among these constructs."
-      ],
-      "journal": "Psychology, health & medicine",
-      "date": "Nov 08, 2026",
-      "authors": [
-        "Atieh N",
-        "Malaeb D",
-        "Sakr F",
-        "Dabbous M",
-        "Obeid S",
-        "Fekih-Romdhane F",
-        "Hallit S"
-      ],
-      "gmu_authors": [
-        "Diana Malaeb"
-      ],
-      "colleges": [
-        "College of Pharmacy"
-      ],
-      "doi": "10.1080/13548506.2026.2759978",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42999971/",
-      "first_seen": "2026-11-09"
     },
     {
       "pmid": "43156949",
@@ -1343,6 +1346,37 @@
       "doi": "10.3389/fmed.2026.1937943",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43005134/",
       "first_seen": "2026-11-11"
+    },
+    {
+      "pmid": "42999971",
+      "title": "Cognitive disengagement syndrome and alexisomia: examining the moderating role of anxiety-depression symptoms, stress, and insomnia symptoms among a sample of Lebanese adults",
+      "topic": "Mental health",
+      "abstract": [
+        "Background: The interplay between body and mind is at the heart of processing bodily states. Alexisomia refers to the lack of somatic awareness, whereas cognitive disengagement syndrome (CDS) is a cluster of symptoms that reflect mental sluggishness, daydreaming, and hypoactivity. Given that interoceptive accuracy relies on attention to internal signals, the hypoactive characteristics of CDS may attenuate interoceptive processing; therefore, individuals with higher CDS traits might show diminished awareness of bodily states. This study investigates the association between CDS and alexisomia, as well as the moderating effect of anxiety-depression symptoms, stress, and insomnia symptoms.",
+        "Method: A cross-sectional study was conducted among 877 Lebanese adults aged 18-70 years, recruited through snowball sampling. Data were collected using a Google Forms questionnaire that included the Adult Concentration Inventory, the Shitsu Taikan Sho Scale, the Stress Numerical Rating Scale, the Patient Health Questionnaire-4, and the Insomnia Severity Index. Of the participants, 64.3% were female, and 35.7% were male.",
+        "Results: The interaction models were adjusted over the following variables: marital status, education, and living situation. The CDS × anxiety-depression (B = -0.04, p = .011) and CDS × insomnia (B = -0.03, p = .002) interactions were significantly associated with alexisomia, whereas the CDS × stress interaction (B = -0.03, p = .076) was not statistically significant after applying heteroscedasticity-consistent standard errors. At low (-1 SD), mean, and high (+1 SD) levels of anxiety - depression and insomnia, higher CDS levels were significantly associated with higher levels of alexisomia. Additionally, higher levels of anxiety-depression and insomnia symptoms attenuated the positive association between CDS traits and alexisomia.",
+        "Conclusion: Findings highlight an interplay between symptoms of cognitive disengagement and reduced somatic awareness, while emphasizing the importance of accounting for psychological distress and sleep disturbance when studying this relationship. Understanding these interactions provides a foundation for future longitudinal research to further clarify the nature and temporal relationships among these constructs."
+      ],
+      "journal": "Psychology, health & medicine",
+      "date": "Nov 08, 2026",
+      "authors": [
+        "Atieh N",
+        "Malaeb D",
+        "Sakr F",
+        "Dabbous M",
+        "Obeid S",
+        "Fekih-Romdhane F",
+        "Hallit S"
+      ],
+      "gmu_authors": [
+        "Diana Malaeb"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.1080/13548506.2026.2759978",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999971/",
+      "first_seen": "2026-11-09"
     },
     {
       "pmid": "42997072",
