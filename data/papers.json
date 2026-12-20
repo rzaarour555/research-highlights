@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 07:29 UTC",
+  "updated": "2026-12-20 07:39 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -164,6 +164,35 @@
       "first_seen": "2026-10-12"
     },
     {
+      "pmid": "43214365",
+      "title": "Global, Regional, and National Burden of Endometriosis, 1990-2023, with Forecasts to 2050: A Systematic Analysis",
+      "topic": "Public health",
+      "abstract": [
+        "Purpose: Endometriosis is a chronic, estrogen-dependent inflammatory gynecological condition characterized by endometrial-like tissue growth outside the uterus, causing severe pelvic pain, infertility, and reduced quality of life. This study comprehensively assesses its global burden - including prevalence, incidence, disability-adjusted life years (DALYs), and mortality - from 1990 to 2023 across 204 countries and territories. This analysis updates prior Global Burden of Disease (GBD) 2021-based assessments of endometriosis by incorporating the revised GBD 2023 estimates and applying a rigorously validated, location- and outcome-specific time-series forecasting framework through 2050.",
+        "Methods: Forecasts through 2050 for prevalence, incidence, deaths, Years Lived with Disability (YLD), Years of Life Lost (YLL), and DALYs were generated using a validated time-series framework, selecting among ARIMA, exponential smoothing, naïve, and random-walk-with-drift models independently for each outcome and location based on rolling-origin cross-validation performance.",
+        "Results: In 2023, global prevalence was estimated at 20.7 million cases (age-standardized rate: 508.4 per 100,000 women), down from 629 per 100,000 in 1990 (-19.17%). Global incidence reached 3.2 million new cases (80.4 per 100,000), reflecting a -19.8% change. Oceania reported the highest prevalence (897.3 per 100,000) and incidence (136.7 per 100,000). The global age-standardized DALY rate was 46.88 per 100,000 in 2023, an -18.87% decrease from 57.79 in 1990, driven by a corresponding decline in the YLD rate (57.72 to 46.7 per 100,000). Sub-Saharan Africa shows projected declines in age-standardized prevalence through 2050 though estimates in this region likely reflect substantial underdiagnosis.",
+        "Conclusions: Despite nearly 20% reductions in age-standardized prevalence, incidence, and DALYs between 1990 and 2023, the absolute burden of endometriosis remains substantial due to population growth. Significant regional disparities persist, with low- and middle-income countries (LMICs) facing inequities in diagnostic access and healthcare infrastructure. Disproportionately high burden in Oceania and South Asia, alongside non-significant apparent mortality increases in parts of Asia, highlights the urgent need for targeted, region-specific interventions and equitable global health strategies."
+      ],
+      "journal": "International journal of women's health",
+      "date": "2026",
+      "authors": [
+        "Moradi Y",
+        "Gohari K",
+        "Soheili M",
+        "Khateri S",
+        "Afshar M",
+        "Moradi G",
+        "Baradaran HR",
+        "Moradi-Lakeh M",
+        "Sheidaei A"
+      ],
+      "gmu_authors": [],
+      "colleges": [],
+      "doi": "10.2147/IJWH.S626563",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214365/",
+      "first_seen": "2026-12-20"
+    },
+    {
       "pmid": "43143179",
       "title": "The Taurine-TauT (SLC6A6) axis in hematologic malignancies: established mechanisms in myeloid Leukemia, evidence gaps in lymphoid disease, and therapeutic prospects",
       "topic": "Cancer research",
@@ -192,6 +221,68 @@
       "doi": "10.1016/j.bcp.2026.118704",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143179/",
       "first_seen": "2026-12-06"
+    },
+    {
+      "pmid": "43213953",
+      "title": "Smartwatch-assisted and home blood pressure monitoring for candesartan dose optimization in Egyptian adults with essential hypertension: a three-arm, parallel-group, exploratory randomized controlled trial",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Background: Hypertension is a major cardiovascular risk factor and public health concern in Egypt. Office blood pressure (BP) measurements may not capture day-to-day variability, whereas home BP monitoring and wearable technologies may support more individualized treatment.",
+        "Objective: To compare physician-directed office monitoring, structured home BP monitoring, and smartwatch-assisted BP monitoring for supporting candesartan dose optimization in adults with essential hypertension.",
+        "Methods: In this 12-month, three-arm, parallel-group, exploratory randomized controlled trial, 450 adults receiving candesartan were randomized 1:1:1 to physician-directed office monitoring, structured home BP monitoring, or smartwatch-assisted BP monitoring. Smartwatch-derived measurements were adjunctive and confirmed with a validated upper-arm cuff before treatment decisions. Categorical outcomes were compared using chi-square tests and continuous variables using one-way analysis of variance, as appropriate. Because baseline age and sex differed across groups, the primary BP-control outcome was also assessed using modified Poisson regression with robust standard errors adjusted for age and sex.",
+        "Results: Target BP control was achieved and maintained in 92.7% of participants in the office group, 97.3% in the home group, and 96.0% in the smartwatch group; the overall difference was not statistically significant (χ 2 = 3.896, p = 0.143). The adjusted sensitivity analysis was consistent (overall Wald χ 2 = 3.339, df = 2, p = 0.188). Hypotension occurred in 93.3%, 16.7%, and 14.0% of participants, respectively, and dizziness in 95.3%, 17.3%, and 13.3% (all p < 0.001). Medication adherence ≥80% was observed in 87.3%, 100%, and 100%; positive patient-rated perceived cost-effectiveness was observed in 90.0% and 100% for both groups; and enhanced patient engagement was observed in 0% and 100% for both groups (all p < 0.001).",
+        "Conclusion: Structured home and smartwatch-assisted monitoring achieved numerically higher BP-control rates than office monitoring, but the primary between-group difference was not significant. Secondary outcomes favored the technology-assisted pathways; however, the unusually large adverse-event differences and study-specific patient-reported measures require cautious interpretation and confirmation in adequately powered studies. Smartwatch BP measurements should remain adjunctive to validated cuff-based measurement."
+      ],
+      "journal": "Frontiers in digital health",
+      "date": "2026",
+      "authors": [
+        "Abushohada M",
+        "El-Sonbaty SF",
+        "Jamali MC",
+        "Jamali R",
+        "Elsonbaty A",
+        "Mustafa T"
+      ],
+      "gmu_authors": [
+        "Mohammed Abushohada"
+      ],
+      "colleges": [
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.3389/fdgth.2026.1990597",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213953/",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "pmid": "43213951",
+      "title": "Severe premature coronary disease below the conventional obesity threshold in expatriate patients: evidence of an ascertainment gap from a United Arab Emirates tertiary centre, 2010-2015",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Cardiovascular risk assessment commonly interprets body mass index (BMI) against an obesity cut-off of 30 kg/m2, although South Asian populations accrue cardiometabolic risk at lower BMI and most working-age men in the Gulf Cooperation Council are expatriates. How patients who sustain premature infarction in this setting relate to that cut-off has not been described. We analysed 88 consecutive patients aged 45 years or younger who underwent primary percutaneous coronary intervention for ST-elevation myocardial infarction at a tertiary centre in Al Ain between 2010 and 2015, stratified by residency status derived from the insurance tier. Eighteen patients (20.5%) were United Arab Emirates nationals, all of Arab descent, and 70 (79.5%) were expatriate residents, of whom 59 (84.3%) were South Asian. Multivessel disease was more frequent in expatriates (40 of 70, 57.1% versus 4 of 18, 22.2%; p = 0.016, adjusted p = 0.049), and all 11 patients presenting with cardiogenic shock were expatriates (adjusted p = 0.148). Obesity was less frequent in expatriates (3 of 63, 4.8% versus 4 of 18, 22.2%; adjusted p = 0.078), and hypertension (35.7% versus 11.1%; adjusted p = 0.078) and diabetes (31.4% versus 16.7%; adjusted p = 0.293) were more frequent, but none of these differences, nor the shock difference, remained statistically significant after Benjamini-Hochberg adjustment. Family history was documented in every national but in only 53 of 70 expatriates (75.7%; adjusted p = 0.049), and recorded tobacco use was lower in expatriates (58.2% versus 94.4%; adjusted p = 0.033). The group with the most extensive coronary disease was therefore the least completely characterised, and almost all of its members were below the conventional obesity threshold, although most were overweight. Every expatriate classified as hypertensive had been on treatment for at least 6 months before the infarction. These hospital data cannot evaluate screening programmes, but they suggest that a BMI cut-off of 30 kg/m2 under-represents risk in this group and that control and continuity of care matter alongside detection."
+      ],
+      "journal": "Frontiers in public health",
+      "date": "2026",
+      "authors": [
+        "Jamil Y",
+        "Khan MAB",
+        "Thomachan V",
+        "Siddiqui MA",
+        "Zubair A",
+        "Saleem AA",
+        "Al Shamsi AR",
+        "Sukumaran S",
+        "Jamil G",
+        "Agha A"
+      ],
+      "gmu_authors": [
+        "Arshia Zubair"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3389/fpubh.2026.1962352",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213951/",
+      "first_seen": "2026-12-20"
     },
     {
       "pmid": "43157278",
@@ -817,59 +908,6 @@
       "first_seen": "2026-11-27"
     },
     {
-      "pmid": "43067993",
-      "title": "From Policy to Practice: A Qualitative Conceptual Framework for Leading Social Accountability in Interdisciplinary Healthcare Service Delivery in Jordan",
-      "topic": "Public health",
-      "abstract": [
-        "Background: Social accountability is increasingly relevant to healthcare systems that aim to be transparent, responsive, ethical, and trusted. However, its translation from policy and governance language into routine healthcare service delivery remains insufficiently defined, particularly regarding institutional leadership, patient and community engagement, complaint pathways, feedback systems, ethical governance, and service responsiveness. This study aims to explore how multidisciplinary healthcare professionals understand and operationalize social accountability in healthcare service delivery in Jordan.",
-        "Methods: A qualitative focus-group study was conducted across three healthcare settings in Jordan. Sixteen healthcare professionals participated, including pharmacists, nurses, physicians, and one quality assurance specialist. Focus groups were conducted bilingually in Arabic and English using a semi-structured guide. Recordings were transcribed verbatim, managed using NVivo, and analysed inductively using thematic analysis. Reporting followed the Consolidated Criteria for Reporting Qualitative Research.",
-        "Results: Five interrelated domains emerged, reflecting how social accountability is operationalized across individual, institutional, and system levels. Key elements included addressing healthcare access, enhancing patient-provider engagement, ensuring ethical governance, and establishing effective feedback and complaint mechanisms. While implementation is hindered by resource constraints, communication gaps, and workforce shortages, it is facilitated by institutional leadership, service redesign, continuous professional development, and inter-institutional collaboration. These findings grounded a leadership-oriented conceptual framework for practice.",
-        "Conclusion: Social accountability should be treated as a healthcare leadership and implementation requirement, not only a governance or ethical concept. The proposed framework offers practical direction for strengthening institutional accountability, interdisciplinary coordination, patient and community engagement, service responsiveness, ethical governance, and trust in healthcare service delivery."
-      ],
-      "journal": "Journal of healthcare leadership",
-      "date": "2026",
-      "authors": [
-        "Odeh M",
-        "Aldabobe BA",
-        "Almaaytah A"
-      ],
-      "gmu_authors": [
-        "Ammar Almaaytah"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.2147/JHL.S638129",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067993/",
-      "first_seen": "2026-11-23"
-    },
-    {
-      "pmid": "43090955",
-      "title": "Factors Associated with Depressive Symptoms Among Children with Type 1 Diabetes Mellitus in Jordan",
-      "topic": "Mental health",
-      "abstract": [
-        "Background: Type 1 diabetes mellitus (T1DM) is a chronic condition that commonly affects children and requires lifelong insulin treatment. The demands of diabetes management and its associated psychosocial burden may increase the risk of depressive symptoms among children with T1DM. Objective: The objective of this study was to assess the prevalence and severity of depressive symptoms and their association with selected sociodemographic and clinical factors among children with T1DM in Jordan. Methods: A cross-sectional study was conducted among 150 children aged 8-14 years with T1DM attending the outpatient diabetes clinic at the Royal Medical Services (RMS) Queen Rania Al Abdullah Hospital for Children. Sociodemographic and clinical data were collected using a structured questionnaire, and depressive symptoms were assessed using the Arabic version of the Children's Depression Inventory (CDI). Associations between depressive symptoms status and selected factors were assessed using appropriate statistical tests. Statistical significance was set at p < 0.05. Results: Of the 150 children with T1DM, 73 (48.7%) had depressive symptoms. Among these, 13 (17.8%) had mild, 37 (50.7%) had moderate, and 23 (31.5%) had severe depressive symptoms. In the multivariable logistic regression analysis, family income above JD 500 (AOR = 0.168, 95% CI: 0.050-0.564, p = 0.004) and controlled glycemic status (AOR = 0.078, 95%CI: 0.015-0.399, p = 0.002) were significantly associated with lower odds of depressive symptoms, whereas a higher frequency of hypoglycemic episodes in the previous month was associated with higher odds of depressive symptoms (AOR = 1.766, 95% CI: 1.199-2.600, p = 0.004). No other variables in the adjusted model were significantly associated with depressive symptoms (p > 0.05). Conclusions: Depressive symptoms were highly prevalent among children with T1DM in Jordan, with most affected children having moderate or severe symptoms. Routine screening and appropriate psychological support should be considered as part of the comprehensive follow-up of children with T1DM."
-      ],
-      "journal": "Journal of clinical medicine",
-      "date": "Nov 14, 2026",
-      "authors": [
-        "Akasha MH",
-        "Al-Shatnawi SF",
-        "Mukattash TL",
-        "Abu-Farha RK",
-        "Khalifeh MS"
-      ],
-      "gmu_authors": [
-        "Mohammad S Khalifeh"
-      ],
-      "colleges": [
-        "College of Veterinary Medicine"
-      ],
-      "doi": "10.3390/jcm15228922",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43090955/",
-      "first_seen": "2026-11-27"
-    },
-    {
       "pmid": "43157537",
       "title": "Beyond Body Mass Index (BMI): A Systematic Review of Central Adiposity and the Obesity Survival Paradox Across Heart Failure Phenotypes",
       "topic": "Diabetes and metabolism",
@@ -1050,6 +1088,32 @@
       "first_seen": "2026-11-27"
     },
     {
+      "pmid": "43090955",
+      "title": "Factors Associated with Depressive Symptoms Among Children with Type 1 Diabetes Mellitus in Jordan",
+      "topic": "Mental health",
+      "abstract": [
+        "Background: Type 1 diabetes mellitus (T1DM) is a chronic condition that commonly affects children and requires lifelong insulin treatment. The demands of diabetes management and its associated psychosocial burden may increase the risk of depressive symptoms among children with T1DM. Objective: The objective of this study was to assess the prevalence and severity of depressive symptoms and their association with selected sociodemographic and clinical factors among children with T1DM in Jordan. Methods: A cross-sectional study was conducted among 150 children aged 8-14 years with T1DM attending the outpatient diabetes clinic at the Royal Medical Services (RMS) Queen Rania Al Abdullah Hospital for Children. Sociodemographic and clinical data were collected using a structured questionnaire, and depressive symptoms were assessed using the Arabic version of the Children's Depression Inventory (CDI). Associations between depressive symptoms status and selected factors were assessed using appropriate statistical tests. Statistical significance was set at p < 0.05. Results: Of the 150 children with T1DM, 73 (48.7%) had depressive symptoms. Among these, 13 (17.8%) had mild, 37 (50.7%) had moderate, and 23 (31.5%) had severe depressive symptoms. In the multivariable logistic regression analysis, family income above JD 500 (AOR = 0.168, 95% CI: 0.050-0.564, p = 0.004) and controlled glycemic status (AOR = 0.078, 95%CI: 0.015-0.399, p = 0.002) were significantly associated with lower odds of depressive symptoms, whereas a higher frequency of hypoglycemic episodes in the previous month was associated with higher odds of depressive symptoms (AOR = 1.766, 95% CI: 1.199-2.600, p = 0.004). No other variables in the adjusted model were significantly associated with depressive symptoms (p > 0.05). Conclusions: Depressive symptoms were highly prevalent among children with T1DM in Jordan, with most affected children having moderate or severe symptoms. Routine screening and appropriate psychological support should be considered as part of the comprehensive follow-up of children with T1DM."
+      ],
+      "journal": "Journal of clinical medicine",
+      "date": "Nov 14, 2026",
+      "authors": [
+        "Akasha MH",
+        "Al-Shatnawi SF",
+        "Mukattash TL",
+        "Abu-Farha RK",
+        "Khalifeh MS"
+      ],
+      "gmu_authors": [
+        "Mohammad S Khalifeh"
+      ],
+      "colleges": [
+        "College of Veterinary Medicine"
+      ],
+      "doi": "10.3390/jcm15228922",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43090955/",
+      "first_seen": "2026-11-27"
+    },
+    {
       "pmid": "43082350",
       "title": "Artificial Intelligence in Endodontics: A Narrative Review and Critical Synthesis of Diagnostic, Predictive, and Operational Applications",
       "topic": "Dentistry and oral health",
@@ -1106,6 +1170,33 @@
       "doi": "10.1111/cbdd.70439",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43075975/",
       "first_seen": "2026-11-25"
+    },
+    {
+      "pmid": "43067993",
+      "title": "From Policy to Practice: A Qualitative Conceptual Framework for Leading Social Accountability in Interdisciplinary Healthcare Service Delivery in Jordan",
+      "topic": "Public health",
+      "abstract": [
+        "Background: Social accountability is increasingly relevant to healthcare systems that aim to be transparent, responsive, ethical, and trusted. However, its translation from policy and governance language into routine healthcare service delivery remains insufficiently defined, particularly regarding institutional leadership, patient and community engagement, complaint pathways, feedback systems, ethical governance, and service responsiveness. This study aims to explore how multidisciplinary healthcare professionals understand and operationalize social accountability in healthcare service delivery in Jordan.",
+        "Methods: A qualitative focus-group study was conducted across three healthcare settings in Jordan. Sixteen healthcare professionals participated, including pharmacists, nurses, physicians, and one quality assurance specialist. Focus groups were conducted bilingually in Arabic and English using a semi-structured guide. Recordings were transcribed verbatim, managed using NVivo, and analysed inductively using thematic analysis. Reporting followed the Consolidated Criteria for Reporting Qualitative Research.",
+        "Results: Five interrelated domains emerged, reflecting how social accountability is operationalized across individual, institutional, and system levels. Key elements included addressing healthcare access, enhancing patient-provider engagement, ensuring ethical governance, and establishing effective feedback and complaint mechanisms. While implementation is hindered by resource constraints, communication gaps, and workforce shortages, it is facilitated by institutional leadership, service redesign, continuous professional development, and inter-institutional collaboration. These findings grounded a leadership-oriented conceptual framework for practice.",
+        "Conclusion: Social accountability should be treated as a healthcare leadership and implementation requirement, not only a governance or ethical concept. The proposed framework offers practical direction for strengthening institutional accountability, interdisciplinary coordination, patient and community engagement, service responsiveness, ethical governance, and trust in healthcare service delivery."
+      ],
+      "journal": "Journal of healthcare leadership",
+      "date": "2026",
+      "authors": [
+        "Odeh M",
+        "Aldabobe BA",
+        "Almaaytah A"
+      ],
+      "gmu_authors": [
+        "Ammar Almaaytah"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.2147/JHL.S638129",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067993/",
+      "first_seen": "2026-11-23"
     },
     {
       "pmid": "43047886",
