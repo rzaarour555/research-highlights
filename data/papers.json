@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 07:39 UTC",
+  "updated": "2026-12-22 08:30 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -162,6 +162,32 @@
       "doi": "10.1080/13685538.2026.2696061",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42391314/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43223617",
+      "title": "Acceptance, Adherence, and Periodontal Considerations in Orthodontic Treatment and Retention for Adults Aged ≥ 40 Years: A Systematic Review",
+      "topic": "Dentistry and oral health",
+      "abstract": [
+        "The demand for orthodontic treatment in adults aged ≥ 40 years is increasing. However, this population presents unique challenges regarding treatment acceptance, adherence to retention protocols, and periodontal risks. This study aimed to systematically review the evidence on patient acceptance, adherence, expectations, and periodontal considerations during orthodontic treatment and retention in adults aged ≥ 40 years. A systematic investigation was conducted through the PubMed, Scopus, and Cochrane CENTRAL databases in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines to identify research studies published between January 2017 and June 2026. Studies were eligible if they included adults aged ≥ 40 years undergoing or completing orthodontic treatment/retention and reported on acceptance, adherence, expectations, or periodontal outcomes. Two reviewers independently screened records and assessed risk of bias using the JBI critical appraisal tools. A narrative synthesis was performed, and the certainty of evidence was evaluated using the CERQual approach. The protocol was registered with PROSPERO (CRD420261494045). Seven studies were included. Evidence indicated that initial treatment acceptance is generally high (ranging from 70.9 to 84.6% across studies). However, long-term adherence to removable retainers declines due to factors such as manual dexterity limitations, xerostomia, and discomfort. Periodontal findings highlighted that adults ≥ 40 years require stringent hygiene monitoring during treatment due to age-related attachment loss and increased risk of gingival recession. The overall certainty of evidence was low to very low, primarily due to the cross-sectional design of the included studies and heterogeneity in outcome measures. While initial acceptance of orthodontic treatment is high among adults aged ≥ 40 years, long-term adherence to removable retention is uncertain and may be compromised. Clinicians should prioritize tailored retention strategies and rigorous periodontal monitoring in this demographic."
+      ],
+      "journal": "European journal of dentistry",
+      "date": "Dec 21, 2026",
+      "authors": [
+        "Shehab KA",
+        "Salama AA",
+        "Aboalnaga AA",
+        "Amer Y"
+      ],
+      "gmu_authors": [
+        "Karim A Shehab",
+        "Yahya Amer"
+      ],
+      "colleges": [
+        "College of Dentistry"
+      ],
+      "doi": "10.1055/s-0046-1830184",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223617/",
+      "first_seen": "2026-12-22"
     },
     {
       "pmid": "43214365",
@@ -882,32 +908,6 @@
       "first_seen": "2026-11-27"
     },
     {
-      "pmid": "43093400",
-      "title": "Weed-Derived Secondary Metabolites in Polycystic Ovary Syndrome: Target Engagement, Exposure Plausibility and a Safety-Gated Framework for Candidate Prioritization",
-      "topic": "Pharmacy and drug research",
-      "abstract": [
-        "Background/Objectives: Existing PCOS reviews largely catalogue natural products and reported molecular pathways. This structured critical review asks a different translational question: which constituents from weed, ruderal and invasive taxa remain credible candidates when target engagement, pharmacological direction, realistic exposure and safety are considered together. Methods: PubMed/MEDLINE, Web of Science Core Collection and CAB Abstracts were searched from inception to 2 September 2026, with CABI resources used to verify weed status. Eligible pharmacological, pharmacokinetic and toxicological evidence was critically appraised using a T1-T4 mechanistic evidence hierarchy and evaluated for exposure plausibility, methodological quality and citation integrity. Results: No positive mechanistic claim reached T3 or T4. Urtica dioica L. lignans demonstrably displace dihydrotestosterone from SHBG in vitro, but the predicted consequence for free androgen exposure in vivo remains untested; flavonoid aromatase effects are assay- and context-dependent; and several widely cited systemic mechanisms are not supported by current exposure data. Silybin exposure supports a narrower liver-directed hypothesis, whereas non-absorbed inulin-type fructans provide a luminal gut-axis case in which systemic exposure is not required. Mentha spicata L. provides a reproducible human endocrine signal but no defined active constituent or molecular target. Conclusions: The principal barrier to clinical translation is not a shortage of activity signals but the absence of demonstrated in vivo target engagement, target-site pharmacokinetics and reproductive-safety qualification. No candidate currently clears all five gates. Silybum marianum flavonolignans and Cichorium intybus inulin-type fructans are therefore only provisionally prioritized for node-specific nonclinical development, while M. spicata is a mechanism-resolution research signal rather than a pharmacological lead. The framework prioritizes the experiments needed to establish development readiness; it does not infer PCOS-specific efficacy from the existing evidence."
-      ],
-      "journal": "Pharmaceuticals (Basel, Switzerland)",
-      "date": "Nov 16, 2026",
-      "authors": [
-        "Chaitanya MVNL",
-        "Priya P",
-        "Mittal A",
-        "Dutta S",
-        "Sengupta P"
-      ],
-      "gmu_authors": [
-        "Pallav Sengupta"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3390/ph19111816",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43093400/",
-      "first_seen": "2026-11-27"
-    },
-    {
       "pmid": "43157537",
       "title": "Beyond Body Mass Index (BMI): A Systematic Review of Central Adiposity and the Obesity Survival Paradox Across Heart Failure Phenotypes",
       "topic": "Diabetes and metabolism",
@@ -1026,6 +1026,32 @@
       "doi": "10.1016/j.ctarc.2026.101556",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103146/",
       "first_seen": "2026-11-29"
+    },
+    {
+      "pmid": "43093400",
+      "title": "Weed-Derived Secondary Metabolites in Polycystic Ovary Syndrome: Target Engagement, Exposure Plausibility and a Safety-Gated Framework for Candidate Prioritization",
+      "topic": "Pharmacy and drug research",
+      "abstract": [
+        "Background/Objectives: Existing PCOS reviews largely catalogue natural products and reported molecular pathways. This structured critical review asks a different translational question: which constituents from weed, ruderal and invasive taxa remain credible candidates when target engagement, pharmacological direction, realistic exposure and safety are considered together. Methods: PubMed/MEDLINE, Web of Science Core Collection and CAB Abstracts were searched from inception to 2 September 2026, with CABI resources used to verify weed status. Eligible pharmacological, pharmacokinetic and toxicological evidence was critically appraised using a T1-T4 mechanistic evidence hierarchy and evaluated for exposure plausibility, methodological quality and citation integrity. Results: No positive mechanistic claim reached T3 or T4. Urtica dioica L. lignans demonstrably displace dihydrotestosterone from SHBG in vitro, but the predicted consequence for free androgen exposure in vivo remains untested; flavonoid aromatase effects are assay- and context-dependent; and several widely cited systemic mechanisms are not supported by current exposure data. Silybin exposure supports a narrower liver-directed hypothesis, whereas non-absorbed inulin-type fructans provide a luminal gut-axis case in which systemic exposure is not required. Mentha spicata L. provides a reproducible human endocrine signal but no defined active constituent or molecular target. Conclusions: The principal barrier to clinical translation is not a shortage of activity signals but the absence of demonstrated in vivo target engagement, target-site pharmacokinetics and reproductive-safety qualification. No candidate currently clears all five gates. Silybum marianum flavonolignans and Cichorium intybus inulin-type fructans are therefore only provisionally prioritized for node-specific nonclinical development, while M. spicata is a mechanism-resolution research signal rather than a pharmacological lead. The framework prioritizes the experiments needed to establish development readiness; it does not infer PCOS-specific efficacy from the existing evidence."
+      ],
+      "journal": "Pharmaceuticals (Basel, Switzerland)",
+      "date": "Nov 16, 2026",
+      "authors": [
+        "Chaitanya MVNL",
+        "Priya P",
+        "Mittal A",
+        "Dutta S",
+        "Sengupta P"
+      ],
+      "gmu_authors": [
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3390/ph19111816",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093400/",
+      "first_seen": "2026-11-27"
     },
     {
       "pmid": "43093328",
