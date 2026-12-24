@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 08:30 UTC",
+  "updated": "2026-12-24 08:20 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -97,6 +97,46 @@
       "doi": "10.1016/j.bcp.2026.118618",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020291/",
       "first_seen": "2026-11-13"
+    },
+    {
+      "pmid": "42976684",
+      "title": "Significant knowledge gaps in pediatric contrast media administration: Exploratory insights from radiographers",
+      "topic": "Public health",
+      "abstract": [
+        "Purpose: This study assessed radiographers' knowledge of iodinated contrast media (ICM) use in pediatric computed tomography (CT). Pediatric patients require customized contrast administration due to distinct anatomical and physiological traits. Optimizing ICM use is key to ensuring diagnostic accuracy, patient safety, and efficient resource use.",
+        "Approach: A cross-sectional online survey using a convenience/snowball sampling approach was administered to 103 CT radiographers at international healthcare institutions. The questionnaire gathered data on demographics, education, clinical experience, ICM training, and knowledge of pediatric-specific contrast practices. Knowledge scores were divided into five performance levels. Descriptive and comparative analyses were used to identify trends and gaps.",
+        "Results: Most participants (75.7%) scored below 60%. None achieved an \"Excellent\" score, and only 1.9% scored \"Very Good\". Major gaps included weight-based dosing, injection-rate selection, extravasation response, and power-injector safety. Despite this, 93.2% felt confident modifying protocols. Knowledge scores were significantly associated with years of professional experience (p = 0.017), modification of pediatric CT contrast protocols according to patient weight (p = 0.012), and self-reported confidence in modifying contrast media delivery (p = 0.012).",
+        "Conclusion: This study identified important gaps in radiographers' knowledge of pediatric contrast media administration despite high self-reported confidence. These findings highlight the need to strengthen pediatric-specific knowledge and support safer, more consistent contrast administration practices. practices.",
+        "Plain language summary: Contrast dye is often used during CT scans in children to improve image quality, but children need doses and injection methods that are carefully adjusted for their size and needs. This study surveyed CT radiographers about their knowledge of contrast dye use in children and the practices they use in clinical care. This study found that many radiographers lacked knowledge in important safety and dosing areas, even though most felt confident about making changes to contrast protocols. This matters because better training can help improve safety and ensure children receive the right amount of contrast dye for their scans."
+      ],
+      "journal": "Journal of medical imaging and radiation sciences",
+      "date": "Jan 2027",
+      "authors": [
+        "Rawashdeh M",
+        "Bouhssine Z",
+        "Muneer S",
+        "Ali RM",
+        "Kashabash D",
+        "Ali SI",
+        "Saade C",
+        "El-Sayed MZ",
+        "Ali MA"
+      ],
+      "gmu_authors": [
+        "Mohammad Rawashdeh",
+        "Zakaria Bouhssine",
+        "Sumayya Muneer",
+        "Reem Mohamed Ali",
+        "Daniah Kashabash",
+        "Shima Ibrahim Ali",
+        "Magdi A Ali"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.1016/j.jmir.2026.102612",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42976684/",
+      "first_seen": "2026-11-05"
     },
     {
       "pmid": "42895785",
@@ -440,6 +480,114 @@
       "doi": "10.1007/s00203-026-05358-8",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43123318/",
       "first_seen": "2026-12-04"
+    },
+    {
+      "pmid": "43229893",
+      "title": "The Varanasi Declaration 2026: an India-specific consensus policy framework for integrated cardiovascular-kidney-metabolic care",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Cardiovascular disease, chronic kidney disease and metabolic dysfunction are now understood as one continuum rather than three diseases. India carries an exceptional share of that burden, yet care remains organised around organs and specialties, and fewer than one in five patients with concurrent disease receives all the protective drug classes together. Convened by the CARDIABCON Society, and informed by a structured evidence synthesis and a confirmatory modified-Delphi vote of its faculty, this Viewpoint sets out an India-specific policy framework for integrated cardiovascular-kidney-metabolic care. It is a consensus policy statement, not a clinical practice guideline. It adapts international evidence to Indian epidemiology, the observed South Asian phenotype and drug-access realities; prioritises indication-based use of SGLT2 inhibitors, GLP-1 receptor agonists and finerenone; and proposes India-specific staging, risk prediction, frugal surveillance and a national registry for prospective validation."
+      ],
+      "journal": "The Lancet regional health. Southeast Asia",
+      "date": "Dec 2026",
+      "authors": [
+        "Mishra A",
+        "Mishra P",
+        "Bajaj S",
+        "Kalra P",
+        "Mishra V",
+        "Bhat S",
+        "Patni B",
+        "Abichandani VK",
+        "Farishta F",
+        "Aggarwal V",
+        "Jain D",
+        "Abdullah",
+        "Kaduskar AV",
+        "Singh AKN",
+        "Tiwari A",
+        "Bhaskar A",
+        "Kulshrestha AK",
+        "Sharma AS",
+        "Solanki B",
+        "Mohan B",
+        "Muralidharan C",
+        "Jumani DK",
+        "Kishore D",
+        "Agrawal M",
+        "Sharma M",
+        "Agrawal M",
+        "Mohan K",
+        "Aggarwal N",
+        "Rana P",
+        "Vaswani P",
+        "Shah P",
+        "Tiwari RK",
+        "Kant R",
+        "Baxi R",
+        "Singh RR",
+        "Suri S",
+        "Rai S",
+        "Gupta SK",
+        "Kumar S",
+        "Roy S",
+        "Yasmeen S",
+        "Gosavi S",
+        "Tiwari SK",
+        "Tiwari S",
+        "Erande S",
+        "Waddankeri S",
+        "Jagnani VK",
+        "Ramkumar VV",
+        "Mittal V",
+        "Kumar A",
+        "Chatterjee A",
+        "Sinha DK",
+        "Sanghi D",
+        "Makwana B"
+      ],
+      "gmu_authors": [
+        "Vinaytosh Mishra"
+      ],
+      "colleges": [
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.1016/j.lansea.2026.100865",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229893/",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "pmid": "43229668",
+      "title": "Validation the Ultra-Short Essential QoL-3 With Arab Lebanese Adults",
+      "topic": "Public health",
+      "abstract": [
+        "Introduction: Quality of life (QoL) is multidomain concept that captures individual subjective evaluation of overall wellbeing. The ultra-short global quality of life scale (EQoL-3) was produced to assess global QoL in a concise manner while still representing QoL core elements (i.e., life satisfaction, meaningfulness and happiness). The present study aimed to evaluate the validity, reliability and factor structure of the Arabic version of the EQoL-3.",
+        "Methods: This cross-sectional study, conducted between the months of September and November 2025, included 448 Lebanese participants who can read and speak standard Arabic. The validity of the EQoL-3 scale was assessed using the Satisfaction with Life Scale and the Physical Activity Index.",
+        "Results: The analysis supported the original structure of the EQoL-3. Internal reliability was adequate (ω = 0.86/α = 0.85). Standardised factor loadings were excellent (> 0.70). Measurement invariance on multiple levels was conducted and supported. In our sample, females were found to have higher QoL scores compared to males. Higher QoL scores were associated with higher satisfaction with life, higher physical activity, and lower negative emotionality.",
+        "Conclusion: The current cross-sectional study provides a reliable and valid Arabic version of the EQoL-3 in an Arabic speaking population. This instrument will act as practical tool with broad applicability in health care, research and society."
+      ],
+      "journal": "International journal of methods in psychiatric research",
+      "date": "Dec 2026",
+      "authors": [
+        "Azar Z",
+        "Kheir N",
+        "Fawaz M",
+        "Malaeb D",
+        "Barakat M",
+        "El Haj M",
+        "Obeid S",
+        "Hallit S",
+        "Fekih-Romdhane F"
+      ],
+      "gmu_authors": [
+        "Mirna Fawaz"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.1002/mpr.70122",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229668/",
+      "first_seen": "2026-12-24"
     },
     {
       "pmid": "43144273",
@@ -817,97 +965,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "pmid": "43080771",
-      "title": "Rational Design of Benzofuran-Linked Isatin Derivatives as MTDLs Targeting MAO-B and Cholinesterases: Synthesis, in silico Insights, and Neuroprotection Studies",
-      "topic": "Brain and nervous system",
-      "abstract": [
-        "Introduction: Neurodegenerative disorders are multifactorial diseases associated with oxid active stress, mitochondrial dysfunction, and neurotransmitter imbalance, leading to progressive neuronal loss. Since monoamine oxidase-B (MAO-B) contributes to dopamine metabolism and reactive oxygen species generation, it represents an attractive therapeutic target for anti-neurodegenerative drug discovery. This study aimed to develop novel benzofuran-isatin hybrids within a multitarget-directed ligand (MTDL) strategy to achieve selective MAO-B inhibition combined with cholinesterase inhibitory and neuroprotective activities.",
-        "Methods: Twelve target compounds were synthesized and characterized using 1H NMR, 13C NMR, and LRMS analyses. The synthesized compounds were evaluated for MAO-A and MAO-B inhibition, while the most promising candidate was further investigated for inhibition kinetics, cholinesterase inhibitory activity, and neuroprotective effects against Aβ1-42-induced toxicity in SH-SY5Y cells. Molecular docking, molecular dynamics simulations, and in silico ADME prediction were also performed.",
-        "Results: The synthesized compounds displayed weak-to-moderate MAO-A inhibition (IC50 = 2.56 to >40 μM) and potent MAO-B inhibition (IC50 = 0.016-2.65 μM) with excellent isoform selectivity. The 7-methyl derivatives 7e and 7k emerged as the most potent MAO-B inhibitors, displaying IC50 values of 0.016 and 0.073 μM with selectivity indices of 852.50 and 547.96, respectively. Kinetic studies demonstrated that compound 7e acts as a competitive MAO-B inhibitor (KI = 0.012 μM). Furthermore, 7e exhibited potent AChE inhibition (IC50 = 0.091 μM), comparable to donepezil, together with moderate BuChE inhibition and significant neuroprotective activity against Aβ1-42-induced toxicity in SH-SY5Y cells. Molecular docking and molecular dynamics simulations supported favorable and stable binding of the active compounds within the MAO-B and AChE active sites. In addition, in silico ADME prediction suggested acceptable drug-likeness and CNS-related pharmacokinetic properties.",
-        "Conclusion: These findings identify benzofuran-isatin hybrids, particularly compound 7e, as promising multifunctional candidates for the treatment of neurodegenerative disorders. Future studies should focus on in vivo validation of compound 7e, including its pharmacokinetic behavior, brain exposure, safety, and therapeutic efficacy in relevant models of Alzheimer's and Parkinson's diseases."
-      ],
-      "journal": "Drug design, development and therapy",
-      "date": "2026",
-      "authors": [
-        "Eldehna WM",
-        "El-Damasy AK",
-        "Lim J",
-        "Elsayed ZM",
-        "Al-Warhi T",
-        "El-Hamaky AA",
-        "Abusabaa AHA",
-        "Elbadawi MM",
-        "Paik MJ",
-        "Keum G",
-        "Elnagar MR",
-        "Negmeldin AT",
-        "Kim H",
-        "Tawfik HO"
-      ],
-      "gmu_authors": [
-        "Ahmed T Negmeldin"
-      ],
-      "colleges": [
-        "College of Pharmacy",
-        "Thumbay Research Institute for Precision Medicine"
-      ],
-      "doi": "10.2147/DDDT.S641968",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080771/",
-      "first_seen": "2026-11-26"
-    },
-    {
-      "pmid": "43093114",
-      "title": "Laboratory-Acquired Yersinia pestis Infection: Occupational Exposure, Clinical Presentation and Microbiological Identification",
-      "topic": "Infectious disease",
-      "abstract": [
-        "Laboratory work with Yersinia pestis is governed by detailed containment provisions, and laboratory-acquired infection is rare: a scoping review covering 2000 to 2021 attributed two of 309 cases to Y. pestis. Preventing exposure and recognising infection after an unidentified exposure are, however, distinct problems, and the second has received less attention. This narrative review, supported by a documented search of PubMed, PubMed Central and major biosafety and public-health agency websites to October 2026, classified evidence into seven categories and analysed them without pooling. The record that can be reconstructed in detail comprises two cases: a fatal infection reported from Chicago in 2009, in which no exposure event was identified, occupation was absent from the clinical record and the organism was identified only after death; a survived infection from a United States laboratory in 1959, in which the exposure was likewise unrecognised but the occupational context was known at admission and the organism was identified within 18 h. Evidence from naturally acquired plague documents bidirectional misidentification of Y. pestis by commercial automated and mass-spectrometry systems, attributable to reference-library composition rather than instrument performance. Recognition therefore appears to depend on information held separately by the worker, the employing institution, the treating clinician and the clinical microbiology laboratory, while many containment and response measures become operative only once exposure or plague is suspected. Post-work health monitoring and symptom reporting are specified as requirements in Russian and Canadian national documents but appear only as recommendations in the United States guidance reviewed. These observations rest on a small case record and indicate areas for evaluation rather than an established pattern."
-      ],
-      "journal": "Pathogens (Basel, Switzerland)",
-      "date": "Nov 18, 2026",
-      "authors": [
-        "Mohamed SER",
-        "Ali SM",
-        "Rahma S",
-        "Osman SM"
-      ],
-      "gmu_authors": [
-        "Salma Elnour Rahma Mohamed",
-        "Sara Mohamed Ali"
-      ],
-      "colleges": [
-        "College of Health Sciences"
-      ],
-      "doi": "10.3390/pathogens15111209",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43093114/",
-      "first_seen": "2026-11-27"
-    },
-    {
-      "pmid": "43092539",
-      "title": "Why In Vitro Biofilm Susceptibility Data Fail to Predict In Vivo Outcomes: Five Axes of Divergence and a Proposed Minimum Reporting Set",
-      "topic": "Infectious disease",
-      "abstract": [
-        "Biofilm-associated infections impose a substantial burden on clinical practice, yet in vitro data generated to guide therapeutic development frequently fail to predict in vivo outcomes. This review advances a problem-solving argument: although host immunity, pharmacokinetics, tissue penetration, and infection-site biology also shape clinical outcomes, a major and modifiable contributor to this predictive failure is the systematic simplification of the measured object away from the resistance mechanisms operating within the infection microenvironment. Across five axes of divergence (surface, medium conditioning, operational steps, timing, and readout with controls), we identify gaps and failure modes that weaken the link between bench data and clinical outcome. Recent evidence shows that crystal violet and XTT staining report different biological parameters and agree with each other, and with viable counts, only under defined conditions; standardized parameters for minimum biofilm eradication concentration testing remain absent, and that growth mode, aggregation propensity, and growth rate, which vary between strains, strongly influence biofilm formation and resistance in ways conventional assays poorly capture. We propose a research agenda centered on physiologically conditioned platforms, multi-endpoint readouts, confounding controls, maturity-indexed endpoints, and growth-mode heterogeneity, offering a proposed, as yet unvalidated, minimum reporting framework intended to make assay conditions auditable and results comparable across studies, as a prerequisite for, rather than a demonstration of, clinical predictive validity."
-      ],
-      "journal": "Microorganisms",
-      "date": "Nov 18, 2026",
-      "authors": [
-        "Saeed MI",
-        "Ali SM",
-        "Mohamed SER"
-      ],
-      "gmu_authors": [
-        "Mohammed Ibrahim Saeed",
-        "Sara Mohamed Ali",
-        "Salma Elnour Rahma Mohamed"
-      ],
-      "colleges": [
-        "College of Health Sciences"
-      ],
-      "doi": "10.3390/microorganisms14112675",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092539/",
-      "first_seen": "2026-11-27"
-    },
-    {
       "pmid": "43157537",
       "title": "Beyond Body Mass Index (BMI): A Systematic Review of Central Adiposity and the Obesity Survival Paradox Across Heart Failure Phenotypes",
       "topic": "Diabetes and metabolism",
@@ -1090,6 +1147,58 @@
       "first_seen": "2026-11-27"
     },
     {
+      "pmid": "43093114",
+      "title": "Laboratory-Acquired Yersinia pestis Infection: Occupational Exposure, Clinical Presentation and Microbiological Identification",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Laboratory work with Yersinia pestis is governed by detailed containment provisions, and laboratory-acquired infection is rare: a scoping review covering 2000 to 2021 attributed two of 309 cases to Y. pestis. Preventing exposure and recognising infection after an unidentified exposure are, however, distinct problems, and the second has received less attention. This narrative review, supported by a documented search of PubMed, PubMed Central and major biosafety and public-health agency websites to October 2026, classified evidence into seven categories and analysed them without pooling. The record that can be reconstructed in detail comprises two cases: a fatal infection reported from Chicago in 2009, in which no exposure event was identified, occupation was absent from the clinical record and the organism was identified only after death; a survived infection from a United States laboratory in 1959, in which the exposure was likewise unrecognised but the occupational context was known at admission and the organism was identified within 18 h. Evidence from naturally acquired plague documents bidirectional misidentification of Y. pestis by commercial automated and mass-spectrometry systems, attributable to reference-library composition rather than instrument performance. Recognition therefore appears to depend on information held separately by the worker, the employing institution, the treating clinician and the clinical microbiology laboratory, while many containment and response measures become operative only once exposure or plague is suspected. Post-work health monitoring and symptom reporting are specified as requirements in Russian and Canadian national documents but appear only as recommendations in the United States guidance reviewed. These observations rest on a small case record and indicate areas for evaluation rather than an established pattern."
+      ],
+      "journal": "Pathogens (Basel, Switzerland)",
+      "date": "Nov 18, 2026",
+      "authors": [
+        "Mohamed SER",
+        "Ali SM",
+        "Rahma S",
+        "Osman SM"
+      ],
+      "gmu_authors": [
+        "Salma Elnour Rahma Mohamed",
+        "Sara Mohamed Ali"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3390/pathogens15111209",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093114/",
+      "first_seen": "2026-11-27"
+    },
+    {
+      "pmid": "43092539",
+      "title": "Why In Vitro Biofilm Susceptibility Data Fail to Predict In Vivo Outcomes: Five Axes of Divergence and a Proposed Minimum Reporting Set",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Biofilm-associated infections impose a substantial burden on clinical practice, yet in vitro data generated to guide therapeutic development frequently fail to predict in vivo outcomes. This review advances a problem-solving argument: although host immunity, pharmacokinetics, tissue penetration, and infection-site biology also shape clinical outcomes, a major and modifiable contributor to this predictive failure is the systematic simplification of the measured object away from the resistance mechanisms operating within the infection microenvironment. Across five axes of divergence (surface, medium conditioning, operational steps, timing, and readout with controls), we identify gaps and failure modes that weaken the link between bench data and clinical outcome. Recent evidence shows that crystal violet and XTT staining report different biological parameters and agree with each other, and with viable counts, only under defined conditions; standardized parameters for minimum biofilm eradication concentration testing remain absent, and that growth mode, aggregation propensity, and growth rate, which vary between strains, strongly influence biofilm formation and resistance in ways conventional assays poorly capture. We propose a research agenda centered on physiologically conditioned platforms, multi-endpoint readouts, confounding controls, maturity-indexed endpoints, and growth-mode heterogeneity, offering a proposed, as yet unvalidated, minimum reporting framework intended to make assay conditions auditable and results comparable across studies, as a prerequisite for, rather than a demonstration of, clinical predictive validity."
+      ],
+      "journal": "Microorganisms",
+      "date": "Nov 18, 2026",
+      "authors": [
+        "Saeed MI",
+        "Ali SM",
+        "Mohamed SER"
+      ],
+      "gmu_authors": [
+        "Mohammed Ibrahim Saeed",
+        "Sara Mohamed Ali",
+        "Salma Elnour Rahma Mohamed"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3390/microorganisms14112675",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092539/",
+      "first_seen": "2026-11-27"
+    },
+    {
       "pmid": "43092333",
       "title": "Regional Heterogeneity in Carbapenemase Gene Epidemiology (OXA-48, NDM, and IMP) Among Gulf Cooperation Council Countries: A Comparative Mini-Review",
       "topic": "Public health",
@@ -1167,6 +1276,45 @@
       ],
       "doi": "10.3390/dj14110705",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43082350/",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "pmid": "43080771",
+      "title": "Rational Design of Benzofuran-Linked Isatin Derivatives as MTDLs Targeting MAO-B and Cholinesterases: Synthesis, in silico Insights, and Neuroprotection Studies",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Introduction: Neurodegenerative disorders are multifactorial diseases associated with oxid active stress, mitochondrial dysfunction, and neurotransmitter imbalance, leading to progressive neuronal loss. Since monoamine oxidase-B (MAO-B) contributes to dopamine metabolism and reactive oxygen species generation, it represents an attractive therapeutic target for anti-neurodegenerative drug discovery. This study aimed to develop novel benzofuran-isatin hybrids within a multitarget-directed ligand (MTDL) strategy to achieve selective MAO-B inhibition combined with cholinesterase inhibitory and neuroprotective activities.",
+        "Methods: Twelve target compounds were synthesized and characterized using 1H NMR, 13C NMR, and LRMS analyses. The synthesized compounds were evaluated for MAO-A and MAO-B inhibition, while the most promising candidate was further investigated for inhibition kinetics, cholinesterase inhibitory activity, and neuroprotective effects against Aβ1-42-induced toxicity in SH-SY5Y cells. Molecular docking, molecular dynamics simulations, and in silico ADME prediction were also performed.",
+        "Results: The synthesized compounds displayed weak-to-moderate MAO-A inhibition (IC50 = 2.56 to >40 μM) and potent MAO-B inhibition (IC50 = 0.016-2.65 μM) with excellent isoform selectivity. The 7-methyl derivatives 7e and 7k emerged as the most potent MAO-B inhibitors, displaying IC50 values of 0.016 and 0.073 μM with selectivity indices of 852.50 and 547.96, respectively. Kinetic studies demonstrated that compound 7e acts as a competitive MAO-B inhibitor (KI = 0.012 μM). Furthermore, 7e exhibited potent AChE inhibition (IC50 = 0.091 μM), comparable to donepezil, together with moderate BuChE inhibition and significant neuroprotective activity against Aβ1-42-induced toxicity in SH-SY5Y cells. Molecular docking and molecular dynamics simulations supported favorable and stable binding of the active compounds within the MAO-B and AChE active sites. In addition, in silico ADME prediction suggested acceptable drug-likeness and CNS-related pharmacokinetic properties.",
+        "Conclusion: These findings identify benzofuran-isatin hybrids, particularly compound 7e, as promising multifunctional candidates for the treatment of neurodegenerative disorders. Future studies should focus on in vivo validation of compound 7e, including its pharmacokinetic behavior, brain exposure, safety, and therapeutic efficacy in relevant models of Alzheimer's and Parkinson's diseases."
+      ],
+      "journal": "Drug design, development and therapy",
+      "date": "2026",
+      "authors": [
+        "Eldehna WM",
+        "El-Damasy AK",
+        "Lim J",
+        "Elsayed ZM",
+        "Al-Warhi T",
+        "El-Hamaky AA",
+        "Abusabaa AHA",
+        "Elbadawi MM",
+        "Paik MJ",
+        "Keum G",
+        "Elnagar MR",
+        "Negmeldin AT",
+        "Kim H",
+        "Tawfik HO"
+      ],
+      "gmu_authors": [
+        "Ahmed T Negmeldin"
+      ],
+      "colleges": [
+        "College of Pharmacy",
+        "Thumbay Research Institute for Precision Medicine"
+      ],
+      "doi": "10.2147/DDDT.S641968",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080771/",
       "first_seen": "2026-11-26"
     },
     {
@@ -1612,46 +1760,6 @@
       "doi": "10.3389/fpsyg.2026.1890383",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42984639/",
       "first_seen": "2026-11-06"
-    },
-    {
-      "pmid": "42976684",
-      "title": "Significant knowledge gaps in pediatric contrast media administration: Exploratory insights from radiographers",
-      "topic": "Public health",
-      "abstract": [
-        "Purpose: This study assessed radiographers' knowledge of iodinated contrast media (ICM) use in pediatric computed tomography (CT). Pediatric patients require customized contrast administration due to distinct anatomical and physiological traits. Optimizing ICM use is key to ensuring diagnostic accuracy, patient safety, and efficient resource use.",
-        "Approach: A cross-sectional online survey using a convenience/snowball sampling approach was administered to 103 CT radiographers at international healthcare institutions. The questionnaire gathered data on demographics, education, clinical experience, ICM training, and knowledge of pediatric-specific contrast practices. Knowledge scores were divided into five performance levels. Descriptive and comparative analyses were used to identify trends and gaps.",
-        "Results: Most participants (75.7%) scored below 60%. None achieved an \"Excellent\" score, and only 1.9% scored \"Very Good\". Major gaps included weight-based dosing, injection-rate selection, extravasation response, and power-injector safety. Despite this, 93.2% felt confident modifying protocols. Knowledge scores were significantly associated with years of professional experience (p = 0.017), modification of pediatric CT contrast protocols according to patient weight (p = 0.012), and self-reported confidence in modifying contrast media delivery (p = 0.012).",
-        "Conclusion: This study identified important gaps in radiographers' knowledge of pediatric contrast media administration despite high self-reported confidence. These findings highlight the need to strengthen pediatric-specific knowledge and support safer, more consistent contrast administration practices. practices.",
-        "Plain language summary: Contrast dye is often used during CT scans in children to improve image quality, but children need doses and injection methods that are carefully adjusted for their size and needs. This study surveyed CT radiographers about their knowledge of contrast dye use in children and the practices they use in clinical care. This study found that many radiographers lacked knowledge in important safety and dosing areas, even though most felt confident about making changes to contrast protocols. This matters because better training can help improve safety and ensure children receive the right amount of contrast dye for their scans."
-      ],
-      "journal": "Journal of medical imaging and radiation sciences",
-      "date": "Nov 03, 2026",
-      "authors": [
-        "Rawashdeh M",
-        "Bouhssine Z",
-        "Muneer S",
-        "Ali RM",
-        "Kashabash D",
-        "Ali SI",
-        "Saade C",
-        "El-Sayed MZ",
-        "Ali MA"
-      ],
-      "gmu_authors": [
-        "Mohammad Rawashdeh",
-        "Zakaria Bouhssine",
-        "Sumayya Muneer",
-        "Reem Mohamed Ali",
-        "Daniah Kashabash",
-        "Shima Ibrahim Ali",
-        "Magdi A Ali"
-      ],
-      "colleges": [
-        "College of Health Sciences"
-      ],
-      "doi": "10.1016/j.jmir.2026.102612",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976684/",
-      "first_seen": "2026-11-05"
     },
     {
       "pmid": "42958285",
