@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 08:20 UTC",
+  "updated": "2026-12-25 08:38 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -482,6 +482,42 @@
       "first_seen": "2026-12-04"
     },
     {
+      "pmid": "43236765",
+      "title": "Pathological remodeling of adipose tissue in polycystic ovary syndrome (PCOS): Adipokine-Cytokine crosstalk at the interface of metabolism and reproduction",
+      "topic": "Reproductive health",
+      "abstract": [
+        "Polycystic ovary syndrome (PCOS) is a multifactorial endocrine-metabolic and reproductive disorder affecting approximately 10-13% of women globally, although prevalence varies according to the diagnostic criteria and population studied. Emerging evidence identifies adipose tissue as an important endocrine and immune mediator of PCOS pathophysiology. In women with PCOS, adipose depots undergo maladaptive remodeling characterized by adipocyte hypertrophy, extracellular matrix (ECM) fibrosis, impaired angiogenesis, and immune cell infiltration. These changes disrupt metabolic flexibility, promote chronic low-grade inflammation, and alter systemic energy regulation. A critical component of this pathology is the crosstalk between adipokines and cytokines, which serves as a mechanistic bridge between metabolic disturbances and reproductive impairment. Dysregulation of leptin, adiponectin, chemerin, visfatin, and resistin, coupled with overexpression of pro-inflammatory cytokines such as tumour necrosis factor (TNF)-α, interleukin (IL)-6, and IL-1β, perpetuates insulin resistance (IR), hyperinsulinemia, and oxidative stress (OS). These interactions directly impair ovarian folliculogenesis, granulosa-theca cell function, and hypothalamic-pituitary-gonadal (HPG) signaling, thereby contributing to anovulation, hyperandrogenism, and subfertility. This narrative review critically synthesizes histopathological, molecular, and translational evidence linking pathological adipose remodeling to PCOS. It further explores the potential of adipokines and cytokines as biomarkers and discusses emerging therapeutic strategies to restore adipose homeostasis. Understanding adipose-immune-reproductive interactions offers new opportunities for precision medicine approaches, with the potential to transform PCOS management from symptomatic control to long-term disease modification."
+      ],
+      "journal": "Biochemistry and biophysics reports",
+      "date": "Dec 2026",
+      "authors": [
+        "Dutta S",
+        "Daneshpazhouh M",
+        "Muzammil HF",
+        "Al-Nuaimy Y",
+        "Jalkhi T",
+        "Pardasani P",
+        "Shaju RE",
+        "Siby A",
+        "Kalita JC",
+        "Rosas IM",
+        "Sengupta P",
+        "Roychoudhury S"
+      ],
+      "gmu_authors": [
+        "Priya Pardasani",
+        "Richu Elsa Shaju",
+        "Alantreesa Siby",
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.bbrep.2026.102777",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236765/",
+      "first_seen": "2026-12-25"
+    },
+    {
       "pmid": "43229893",
       "title": "The Varanasi Declaration 2026: an India-specific consensus policy framework for integrated cardiovascular-kidney-metabolic care",
       "topic": "Heart and circulation",
@@ -853,6 +889,33 @@
       "first_seen": "2026-12-15"
     },
     {
+      "pmid": "43238247",
+      "title": "Recorded Death and ICU Admission Across Record-Defined Infection Categories in Hospital Encounters Involving Diabetes: A Retrospective Single-Centre Study",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Background: This study compared recorded deaths and intensive care unit (ICU) admissions across three infection categories in hospital encounter records involving diabetes. Methods: This retrospective, single-centre study compared record-defined urinary tract infection (UTI), record-defined sepsis, and no documented infection. Glycaemic measures were summarised separately where available. Modified Poisson generalised estimating equations estimated adjusted associations for recorded outcomes. Results: In the provisional 596-encounter sample, 303 had no documented infection, 209 were classified as UTI, and 84 as sepsis. Recorded death was documented in 1.0%, 10.0%, and 46.4% of encounters, respectively; recorded ICU admission in 3.0%, 16.3%, and 78.6%. Among encounters with available HbA1c, medians were 7.9%, 8.3%, and 7.8% (p = 0.206); availability differed across groups. Adjusted comparisons were imprecise for recorded death, with only three reference-group records affirmatively documenting death. Conclusions: Recorded death and ICU admission were documented more often in the record-defined UTI and sepsis groups. These comparisons do not identify causal effects or establish a relationship between glycaemic exposure and acute outcomes. The estimates remain provisional until encounter eligibility and the clustered model specification are verified."
+      ],
+      "journal": "Clinics and practice",
+      "date": "Nov 29, 2026",
+      "authors": [
+        "Akasha R",
+        "Abdalla RAH",
+        "Alzubir HAAA",
+        "Eltayeb R",
+        "Ali S",
+        "Alouffi S"
+      ],
+      "gmu_authors": [
+        "Sara Ali"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3390/clinpract16120225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238247/",
+      "first_seen": "2026-12-25"
+    },
+    {
       "pmid": "43178942",
       "title": "16S rRNA gene amplicon sequencing: reference materials, quality control, and harmonization in microbiome research",
       "topic": "Public health",
@@ -879,30 +942,30 @@
       "first_seen": "2026-12-13"
     },
     {
-      "pmid": "43173581",
-      "title": "A Comparative Study of Outcomes of Over-the-Counter Medication Use Among Patients with Cardiovascular Disease and Other Chronic Disorders",
-      "topic": "Heart and circulation",
+      "pmid": "43238833",
+      "title": "Personalizing Medication Adherence Care in Older Adults with Multimorbidity and Polypharmacy: A Structured Narrative Review",
+      "topic": "Pharmacy and drug research",
       "abstract": [
-        "Background: Over-the-counter (OTC) medications and herbal products are widely used for the self-management of acute symptoms and chronic diseases. Although these products are generally perceived as safe and accessible, concerns remain regarding adverse events (AEs), healthcare costs, and potential drug interactions, particularly among individuals with cardiovascular disease (CVD). Comparative evidence evaluating OTC use between patients with CVD and those with other chronic conditions remains limited. Aim: The aim was to compare patterns of OTC and herbal medication use, adherence to the instructions, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction among patients with CVD and with other chronic conditions in the United Arab Emirates (UAE). Methods: A comparative cross-sectional study was conducted among adults residing in the UAE. Participants were categorized into CVD and other chronic disease groups based on self-reported diagnoses. Data were collected using a structured questionnaire assessing sociodemographic characteristics, OTC and herbal product use, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction. Chi-square and Fisher's exact tests were used for categorical comparisons, with p < 0.05 considered statistically significant. Results: Among the 206 participants included, 122 had CVD, and 84 had other chronic conditions. Participants with CVD reported greater occasional use of phytopharmaceuticals and aphrodisiac formulations (91%, 31.97%). Higher adherence to OTC instructions (76.23%), more AEs (28.7%), and greater OTC-related expenditure (31.1%) were also observed in the CVD group. Perceived effectiveness was high in both groups. Conclusions: OTC medication and herbal product use is common among individuals with chronic diseases in the UAE. Compared with participants with other chronic conditions, those with CVD reported higher adherence to instructions, more frequent AEs, and greater OTC-related monthly expenditure. These findings highlight the importance of appropriate patient education and medication safety practices regarding OTC medications and herbal products among individuals with chronic diseases."
+        "Older adults living with multimorbidity and polypharmacy often face medication regimens that exceed their cognitive, functional, social, or financial capacity. Medication adherence must therefore be considered alongside the appropriateness of prescribing and the patient's treatment priorities. This structured narrative review integrates evidence on adherence determinants, measurement, interventions, and patient-important outcomes in older adults with complex chronic conditions. Pharmacist-led care, regimen simplification, behavioral support, and selected digital or caregiver-assisted strategies may improve some adherence or medication-management measures, but benefits for hospitalization, functional outcomes, quality of life, and mortality are less consistent. The contribution to personalized medicine is a proposed, patient-specific decision sequence: assess whether each medicine remains indicated and compatible with agreed goals; identify treatment burden, patient capacity, preferences, and modifiable barriers; select feasible, barrier-matched support; and evaluate adherence separately from safety and clinical or patient-centered outcomes. Appropriate, mutually agreed deprescribing is distinguished from non-adherence to an indicated regimen. This framework connects clinical and social evidence to support individualized medication decisions, but it is an interpretive synthesis, not a validated decision algorithm."
       ],
-      "journal": "Healthcare (Basel, Switzerland)",
+      "journal": "Journal of personalized medicine",
       "date": "Nov 24, 2026",
       "authors": [
-        "Alzuabi HF",
-        "Menon VB",
-        "Lucca JM"
+        "Ishaq Alshizawi A",
+        "Ille T",
+        "Sreedharan J"
       ],
       "gmu_authors": [
-        "Hadel Fuad Alzuabi",
-        "Vineetha Bharathan Menon",
-        "Jisha Myalil Lucca"
+        "Amir Ishaq Alshizawi",
+        "Tatjana Ille",
+        "Jayadevan Sreedharan"
       ],
       "colleges": [
-        "College of Pharmacy"
+        "College of Medicine"
       ],
-      "doi": "10.3390/healthcare14234048",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173581/",
-      "first_seen": "2026-12-12"
+      "doi": "10.3390/jpm16120590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238833/",
+      "first_seen": "2026-12-25"
     },
     {
       "pmid": "43175994",
@@ -932,6 +995,32 @@
       ],
       "doi": "10.3390/ijms272310554",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175994/",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "pmid": "43173581",
+      "title": "A Comparative Study of Outcomes of Over-the-Counter Medication Use Among Patients with Cardiovascular Disease and Other Chronic Disorders",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Background: Over-the-counter (OTC) medications and herbal products are widely used for the self-management of acute symptoms and chronic diseases. Although these products are generally perceived as safe and accessible, concerns remain regarding adverse events (AEs), healthcare costs, and potential drug interactions, particularly among individuals with cardiovascular disease (CVD). Comparative evidence evaluating OTC use between patients with CVD and those with other chronic conditions remains limited. Aim: The aim was to compare patterns of OTC and herbal medication use, adherence to the instructions, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction among patients with CVD and with other chronic conditions in the United Arab Emirates (UAE). Methods: A comparative cross-sectional study was conducted among adults residing in the UAE. Participants were categorized into CVD and other chronic disease groups based on self-reported diagnoses. Data were collected using a structured questionnaire assessing sociodemographic characteristics, OTC and herbal product use, perceived effectiveness, AEs, OTC-related monthly expenditure, and satisfaction. Chi-square and Fisher's exact tests were used for categorical comparisons, with p < 0.05 considered statistically significant. Results: Among the 206 participants included, 122 had CVD, and 84 had other chronic conditions. Participants with CVD reported greater occasional use of phytopharmaceuticals and aphrodisiac formulations (91%, 31.97%). Higher adherence to OTC instructions (76.23%), more AEs (28.7%), and greater OTC-related expenditure (31.1%) were also observed in the CVD group. Perceived effectiveness was high in both groups. Conclusions: OTC medication and herbal product use is common among individuals with chronic diseases in the UAE. Compared with participants with other chronic conditions, those with CVD reported higher adherence to instructions, more frequent AEs, and greater OTC-related monthly expenditure. These findings highlight the importance of appropriate patient education and medication safety practices regarding OTC medications and herbal products among individuals with chronic diseases."
+      ],
+      "journal": "Healthcare (Basel, Switzerland)",
+      "date": "Nov 24, 2026",
+      "authors": [
+        "Alzuabi HF",
+        "Menon VB",
+        "Lucca JM"
+      ],
+      "gmu_authors": [
+        "Hadel Fuad Alzuabi",
+        "Vineetha Bharathan Menon",
+        "Jisha Myalil Lucca"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.3390/healthcare14234048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173581/",
       "first_seen": "2026-12-12"
     },
     {
