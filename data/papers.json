@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 08:12 UTC",
+  "updated": "2026-12-29 09:08 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -291,6 +291,81 @@
       "doi": "10.2147/IJWH.S626563",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214365/",
       "first_seen": "2026-12-20"
+    },
+    {
+      "pmid": "43247511",
+      "title": "Interorgan crosstalk in cardiovascular-kidney-metabolic syndrome: a critical narrative review of shared mechanistic hubs and a testable coordination-failure framework",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Cardiovascular-kidney-metabolic (CKM) syndrome groups heart, kidney and metabolic disease into one staged disorder, but staging says little about which mechanism drives disease in a given patient. This narrative review appraises the evidence that five shared hubs (neurohormonal activation, metabolic inflammation, fibrosis, insulin resistance with disordered energetics, and endothelial-vascular dysfunction) carry injury between organs, and that dysfunctional adipose tissue is a major upstream source of that injury. For each hub and for the soluble, vesicular, metabolic and cellular carriers of crosstalk, we separate findings from human genetics, cohorts and trials from findings that rest on animal or in vitro work, and we state the main confounders. We then propose, as a hypothesis rather than a validated model, that CKM can be read as a failure of interorgan coordination with two components: weakening of protective counter-regulatory axes (natriuretic peptides, adiponectin, klotho, fasting-state signaling) relative to injurious ones, and desynchronization across four measurable layers: time (circadian control), space (depot and niche), signals (interorgan messengers) and memory (durable epigenetic and stress programing). These layers are proposed to converge on a limited set of cell states (adaptive, inflammatory, fibrotic, senescent or failing), with reversibility greatest early. We compare this reading with cardiorenal syndrome, chronic cardiovascular-kidney disorder, the cardio-renal-metabolic model and CKM staging; summarize outcome-trial evidence for interrupting individual hubs; distinguish established, investigational and conceptual therapies; and list for each principal claim the study that would confirm or refute it. Particular attention is given to the lean South and Southeast Asian phenotype and to the minimum features a CKM-relevant model system should have. The framework's value will depend on whether layer-level measurements add prognostic or treatment-selection information beyond CKM stage; we specify how this can be tested."
+      ],
+      "journal": "Frontiers in physiology",
+      "date": "2026",
+      "authors": [
+        "Mishra A",
+        "Mishra V",
+        "Mishra P"
+      ],
+      "gmu_authors": [
+        "Vinaytosh Mishra"
+      ],
+      "colleges": [
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.3389/fphys.2026.1954007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247511/",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "pmid": "43245712",
+      "title": "Advanced sperm selection techniques and DNA integrity: are we truly selecting the 'best' sperm?",
+      "topic": "Reproductive health",
+      "abstract": [
+        "Conventional sperm selection techniques often include density gradient centrifugation and swim-up methods. Advanced approaches such as magnetic-activated cell sorting (MACS), physiological intracytoplasmic sperm injection (PICSI), intracytoplasmic morphologically selected sperm injection (IMSI), microfluidic sorting, and zeta potential-based sperm selection are promoted as solutions to address sperm DNA fragmentation (SDF) and to improve assisted reproductive technology (ART) outcomes. Although these approaches are intended to enrich \"best\" sperm populations for characteristics associated with higher fertilizing potential, whether they consistently select spermatozoa with superior genomic integrity and developmental competence remains contentious. This review examines the biological rationale, empirical evidence, and clinical relevance of advanced sperm selection methods in reducing SDF and improving ART outcomes. While MACS and microfluidic platforms show plausible mechanistic links to apoptosis avoidance and reduced oxidative stress (OS), evidence for consistent, clinically meaningful reductions in SDF remains heterogeneous. PICSI and zeta potential-based selection rely on membrane maturity and surface charge as indirect surrogates of DNA integrity, yet their correlations with chromatin quality and embryo competence are modest and population-dependent. IMSI, despite enhanced morphological scrutiny, lacks robust evidence that nuclear vacuoles reliably reflect underlying DNA damage. Across techniques, randomized controlled trials (RCTs) and meta-analyses reveal limited or inconsistent improvements in fertilization, implantation, and live birth rates, particularly when stratified by female factors, baseline SDF levels, and ART indication. Many studies also suffer from small sample sizes, methodological heterogeneity, and the use of surrogate endpoints. Current evidence suggests that these techniques offer incremental, context-specific benefits rather than universal solutions. While biologically appealing, their routine use is not uniformly supported by high-quality clinical data, underscoring the need to distinguish mechanistic plausibility from commercial enthusiasm. A precision andrology framework integrating validated SDF testing, patient stratification, and outcome-driven trials is essential before redefining these techniques as true selectors of the 'best' sperm."
+      ],
+      "journal": "Frontiers in urology",
+      "date": "2026",
+      "authors": [
+        "Roychoudhury S",
+        "Das T",
+        "Chowdhury U",
+        "Misra K",
+        "Valdez Morales FJ",
+        "Dutta S",
+        "Sengupta P",
+        "Maldonado Rosas I"
+      ],
+      "gmu_authors": [
+        "Pallav Sengupta"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3389/fruro.2026.1928464",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245712/",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "pmid": "43245458",
+      "title": "Bridging the stakeholder gap between enthusiasm and practice in pharmacogenomics: evidence on perceptions, economics and strategies to accelerate clinical adoption",
+      "topic": "Pharmacy and drug research",
+      "abstract": [
+        "Pharmacogenomics, the use of inherited genetic variation to guide drug selection and dosing, has shown clinical benefit for a limited set of gene-drug pairs: pre-emptive panel genotyping reduced the odds of clinically relevant adverse drug reactions in a large European implementation trial, although the genotype-specific effect is debated and, for most drugs, genotype has little bearing on prescribing. Yet routine pharmacogenomic testing remains uncommon in most health systems. This review argues that, where evidence of clinical value is strong, uptake depends on the alignment of the stakeholders whose decisions determine whether a test is ordered, interpreted, paid for and acted upon, and it explores the gap between their favorable attitudes and their capability to act on results (the attitude-capability gap). Drawing on 68 publications, mostly from 2020 onward, it examines who these stakeholders are and what each controls; what physicians, clinical pharmacologists, pharmacists, nurses, genetic professionals, patients and students know and believe; whether testing offers value for money; how clinical use can be kept in step with evidence; how stakeholder roles differ across health systems, with attention to the Middle East and other under-represented regions; and which educational and communication strategies improve uptake. Across settings, stakeholders report favorable attitudes but limited knowledge and confidence, and they name the same barriers: cost and uncertain reimbursement, weak informatics support, unclear responsibility for acting on results and doubts about clinical utility beyond well-established gene-drug pairs. Most economic evaluations (150 of 211 in a recent umbrella review) find testing cost-effective or cost-saving, but many modelled single gene-drug pairs rather than multigene panels; results depend on test cost, allele frequency and reuse of results, and evidence from low- and middle-income countries is sparse. The review proposes a stakeholder-centered implementation framework that assigns each barrier to the stakeholder best placed to remove it, and prioritizes five actions: actionable results in electronic records, pharmacist-led and interprofessional care, role-specific education from undergraduate level, population-specific clinical and economic evidence, and transparent public communication. For gene-drug pairs with established clinical value, coordinated action across stakeholders, rather than enthusiasm within one group, will bring pharmacogenomics into everyday prescribing."
+      ],
+      "journal": "Frontiers in medicine",
+      "date": "2026",
+      "authors": [
+        "Shaheer A"
+      ],
+      "gmu_authors": [
+        "Abid Shaheer"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3389/fmed.2026.2032360",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245458/",
+      "first_seen": "2026-12-29"
     },
     {
       "pmid": "43143179",
@@ -890,6 +965,59 @@
       "first_seen": "2026-12-18"
     },
     {
+      "pmid": "43238833",
+      "title": "Personalizing Medication Adherence Care in Older Adults with Multimorbidity and Polypharmacy: A Structured Narrative Review",
+      "topic": "Pharmacy and drug research",
+      "abstract": [
+        "Older adults living with multimorbidity and polypharmacy often face medication regimens that exceed their cognitive, functional, social, or financial capacity. Medication adherence must therefore be considered alongside the appropriateness of prescribing and the patient's treatment priorities. This structured narrative review integrates evidence on adherence determinants, measurement, interventions, and patient-important outcomes in older adults with complex chronic conditions. Pharmacist-led care, regimen simplification, behavioral support, and selected digital or caregiver-assisted strategies may improve some adherence or medication-management measures, but benefits for hospitalization, functional outcomes, quality of life, and mortality are less consistent. The contribution to personalized medicine is a proposed, patient-specific decision sequence: assess whether each medicine remains indicated and compatible with agreed goals; identify treatment burden, patient capacity, preferences, and modifiable barriers; select feasible, barrier-matched support; and evaluate adherence separately from safety and clinical or patient-centered outcomes. Appropriate, mutually agreed deprescribing is distinguished from non-adherence to an indicated regimen. This framework connects clinical and social evidence to support individualized medication decisions, but it is an interpretive synthesis, not a validated decision algorithm."
+      ],
+      "journal": "Journal of personalized medicine",
+      "date": "Nov 24, 2026",
+      "authors": [
+        "Ishaq Alshizawi A",
+        "Ille T",
+        "Sreedharan J"
+      ],
+      "gmu_authors": [
+        "Amir Ishaq Alshizawi",
+        "Tatjana Ille",
+        "Jayadevan Sreedharan"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3390/jpm16120590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238833/",
+      "first_seen": "2026-12-25"
+    },
+    {
+      "pmid": "43238247",
+      "title": "Recorded Death and ICU Admission Across Record-Defined Infection Categories in Hospital Encounters Involving Diabetes: A Retrospective Single-Centre Study",
+      "topic": "Infectious disease",
+      "abstract": [
+        "Background: This study compared recorded deaths and intensive care unit (ICU) admissions across three infection categories in hospital encounter records involving diabetes. Methods: This retrospective, single-centre study compared record-defined urinary tract infection (UTI), record-defined sepsis, and no documented infection. Glycaemic measures were summarised separately where available. Modified Poisson generalised estimating equations estimated adjusted associations for recorded outcomes. Results: In the provisional 596-encounter sample, 303 had no documented infection, 209 were classified as UTI, and 84 as sepsis. Recorded death was documented in 1.0%, 10.0%, and 46.4% of encounters, respectively; recorded ICU admission in 3.0%, 16.3%, and 78.6%. Among encounters with available HbA1c, medians were 7.9%, 8.3%, and 7.8% (p = 0.206); availability differed across groups. Adjusted comparisons were imprecise for recorded death, with only three reference-group records affirmatively documenting death. Conclusions: Recorded death and ICU admission were documented more often in the record-defined UTI and sepsis groups. These comparisons do not identify causal effects or establish a relationship between glycaemic exposure and acute outcomes. The estimates remain provisional until encounter eligibility and the clustered model specification are verified."
+      ],
+      "journal": "Clinics and practice",
+      "date": "Nov 29, 2026",
+      "authors": [
+        "Akasha R",
+        "Abdalla RAH",
+        "Alzubir HAAA",
+        "Eltayeb R",
+        "Ali S",
+        "Alouffi S"
+      ],
+      "gmu_authors": [
+        "Sara Ali"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.3390/clinpract16120225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238247/",
+      "first_seen": "2026-12-25"
+    },
+    {
       "pmid": "43189533",
       "title": "Advancing age and dyslipidemia are independently associated with hypogonadism in infertile men: evidence from a cross-sectional study of lipoprotein phenotypes and serum testosterone levels",
       "topic": "Diabetes and metabolism",
@@ -923,33 +1051,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "pmid": "43238247",
-      "title": "Recorded Death and ICU Admission Across Record-Defined Infection Categories in Hospital Encounters Involving Diabetes: A Retrospective Single-Centre Study",
-      "topic": "Infectious disease",
-      "abstract": [
-        "Background: This study compared recorded deaths and intensive care unit (ICU) admissions across three infection categories in hospital encounter records involving diabetes. Methods: This retrospective, single-centre study compared record-defined urinary tract infection (UTI), record-defined sepsis, and no documented infection. Glycaemic measures were summarised separately where available. Modified Poisson generalised estimating equations estimated adjusted associations for recorded outcomes. Results: In the provisional 596-encounter sample, 303 had no documented infection, 209 were classified as UTI, and 84 as sepsis. Recorded death was documented in 1.0%, 10.0%, and 46.4% of encounters, respectively; recorded ICU admission in 3.0%, 16.3%, and 78.6%. Among encounters with available HbA1c, medians were 7.9%, 8.3%, and 7.8% (p = 0.206); availability differed across groups. Adjusted comparisons were imprecise for recorded death, with only three reference-group records affirmatively documenting death. Conclusions: Recorded death and ICU admission were documented more often in the record-defined UTI and sepsis groups. These comparisons do not identify causal effects or establish a relationship between glycaemic exposure and acute outcomes. The estimates remain provisional until encounter eligibility and the clustered model specification are verified."
-      ],
-      "journal": "Clinics and practice",
-      "date": "Nov 29, 2026",
-      "authors": [
-        "Akasha R",
-        "Abdalla RAH",
-        "Alzubir HAAA",
-        "Eltayeb R",
-        "Ali S",
-        "Alouffi S"
-      ],
-      "gmu_authors": [
-        "Sara Ali"
-      ],
-      "colleges": [
-        "College of Health Sciences"
-      ],
-      "doi": "10.3390/clinpract16120225",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238247/",
-      "first_seen": "2026-12-25"
-    },
-    {
       "pmid": "43178942",
       "title": "16S rRNA gene amplicon sequencing: reference materials, quality control, and harmonization in microbiome research",
       "topic": "Public health",
@@ -974,32 +1075,6 @@
       "doi": "10.3389/frmbi.2026.2022224",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178942/",
       "first_seen": "2026-12-13"
-    },
-    {
-      "pmid": "43238833",
-      "title": "Personalizing Medication Adherence Care in Older Adults with Multimorbidity and Polypharmacy: A Structured Narrative Review",
-      "topic": "Pharmacy and drug research",
-      "abstract": [
-        "Older adults living with multimorbidity and polypharmacy often face medication regimens that exceed their cognitive, functional, social, or financial capacity. Medication adherence must therefore be considered alongside the appropriateness of prescribing and the patient's treatment priorities. This structured narrative review integrates evidence on adherence determinants, measurement, interventions, and patient-important outcomes in older adults with complex chronic conditions. Pharmacist-led care, regimen simplification, behavioral support, and selected digital or caregiver-assisted strategies may improve some adherence or medication-management measures, but benefits for hospitalization, functional outcomes, quality of life, and mortality are less consistent. The contribution to personalized medicine is a proposed, patient-specific decision sequence: assess whether each medicine remains indicated and compatible with agreed goals; identify treatment burden, patient capacity, preferences, and modifiable barriers; select feasible, barrier-matched support; and evaluate adherence separately from safety and clinical or patient-centered outcomes. Appropriate, mutually agreed deprescribing is distinguished from non-adherence to an indicated regimen. This framework connects clinical and social evidence to support individualized medication decisions, but it is an interpretive synthesis, not a validated decision algorithm."
-      ],
-      "journal": "Journal of personalized medicine",
-      "date": "Nov 24, 2026",
-      "authors": [
-        "Ishaq Alshizawi A",
-        "Ille T",
-        "Sreedharan J"
-      ],
-      "gmu_authors": [
-        "Amir Ishaq Alshizawi",
-        "Tatjana Ille",
-        "Jayadevan Sreedharan"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.3390/jpm16120590",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238833/",
-      "first_seen": "2026-12-25"
     },
     {
       "pmid": "43175994",
