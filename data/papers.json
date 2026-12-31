@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 09:00 UTC",
+  "updated": "2026-12-31 08:58 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -204,6 +204,67 @@
       "first_seen": "2026-10-12"
     },
     {
+      "pmid": "43257890",
+      "title": "Development and psychometric validation of a new knowledge attitude practice (KAP) questionnaire on materiovigilance (Nu-KAP-MvPI) among healthcare professionals",
+      "topic": "Public health",
+      "abstract": [
+        "Background: Materiovigilance is an important component of patient safety, focusing on the identification, reporting, and prevention of adverse events associated with medical devices. However, there is limited availability of psychometrically validated instruments to assess healthcare professionals' knowledge, attitudes, and practices (KAP) regarding materiovigilance.",
+        "Objective: To develop and psychometrically validate a new KAP questionnaire on materiovigilance (Nu-KAP-MvPI) for healthcare professionals.",
+        "Methods: A methodological study was conducted to develop and psychometrically validate a 16-item KAP questionnaire. Content validity was assessed by seven experts using the Item-level Content Validity Index (I-CVI), Scale-level Content Validity Index (S-CVI), and modified kappa statistics. Internal consistency was evaluated using Cronbach's alpha and McDonald's omega. Construct validity was established through a cross-validation design: exploratory factor analysis (EFA) in a development sample (n = 200) and confirmatory factor analysis (CFA) in an independent validation sample (n = 220). All items were treated as ordered-categorical, and the CFA was estimated using the weighted least squares mean- and variance-adjusted (WLSMV) estimator. Convergent validity (average variance extracted, AVE) and discriminant validity (Fornell-Larcker criterion) were also examined. Analyses were performed using IBM SPSS Statistics v30.0 (IBM Corp., NY, USA) and R v4.4.1.",
+        "Results: The final 16-item questionnaire (Knowledge = 5, Attitude = 5, Practice = 6) showed excellent content validity (I-CVI 0.86-1.00; S-CVI/Ave 0.97; S-CVI/UA 0.81; modified κ 0.85-1.00) EFA showed a clear three-factor solution explaining 54.79% of the variance (KMO = 0.751; Bartlett's χ2 = 1183.715, df = 120, p < 0.001). CFA showed acceptable fit (χ2/df = 1.61; CFI = 0.960; TLI = 0.952; RMSEA = 0.053, 90% CI 0.037-0.067), although the SRMR (0.122) exceeded 0.08. Standardized loadings ranged 0.66-0.95, McDonald's ω 0.881-0.918, and AVE > 0.50 across domains; discriminant validity was supported.",
+        "Conclusions: The Nu-KAP-MvPI is a psychometrically robust, cross-validated instrument suitable for surveillance, educational evaluation, and research on materiovigilance among healthcare professionals."
+      ],
+      "journal": "PloS one",
+      "date": "2026",
+      "authors": [
+        "Bhosale A",
+        "Krishna Y",
+        "Karattuthodi MS",
+        "Gangachannaiah S",
+        "Thunga G",
+        "Kalaiselvan V",
+        "Murti K",
+        "Radhakrishnan R"
+      ],
+      "gmu_authors": [
+        "Mohammed Salim Karattuthodi"
+      ],
+      "colleges": [
+        "College of Pharmacy"
+      ],
+      "doi": "10.1371/journal.pone.0364890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257890/",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "pmid": "43255504",
+      "title": "Ethnicity reporting and representation in UK upper-limb rehabilitation randomised controlled trials: A rapid review",
+      "topic": "Other research",
+      "abstract": [
+        "Introduction: This rapid review synthesised how ethnicity was reported and represented in randomised controlled trials (RCTs) of upper-limb musculoskeletal rehabilitation conducted in the United Kingdom (UK).",
+        "Methods: Four databases were searched. UK-based RCTs published between 1 January 2015 and 10 September 2026 were included. Eligible trials enrolled adults with shoulder, elbow, wrist or hand musculoskeletal conditions and evaluated a rehabilitation intervention. Trial characteristics, ethnicity and additionally selected equity-relevant characteristics informed by the PROGRESS-Plus framework were extracted from the included studies. Methodological quality was assessed using the PEDro scale (0 to 10). Findings were narratively summarised.",
+        "Results: Twenty-three RCTs involving 5,035 randomised participants were included. Included trials evaluated rehabilitation interventions for shoulder (n = 10), elbow/distal-arm (n = 5), wrist (n = 3) and hand conditions (n = 5). PEDro scores ranged from 4 to 9 with a median score of 7. Ethnicity of participants was reported in six trials (26%). Some trials used detailed categories and others used either broad categories or reported only the White participants. Participants in the trials that reported ethnicity were predominantly White. Age and binary sex were reported in all 23 trials. Employment status and living arrangements were reported in 12 and 3 trials, respectively. Eleven trials included English-language requirements or excluded participants on the basis of language. No trials reported digital literacy.",
+        "Discussion: Future UK upper-limb musculoskeletal rehabilitation trials should consider better reporting of ethnicity, PROGRESS-Plus characteristics, and language accessibility to support inclusive participation and representation of ethnic minority communities."
+      ],
+      "journal": "Hand therapy",
+      "date": "Dec 28, 2026",
+      "authors": [
+        "Swarnalatha C",
+        "Steiner K",
+        "S G",
+        "Arulsingh D R W"
+      ],
+      "gmu_authors": [
+        "Watson Arulsingh D R"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1177/17589983261519727",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255504/",
+      "first_seen": "2026-12-31"
+    },
+    {
       "pmid": "41345026",
       "title": "Pain medications in older adults with activity-limiting pain: prevalence and correlates - Indian national survey",
       "topic": "Brain and nervous system",
@@ -236,6 +297,43 @@
       "doi": "10.1136/spcare-2025-005816",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41345026/",
       "first_seen": "2026-12-26"
+    },
+    {
+      "pmid": "43257364",
+      "title": "Chitosan-Dextran Sulfate Nanoparticles, a Multifunctional Bioactive Platform: Effects on MCF-7 Cells and Chlamydia trachomatis Infection in HeLa Cells",
+      "topic": "Infectious disease",
+      "abstract": [
+        "This study aimed to synthesize and evaluate the biological effects of chitosan-dextran sulfate nanoparticles (CDS-NPs) on MCF-7 breast cancer cells and HeLa cells infected with Chlamydia trachomatis (Ct) L2-GFP . CDS-NPs were prepared by ionic gelation and characterized by DLS and SEM. MCF-7 metabolic activity, scratch closure, and apoptosis-related gene expression were assessed using MTT, scratch, and qRT-PCR assays. Ct-L2-GFP-infected HeLa cells received CDS-NPs at 24, 48, or 72 h post-infection and were examined by fluorescence microscopy. The CDS-NPs had a Z-average hydrodynamic diameter of 127.6 nm and a polydispersity index (PDI) of 0.355, showed agglomeration in SEM and decreased scratch closure and metabolic activity in MCF-7. The IC&#8325;&#8320; values of CDS-NPs were 84.93 and 40.29 &#181;g/mL at 24 and 48 hours, respectively. qRT-PCR showed BCL2 and BAX mRNA expression was approximately unchanged relative to untreated controls, whereas TP53 expression was reduced to approximately 0.33-fold. Inferential statistical testing was not performed. No clear qualitative reduction in GFP-associated fluorescence or inclusion development was observed following CDS-NP treatment initiated at 24, 48, or 72 h post-infection. The findings differed between the two experimental models, which were assessed using distinct endpoints, necessitating additional controlled investigations to validate their reported cancer selectivity, mechanisms of cell death, and anti-chlamydial activity."
+      ],
+      "journal": "Journal of visualized experiments : JoVE",
+      "date": "Dec 22, 2026",
+      "authors": [
+        "Moshi JM",
+        "Moni SS",
+        "Hawsawi YM",
+        "Alotaibi S",
+        "Wesel NV",
+        "Ślęczkowska M",
+        "Wieringa P",
+        "Salawi A",
+        "Madkhali F",
+        "Heanbass SN",
+        "Baity A",
+        "Salhabi YA",
+        "Alaajam F",
+        "Abdelwahab SI",
+        "Farasani A",
+        "Al-Shamsi HO"
+      ],
+      "gmu_authors": [
+        "Humaid O Al-Shamsi"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.3791/75208",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257364/",
+      "first_seen": "2026-12-31"
     },
     {
       "pmid": "43223617",
@@ -591,6 +689,38 @@
       "first_seen": "2026-12-04"
     },
     {
+      "pmid": "43254897",
+      "title": "Pan-Cancer Analysis of the DIRAS Gene Family Reveals Variable Prognostic Potential, Epigenetic Regulation, and Immune Landscape Associations",
+      "topic": "Cancer research",
+      "abstract": [
+        "Background: The DIRAS gene family (DIRAS1, DIRAS2, and DIRAS3) has tumour-suppressive functions, yet its comprehensive role across cancer types remains poorly characterized. This study systematically evaluated the expression, epigenetic regulation, prognostic significance, and immune associations of DIRAS genes through pan-cancer analysis.",
+        "Methods: We analyzed DIRAS gene expression, promoter methylation, clinical parameters, mutations, copy number variations, immune infiltration, and survival using TCGA data via UALCAN (v2.0), GEPIA2, TIMER2.0, cBioPortal (v6.0), and Kaplan-Meier Plotter platforms. Nine cancer types with consistent differential expression across at least two platforms were examined: BRCA, CHOL, COAD, GBM, KIRC, KIRP, LUSC, READ, and THCA. Independent validation used the GSE55715 dataset.",
+        "Results: DIRAS genes showed cancer-specific expression: DIRAS1 was downregulated in KIRC (p = 2.45 × 10⁻³⁵), COAD (p = 9.2 × 10⁻²²), and READ (p = 2.29 × 10⁻⁶), but upregulated in BRCA (p = 0.0027) and CHOL (p = 1.09 × 10⁻⁶). Promoter hypermethylation correlated with downregulation (Student's t-test, p < 0.01). High DIRAS2 expression in KIRC predicted better overall survival (HR = 0.50, 95% CI: 0.37-0.69, p < 0.00001), as did high DIRAS3 expression in BRCA (HR = 0.59, 95% CI: 0.43-0.82, p = 0.0012). Strong immune correlations were observed, for example, DIRAS1 with CD4+ T cells in COAD (r = 0.499, p < 0.001) and dendritic cells in THCA (r = 0.431, p < 0.001). Genomic alterations were rare (<2%), suggesting epigenetic predominance.",
+        "Conclusion: This is the first pan-cancer analysis to cover the DIRAS gene family, revealing context-dependent tumour-suppressive and oncogenic roles with significant prognostic value. DIRAS2 in KIRC and DIRAS3 in BRCA are promising biomarkers. Strong immune associations suggest roles for DIRAS genes in microenvironment remodeling, warranting further investigation of these genes as therapeutic targets."
+      ],
+      "journal": "Asian Pacific journal of cancer prevention : APJCP",
+      "date": "Dec 01, 2026",
+      "authors": [
+        "Alyoubi W",
+        "Yasin FMO",
+        "Mohammed Ali S",
+        "Mohamed H",
+        "Alfaki M",
+        "Alamri R",
+        "Ismail M"
+      ],
+      "gmu_authors": [
+        "Sara Mohammed Ali",
+        "Marwan Ismail"
+      ],
+      "colleges": [
+        "College of Health Sciences"
+      ],
+      "doi": "10.31557/APJCP.2026.27.12.4459",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254897/",
+      "first_seen": "2026-12-31"
+    },
+    {
       "pmid": "43236765",
       "title": "Pathological remodeling of adipose tissue in polycystic ovary syndrome (PCOS): Adipokine-Cytokine crosstalk at the interface of metabolism and reproduction",
       "topic": "Reproductive health",
@@ -848,121 +978,6 @@
       "doi": "10.1016/j.diabres.2026.113641",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42994758/",
       "first_seen": "2026-11-08"
-    },
-    {
-      "pmid": "42921916",
-      "title": "Targeting the gut-brain axis with Bifidobacterium breve in neurodegeneration: A comprehensive narrative review of current evidence in Alzheimer's disease and cognitive aging",
-      "topic": "Brain and nervous system",
-      "abstract": [
-        "Alzheimer's disease (AD) is a multifactorial neurodegenerative disorder arising from the interplay of amyloid, tau, neuroimmune, oxidative stress, metabolic, vascular, and synaptic processes, ultimately resulting in neurodegeneration across multiple brain regions and progressive memory and cognitive impairment. Gut dysfunction may contribute to the initiation and progression of AD-related processes through the gut-brain axis, whereby alterations in the gut microbiota can influence brain function through chemical, neuronal, immune, and metabolic pathways. Growing interest in the microbiota-gut-brain axis has consequently prompted investigation of strain-specific probiotics as potential adjunctive approaches to restoring gut microbial homeostasis. This comprehensive narrative review critically integrates preclinical and human evidence on Bifidobacterium breve in AD-related pathology and age-associated cognitive impairment. Targeted searches of PubMed/MEDLINE, Scopus, Web of Science, and Google Scholar were conducted through April 2026 and supplemented by reference-list searching. The evidence base comprised 13 preclinical publications and five human publications representing four independent clinical cohorts. Preclinical studies, predominantly conducted in rodent models, reported strain-dependent effects on cognition, amyloid- and tau-related measures, synaptic proteins, neuroinflammation, oxidative stress, microbial composition, and metabolite profiles. Human evidence was limited to B. breve MCC1274 (A1) and primarily involved Japanese adults with memory complaints or suspected mild cognitive impairment. Overall, current evidence supports a mechanistic rationale for the potential role of B. breve as a gut-brain modulator; however, the heterogeneity of preclinical findings and the small, geographically concentrated clinical evidence base highlight the need for further well-designed studies to more clearly define clinical efficacy and long-term safety."
-      ],
-      "journal": "Journal of Alzheimer's disease : JAD",
-      "date": "Dec 2026",
-      "authors": [
-        "Hamzeh O",
-        "Halaji M",
-        "Rostami A",
-        "Md Ashraf G"
-      ],
-      "gmu_authors": [
-        "Ghulam Md Ashraf"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1177/13872877261496277",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42921916/",
-      "first_seen": "2026-10-26"
-    },
-    {
-      "pmid": "42910382",
-      "title": "Styloidogenic Jugular Venous Compression Syndrome: A Rare Vascular Variant of Eagle Syndrome",
-      "topic": "Heart and circulation",
-      "abstract": [
-        "Background and importance: Styloidogenic jugular venous compression syndrome, a recently recognized vascular variant of Eagle syndrome, a rare condition caused by the elongation of the styloid process or calcification of the stylohyoid ligament, occurs when the internal jugular vein is compressed between the styloid process and C1 transverse process, leading to a spectrum of neurovascular and cervicofacial symptoms.",
-        "Clinical presentation: A 46-year-old male pilot presented with right-sided pulsatile tinnitus, vertigo, and episodic near-syncope that progressively worsened over 4 years despite multiple interventions. Computed tomography and MRI revealed an elongated right styloid process (approximately 35 mm) compressing the internal jugular vein against the C1 transverse process. The patient underwent a right-sided styloidectomy with partial resection of the C1 transverse process by a transcervical approach. The facial and spinal accessory nerves were preserved, and postoperative recovery was uneventful. By postoperative day 2, the patient reported near-complete resolution of tinnitus and pain, with sustained improvement at 1-month follow-up.",
-        "Conclusion: Styloidogenic jugular venous compression syndrome should be considered for patients with pulsatile tinnitus or symptoms of impaired cerebral venous outflow. Computed tomography venography is considered the diagnostic gold standard. Surgical decompression through styloidectomy with C1 resection can provide effective and durable symptom relief. Early diagnosis and surgical management can result in excellent outcomes."
-      ],
-      "journal": "Neurosurgery practice",
-      "date": "Dec 2026",
-      "authors": [
-        "Darbar A",
-        "Rajaram K",
-        "Kapsas G",
-        "Musthafa HA",
-        "Abdellatif NS",
-        "Kamath MG",
-        "Jossie SC"
-      ],
-      "gmu_authors": [
-        "Hisham Abubacker Musthafa",
-        "Nouran Sherif Abdellatif"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1227/neuprac.0000000000000293",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42910382/",
-      "first_seen": "2026-10-24"
-    },
-    {
-      "pmid": "42842184",
-      "title": "Neuraxial Medication Administration Errors During Anaesthesia and Perioperative Management, Consequences, Contributing Human and Systemic Factors and Their Prevention: A Systematic Review",
-      "topic": "Surgery and anaesthesia",
-      "abstract": [
-        "Introduction: This systematic review aimed to investigate neuraxial administration errors, examine their contributing factors, and evaluate clinical outcomes using a novel harm scale.",
-        "Methods: The author searched PubMed, Web of Science, Scopus, EBSCOhost, and Google Scholar for reports from 1981 to 2025 in any language. Exclusions were reviews, overdose incidents, and non-neuraxial administrations. Harm was classified using a novel five-level scale, and contributing factors were identified using the Human and Systemic Factors Analysis Classification System (HFACS).",
-        "Results: The search revealed 50 reports (54 patients), mainly involving the epidural route (38 vs 16 intrathecal), non-obstetric patients (35 vs 17 obstetric), and female gender (73%). Medications were grouped into nine divisions: IV fluids/total parenteral nutrition/insulin, anticholinergics, antiseptics, antiemetics, anticoagulants, non-steroidal anti-inflammatory drugs, opioids, Syntocinon, and others. Atropine (6 patients) was the most common, followed by remifentanil (4), Syntocinon (4), chlorhexidine (3), and water (3). Level 4 events (irreversible paraplegia or quadriplegia, 4 patients) and level 5 events (death, 4 patients) were mostly due to accidental antiseptic bolus administration. Inadvertent neuraxial drug administration occurred at different locations and during various stages of clinical care. The Human Factors Analysis Classification System (HFACS) identified unsafe acts related to skill-based errors and misidentification of routinely used objects. Additional deficiencies included organisational processes, resources, supervision, and task execution for neuraxial anaesthesia or analgesia.",
-        "Conclusions: Level 4 and 5 harm was mainly associated with the administration of antiseptic solutions. The HFACS framework-based analysis suggested multiple modifiable institutional and individual deficiencies. Multidisciplinary improvements of organisational safety procedures, relevant preconditions, and neuraxial clinical practices may help prevent these serious incidents."
-      ],
-      "journal": "Pain and therapy",
-      "date": "Dec 2026",
-      "authors": [
-        "Patel S"
-      ],
-      "gmu_authors": [
-        "Santosh Patel"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1007/s40122-026-00889-w",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42842184/",
-      "first_seen": "2026-10-12"
-    },
-    {
-      "pmid": "42449086",
-      "title": "Distal versus proximal transradial access and radial artery occlusion: a meta-analysis and trial sequential analysis",
-      "topic": "Heart and circulation",
-      "abstract": [
-        "Distal radial access (DRA) has been proposed as a physiologically superior alternative to conventional proximal transradial access (TRA) for coronary angiography and percutaneous coronary intervention, with the potential to preserve radial artery patency. This systematic review and meta-analysis evaluated the comparative safety and efficacy of DRA versus TRA. PubMed/MEDLINE, Embase, Cochrane CENTRAL, and Web of Science were searched from inception to January 2026. Randomized controlled trials comparing DRA (anatomical snuffbox or dorsal distal radial puncture) with proximal TRA in adults undergoing diagnostic or interventional cardiac catheterization were included. Two reviewers independently performed study selection, data extraction, and risk-of-bias assessment using the Cochrane RoB 2 tool. Random-effects meta-analysis using the restricted maximum likelihood (REML) estimator with Knapp-Hartung adjustment was performed to pool odds ratios (ORs) and mean differences (MDs) with 95% confidence intervals (CIs) and 95% prediction intervals. Pre-specified subgroup analyses, meta-regression, trial sequential analysis (TSA), and GRADE certainty assessment were conducted. Twenty randomized trials enrolling 8,718 patients (3,966 randomized to DRA and 4,752 to TRA) were included. DRA significantly reduced radial artery occlusion (RAO) compared with TRA (OR 0.26, 95% CI 0.18-0.36; prediction interval 0.12-0.56; I² = 21.3%; NNT = 27). DRA also significantly reduced bleeding (OR 0.53, 95% CI 0.35-0.80; prediction interval 0.12-2.26; I² = 67.9%) and hematoma formation (OR 0.42, 95% CI 0.30-0.58). Access-site crossover was significantly higher with DRA (OR 2.28, 95% CI 1.27-4.08), and procedural success was lower (OR 0.53). There were no statistically significant differences between DRA and TRA in time to hemostasis, access time, total procedural time, fluoroscopy time, radial artery spasm, or number of puncture attempts. Subgroup analyses demonstrated consistent benefit of DRA on RAO across clinical settings, imaging guidance, sheath sizes, trial sizes, and follow-up durations. Trial sequential analysis confirmed that the evidence for RAO reduction is conclusive, while the evidence for bleeding has approached the required information size. In this updated meta-analysis of 20 randomized trials, distal radial access significantly reduced radial artery occlusion and bleeding compared with conventional proximal transradial access. These benefits were achieved at the cost of greater technical demand, as evidenced by higher crossover rates and lower procedural success with DRA. Distal radial access should be preferred when preservation of the radial artery is a clinical priority."
-      ],
-      "journal": "Journal of thrombosis and thrombolysis",
-      "date": "Dec 2026",
-      "authors": [
-        "Singh S",
-        "Gahlot K",
-        "Benny O",
-        "Garg K",
-        "Cuervo SN",
-        "Sangeetha LHK",
-        "Qureshi DR",
-        "Abdelsalam S",
-        "Eisa A",
-        "Ayisa RA",
-        "Sharfudeen S",
-        "Zumba J",
-        "Khawar M"
-      ],
-      "gmu_authors": [
-        "Shaheen Sharfudeen"
-      ],
-      "colleges": [
-        "College of Medicine"
-      ],
-      "doi": "10.1007/s11239-026-03364-7",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42449086/",
-      "first_seen": "2026-12-18"
     },
     {
       "pmid": "43238833",
@@ -2173,6 +2188,62 @@
       "first_seen": "2026-10-28"
     },
     {
+      "pmid": "42921916",
+      "title": "Targeting the gut-brain axis with Bifidobacterium breve in neurodegeneration: A comprehensive narrative review of current evidence in Alzheimer's disease and cognitive aging",
+      "topic": "Brain and nervous system",
+      "abstract": [
+        "Alzheimer's disease (AD) is a multifactorial neurodegenerative disorder arising from the interplay of amyloid, tau, neuroimmune, oxidative stress, metabolic, vascular, and synaptic processes, ultimately resulting in neurodegeneration across multiple brain regions and progressive memory and cognitive impairment. Gut dysfunction may contribute to the initiation and progression of AD-related processes through the gut-brain axis, whereby alterations in the gut microbiota can influence brain function through chemical, neuronal, immune, and metabolic pathways. Growing interest in the microbiota-gut-brain axis has consequently prompted investigation of strain-specific probiotics as potential adjunctive approaches to restoring gut microbial homeostasis. This comprehensive narrative review critically integrates preclinical and human evidence on Bifidobacterium breve in AD-related pathology and age-associated cognitive impairment. Targeted searches of PubMed/MEDLINE, Scopus, Web of Science, and Google Scholar were conducted through April 2026 and supplemented by reference-list searching. The evidence base comprised 13 preclinical publications and five human publications representing four independent clinical cohorts. Preclinical studies, predominantly conducted in rodent models, reported strain-dependent effects on cognition, amyloid- and tau-related measures, synaptic proteins, neuroinflammation, oxidative stress, microbial composition, and metabolite profiles. Human evidence was limited to B. breve MCC1274 (A1) and primarily involved Japanese adults with memory complaints or suspected mild cognitive impairment. Overall, current evidence supports a mechanistic rationale for the potential role of B. breve as a gut-brain modulator; however, the heterogeneity of preclinical findings and the small, geographically concentrated clinical evidence base highlight the need for further well-designed studies to more clearly define clinical efficacy and long-term safety."
+      ],
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "date": "Dec 2026",
+      "authors": [
+        "Hamzeh O",
+        "Halaji M",
+        "Rostami A",
+        "Md Ashraf G"
+      ],
+      "gmu_authors": [
+        "Ghulam Md Ashraf"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1177/13872877261496277",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42921916/",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "pmid": "42910382",
+      "title": "Styloidogenic Jugular Venous Compression Syndrome: A Rare Vascular Variant of Eagle Syndrome",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Background and importance: Styloidogenic jugular venous compression syndrome, a recently recognized vascular variant of Eagle syndrome, a rare condition caused by the elongation of the styloid process or calcification of the stylohyoid ligament, occurs when the internal jugular vein is compressed between the styloid process and C1 transverse process, leading to a spectrum of neurovascular and cervicofacial symptoms.",
+        "Clinical presentation: A 46-year-old male pilot presented with right-sided pulsatile tinnitus, vertigo, and episodic near-syncope that progressively worsened over 4 years despite multiple interventions. Computed tomography and MRI revealed an elongated right styloid process (approximately 35 mm) compressing the internal jugular vein against the C1 transverse process. The patient underwent a right-sided styloidectomy with partial resection of the C1 transverse process by a transcervical approach. The facial and spinal accessory nerves were preserved, and postoperative recovery was uneventful. By postoperative day 2, the patient reported near-complete resolution of tinnitus and pain, with sustained improvement at 1-month follow-up.",
+        "Conclusion: Styloidogenic jugular venous compression syndrome should be considered for patients with pulsatile tinnitus or symptoms of impaired cerebral venous outflow. Computed tomography venography is considered the diagnostic gold standard. Surgical decompression through styloidectomy with C1 resection can provide effective and durable symptom relief. Early diagnosis and surgical management can result in excellent outcomes."
+      ],
+      "journal": "Neurosurgery practice",
+      "date": "Dec 2026",
+      "authors": [
+        "Darbar A",
+        "Rajaram K",
+        "Kapsas G",
+        "Musthafa HA",
+        "Abdellatif NS",
+        "Kamath MG",
+        "Jossie SC"
+      ],
+      "gmu_authors": [
+        "Hisham Abubacker Musthafa",
+        "Nouran Sherif Abdellatif"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1227/neuprac.0000000000000293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42910382/",
+      "first_seen": "2026-10-24"
+    },
+    {
       "pmid": "42903513",
       "title": "AI-assisted peer review: efficiency for reviewers, burden for authors-a narrative review",
       "topic": "Other research",
@@ -2529,6 +2600,31 @@
       ],
       "doi": "10.1002/hsr2.73350",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42851888/",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "42842184",
+      "title": "Neuraxial Medication Administration Errors During Anaesthesia and Perioperative Management, Consequences, Contributing Human and Systemic Factors and Their Prevention: A Systematic Review",
+      "topic": "Surgery and anaesthesia",
+      "abstract": [
+        "Introduction: This systematic review aimed to investigate neuraxial administration errors, examine their contributing factors, and evaluate clinical outcomes using a novel harm scale.",
+        "Methods: The author searched PubMed, Web of Science, Scopus, EBSCOhost, and Google Scholar for reports from 1981 to 2025 in any language. Exclusions were reviews, overdose incidents, and non-neuraxial administrations. Harm was classified using a novel five-level scale, and contributing factors were identified using the Human and Systemic Factors Analysis Classification System (HFACS).",
+        "Results: The search revealed 50 reports (54 patients), mainly involving the epidural route (38 vs 16 intrathecal), non-obstetric patients (35 vs 17 obstetric), and female gender (73%). Medications were grouped into nine divisions: IV fluids/total parenteral nutrition/insulin, anticholinergics, antiseptics, antiemetics, anticoagulants, non-steroidal anti-inflammatory drugs, opioids, Syntocinon, and others. Atropine (6 patients) was the most common, followed by remifentanil (4), Syntocinon (4), chlorhexidine (3), and water (3). Level 4 events (irreversible paraplegia or quadriplegia, 4 patients) and level 5 events (death, 4 patients) were mostly due to accidental antiseptic bolus administration. Inadvertent neuraxial drug administration occurred at different locations and during various stages of clinical care. The Human Factors Analysis Classification System (HFACS) identified unsafe acts related to skill-based errors and misidentification of routinely used objects. Additional deficiencies included organisational processes, resources, supervision, and task execution for neuraxial anaesthesia or analgesia.",
+        "Conclusions: Level 4 and 5 harm was mainly associated with the administration of antiseptic solutions. The HFACS framework-based analysis suggested multiple modifiable institutional and individual deficiencies. Multidisciplinary improvements of organisational safety procedures, relevant preconditions, and neuraxial clinical practices may help prevent these serious incidents."
+      ],
+      "journal": "Pain and therapy",
+      "date": "Dec 2026",
+      "authors": [
+        "Patel S"
+      ],
+      "gmu_authors": [
+        "Santosh Patel"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1007/s40122-026-00889-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42842184/",
       "first_seen": "2026-10-12"
     },
     {
@@ -4225,6 +4321,40 @@
       "doi": "10.3390/curroncol33070405",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42505207/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "42449086",
+      "title": "Distal versus proximal transradial access and radial artery occlusion: a meta-analysis and trial sequential analysis",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Distal radial access (DRA) has been proposed as a physiologically superior alternative to conventional proximal transradial access (TRA) for coronary angiography and percutaneous coronary intervention, with the potential to preserve radial artery patency. This systematic review and meta-analysis evaluated the comparative safety and efficacy of DRA versus TRA. PubMed/MEDLINE, Embase, Cochrane CENTRAL, and Web of Science were searched from inception to January 2026. Randomized controlled trials comparing DRA (anatomical snuffbox or dorsal distal radial puncture) with proximal TRA in adults undergoing diagnostic or interventional cardiac catheterization were included. Two reviewers independently performed study selection, data extraction, and risk-of-bias assessment using the Cochrane RoB 2 tool. Random-effects meta-analysis using the restricted maximum likelihood (REML) estimator with Knapp-Hartung adjustment was performed to pool odds ratios (ORs) and mean differences (MDs) with 95% confidence intervals (CIs) and 95% prediction intervals. Pre-specified subgroup analyses, meta-regression, trial sequential analysis (TSA), and GRADE certainty assessment were conducted. Twenty randomized trials enrolling 8,718 patients (3,966 randomized to DRA and 4,752 to TRA) were included. DRA significantly reduced radial artery occlusion (RAO) compared with TRA (OR 0.26, 95% CI 0.18-0.36; prediction interval 0.12-0.56; I² = 21.3%; NNT = 27). DRA also significantly reduced bleeding (OR 0.53, 95% CI 0.35-0.80; prediction interval 0.12-2.26; I² = 67.9%) and hematoma formation (OR 0.42, 95% CI 0.30-0.58). Access-site crossover was significantly higher with DRA (OR 2.28, 95% CI 1.27-4.08), and procedural success was lower (OR 0.53). There were no statistically significant differences between DRA and TRA in time to hemostasis, access time, total procedural time, fluoroscopy time, radial artery spasm, or number of puncture attempts. Subgroup analyses demonstrated consistent benefit of DRA on RAO across clinical settings, imaging guidance, sheath sizes, trial sizes, and follow-up durations. Trial sequential analysis confirmed that the evidence for RAO reduction is conclusive, while the evidence for bleeding has approached the required information size. In this updated meta-analysis of 20 randomized trials, distal radial access significantly reduced radial artery occlusion and bleeding compared with conventional proximal transradial access. These benefits were achieved at the cost of greater technical demand, as evidenced by higher crossover rates and lower procedural success with DRA. Distal radial access should be preferred when preservation of the radial artery is a clinical priority."
+      ],
+      "journal": "Journal of thrombosis and thrombolysis",
+      "date": "Dec 2026",
+      "authors": [
+        "Singh S",
+        "Gahlot K",
+        "Benny O",
+        "Garg K",
+        "Cuervo SN",
+        "Sangeetha LHK",
+        "Qureshi DR",
+        "Abdelsalam S",
+        "Eisa A",
+        "Ayisa RA",
+        "Sharfudeen S",
+        "Zumba J",
+        "Khawar M"
+      ],
+      "gmu_authors": [
+        "Shaheen Sharfudeen"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1007/s11239-026-03364-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42449086/",
+      "first_seen": "2026-12-18"
     },
     {
       "pmid": "42303223",
