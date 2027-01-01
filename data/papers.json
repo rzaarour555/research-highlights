@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 08:58 UTC",
+  "updated": "2027-01-01 09:21 UTC",
   "affiliation": "Gulf Medical University",
   "papers": [
     {
@@ -27,6 +27,35 @@
       "doi": "10.1016/j.gene.2026.150431",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42822610/",
       "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "43261053",
+      "title": "Fluorine-18 Fluorocholine Positron Emission Tomography/Computed Tomography Scan for Localizing Parathyroid Adenoma in Patients With Primary Hyperparathyroidism",
+      "topic": "Surgery and anaesthesia",
+      "abstract": [
+        "Background: Primary hyperparathyroidism (PHPT) is a common endocrine disorder, most often caused by a single parathyroid adenoma. Surgery is the only curative treatment, and accurate preoperative localization is essential. First-line imaging with neck ultrasonography and technetium-99m (99mTc)-sestamibi single-photon emission computed tomography/computed tomography (SPECT/CT) has limited sensitivity. Recently, fluorine-18 fluorocholine positron emission tomography/computed tomography (18F-choline PET/CT) and 4-dimensional CT (4D-CT) have emerged as second-line modalities following inconclusive conventional imaging. This study aimed to compare the sensitivity of different imaging modalities and assess concordance between first-line imaging and 18F-choline PET/CT.",
+        "Methods: This retrospective single-center study included patients with biochemically confirmed PHPT who underwent 18F-choline PET/CT between 2022 and 2025 after inconclusive or discordant conventional imaging. Only patients who subsequently underwent parathyroidectomy with histopathological confirmation of parathyroid adenoma were included. Histopathology served as the reference standard. Localization findings from ultrasonography, 99mTc-MIBI SPECT/CT, and 4D-CT were compared with surgical and histopathological findings.",
+        "Results: A total of 164 patients underwent 18F-choline PET/CT during the study period. Ninety-four patients were excluded because histopathological confirmation was unavailable (n = 92), parathyroid carcinoma was diagnosed (n = 1), or familial hypocalciuric hypercalcemia was present (n = 1). Seventy patients met the inclusion criteria. Fifty-nine patients (84%) were female, with a median age of 54 years (range, 24-78 years). All 70 patients included in the study had positive 18F-choline PET/CT findings that corresponded to surgically confirmed parathyroid adenomas. Among these patients, ultrasonography correctly localized the adenoma in 27 of 60 patients (45%), 99mTc-MIBI SPECT/CT in 11 of 34 patients (32%), and 4D-CT in 15 of 22 patients (68%).",
+        "Conclusion: In this cohort of surgically treated patients with biochemically confirmed PHPT and inconclusive or discordant first-line imaging, 18F-choline PET/CT demonstrated positive localization in all included cases with histopathologically confirmed parathyroid adenomas. These findings support the value of 18F-choline PET/CT as a second-line localization modality in selected patients. However, because only patients with positive PET/CT findings who underwent surgery were included, the study was not designed to determine the sensitivity, specificity, or predictive values of 18F-choline PET/CT."
+      ],
+      "journal": "AACE endocrinology and diabetes",
+      "date": "2027",
+      "authors": [
+        "Ram N",
+        "Hussain H",
+        "Siddiqui MB",
+        "Ansari AK",
+        "Ansari HA"
+      ],
+      "gmu_authors": [
+        "Ayham Khan Ansari"
+      ],
+      "colleges": [
+        "College of Medicine"
+      ],
+      "doi": "10.1016/j.aed.2026.08.033",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261053/",
+      "first_seen": "2027-01-01"
     },
     {
       "pmid": "43166360",
@@ -956,30 +985,6 @@
       "first_seen": "2026-11-09"
     },
     {
-      "pmid": "42994758",
-      "title": "Lactate in cardiovascular-kidney-metabolic syndrome: an evidence synthesis and a hypothesis-generating framework for dynamic assessment",
-      "topic": "Heart and circulation",
-      "abstract": [
-        "Cardiovascular-kidney-metabolic (CKM) syndrome is staged with measures that capture organ-specific abnormality rather than integrated metabolic reserve under stress. Lactate is a circulating fuel and signal exchanged among every organ the syndrome names. We synthesise the human evidence on lactate handling across adipose tissue, skeletal muscle, kidney, liver and myocardium, and on what resting and dynamic lactate measurement has shown. That evidence contains two negative findings: in ARIC, the association of resting lactate with incident diabetes was lost after adjustment for fasting glucose and insulin, and the only direct comparison with cardiorespiratory fitness in metabolic syndrome found no independent lactate signal. Against this evidence we propose lactate resilience - blood-lactate excursion and recovery relative to standardised external work - as a hypothesis-generating framework only; it is not a biomarker, score, diagnosis or treatment target and does not alter CKM management. The contribution of this framework is not a demonstration of clinical value but a falsifiable specification: prespecified abandonment criteria (redundancy with peak oxygen uptake, ventilatory threshold and measured physical activity) and negative controls (tracking of renal function alone; attenuation after adjustment for glycaemia and fitness) against which the construct can be tested and, if necessary, discarded."
-      ],
-      "journal": "Diabetes research and clinical practice",
-      "date": "Dec 2026",
-      "authors": [
-        "Mishra A",
-        "Mishra P",
-        "Mishra V"
-      ],
-      "gmu_authors": [
-        "Vinaytosh Mishra"
-      ],
-      "colleges": [
-        "College of Management and AI in Healthcare"
-      ],
-      "doi": "10.1016/j.diabres.2026.113641",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42994758/",
-      "first_seen": "2026-11-08"
-    },
-    {
       "pmid": "43238833",
       "title": "Personalizing Medication Adherence Care in Older Adults with Multimorbidity and Polypharmacy: A Structured Narrative Review",
       "topic": "Pharmacy and drug research",
@@ -1880,6 +1885,30 @@
       "doi": "10.13107/jocr.2026.v16.i11.8404",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42997072/",
       "first_seen": "2026-11-09"
+    },
+    {
+      "pmid": "42994758",
+      "title": "Lactate in cardiovascular-kidney-metabolic syndrome: an evidence synthesis and a hypothesis-generating framework for dynamic assessment",
+      "topic": "Heart and circulation",
+      "abstract": [
+        "Cardiovascular-kidney-metabolic (CKM) syndrome is staged with measures that capture organ-specific abnormality rather than integrated metabolic reserve under stress. Lactate is a circulating fuel and signal exchanged among every organ the syndrome names. We synthesise the human evidence on lactate handling across adipose tissue, skeletal muscle, kidney, liver and myocardium, and on what resting and dynamic lactate measurement has shown. That evidence contains two negative findings: in ARIC, the association of resting lactate with incident diabetes was lost after adjustment for fasting glucose and insulin, and the only direct comparison with cardiorespiratory fitness in metabolic syndrome found no independent lactate signal. Against this evidence we propose lactate resilience - blood-lactate excursion and recovery relative to standardised external work - as a hypothesis-generating framework only; it is not a biomarker, score, diagnosis or treatment target and does not alter CKM management. The contribution of this framework is not a demonstration of clinical value but a falsifiable specification: prespecified abandonment criteria (redundancy with peak oxygen uptake, ventilatory threshold and measured physical activity) and negative controls (tracking of renal function alone; attenuation after adjustment for glycaemia and fitness) against which the construct can be tested and, if necessary, discarded."
+      ],
+      "journal": "Diabetes research and clinical practice",
+      "date": "Dec 2026",
+      "authors": [
+        "Mishra A",
+        "Mishra P",
+        "Mishra V"
+      ],
+      "gmu_authors": [
+        "Vinaytosh Mishra"
+      ],
+      "colleges": [
+        "College of Management and AI in Healthcare"
+      ],
+      "doi": "10.1016/j.diabres.2026.113641",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994758/",
+      "first_seen": "2026-11-08"
     },
     {
       "pmid": "42991533",
